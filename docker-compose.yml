@@ -1,0 +1,44 @@
+# docker compose up --build   ->   http://localhost:8000
+#
+# db      PostgreSQL 16 + PostGIS 3.4
+# loader  one-shot: loads data/stations.csv.gz and data/venues.csv, computes coverage
+# web     Flask API + map, served by gunicorn
+#
+# The database password below is for this local stack only.
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: evmap
+      POSTGRES_PASSWORD: evmap
+      POSTGRES_DB: evmap
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U evmap -d evmap"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  loader:
+    build: .
+    command: ["python", "-m", "etl", "load"]
+    environment:
+      DATABASE_URL: postgresql://evmap:evmap@db:5432/evmap
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
+  web:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://evmap:evmap@db:5432/evmap
+    ports:
+      - "8000:8000"
+    depends_on:
+      loader:
+        condition: service_completed_successfully
+
+volumes:
+  pgdata:

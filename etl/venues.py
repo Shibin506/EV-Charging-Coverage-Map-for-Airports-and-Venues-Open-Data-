@@ -1,7 +1,9 @@
 """Venues around which coverage is measured: airports, stadiums and hotels.
 
-* Airports: OurAirports (public domain), large and medium airports with
-  scheduled passenger service. https://ourairports.com/data/
+* Airports: OurAirports (public domain), airports it classes as "large"
+  that have scheduled passenger service: the commercial hubs (JFK, LAX,
+  O'Hare, DFW, ...), not the general-aviation fields around them.
+  https://ourairports.com/data/
   OurAirports places an airport at its airfield reference point, which can
   be a mile or more from where travelers park. Each airport is moved to the
   centroid of its OpenStreetMap passenger terminals (`aeroway=terminal`)
@@ -47,9 +49,9 @@ def _get(url: str, data: bytes | None = None, timeout: int = 300) -> bytes:
 # --- airports ---------------------------------------------------------------
 
 def airports_from_csv(text: str, cities: list[City] = CITIES) -> Iterator[dict]:
-    """Large/medium U.S. airports with scheduled service inside a city's circle."""
+    """Large U.S. airports with scheduled service inside a city's circle."""
     for a in csv.DictReader(io.StringIO(text)):
-        if a["iso_country"] != "US" or a["type"] not in ("large_airport", "medium_airport"):
+        if a["iso_country"] != "US" or a["type"] != "large_airport":
             continue
         if a["scheduled_service"] != "yes":
             continue

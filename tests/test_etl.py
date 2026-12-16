@@ -1,0 +1,161 @@
+"""Unit tests for the data pipeline (no network, no database)."""
+
+import gzip
+
+import pytest
+
+from etl import afdc, venues
+from evmap.cities import BY_SLUG, CITIES
+from evmap.geo import METERS_PER_MILE, haversine_m, nearest_city
+
+
+def test_haversine_known_distance():
+    # LAX to JFK is about 3,983 km great-circle.
+    d = haversine_m(33.9425, -118.4081, 40.6413, -73.7781)
+    assert d == pytest.approx(3_983_000, rel=0.005)
+    assert haversine_m(10, 10, 10, 10) == 0
+
+
+def test_nearest_city_inside_and_outside():
+    assert nearest_city(32.8968, -97.0380, CITIES).slug == "dallas"  # DFW
+    assert nearest_city(39.7392, -104.9903, CITIES) is None  # Denver: not one of the ten
+
+
+def test_city_bbox_contains_circle():
+    c = BY_SLUG["chicago"]
+    s, w, n, e = c.bbox()
+    assert haversine_m(s, c.lon, c.lat, c.lon) == pytest.approx(c.radius_km * 1000, rel=0.01)
+    assert w < c.lon < e and s < c.lat < n
+
+
+AFDC_RECORD = {
+    "id": 1234, "station_name": " Garage A ", "street_address": "1 World Way", "city": "Los Angeles",
+    "state": "CA", "zip": "90045", "latitude": 33.9441234567, "longitude": -118.4012345678,
+    "ev_level1_evse_num": None, "ev_level2_evse_num": 12, "ev_dc_fast_num": "4",
+    "ev_connector_types": ["J1772", "J1772COMBO"], "ev_network": "ChargePoint Network",
+    "facility_type": "PARKING_GARAGE", "access_days_time": "24 hours daily",
+    "date_last_confirmed": "2026-10-01", "updated_at": "2026-10-02T12:00:00Z",
+}
+
+
+def test_afdc_to_row():
+    r = afdc.to_row(AFDC_RECORD)
+    assert r["name"] == "Garage A"
+    assert (r["lat"], r["lon"]) == (33.944123, -118.401235)
+    assert (r["level1"], r["level2"], r["dc_fast"]) == (0, 12, 4)
+    assert r["connectors"] == "J1772|J1772COMBO"
+    assert set(r) == set(afdc.COLUMNS)
+
+
+@pytest.mark.parametrize("lat,lon", [(None, -118.0), (33.0, None), (95.0, 0.0), (0.0, 200.0)])
+def test_afdc_rejects_bad_locations(lat, lon):
+    assert afdc.to_row({**AFDC_RECORD, "latitude": lat, "longitude": lon}) is None
+
+
+def test_snapshot_round_trip(tmp_path):
+    payload = {"fuel_stations": [
+        {**AFDC_RECORD, "id": 2},
+        {**AFDC_RECORD, "id": 1, "latitude": None},
+        {**AFDC_RECORD, "id": 3, "station_name": "Comma, \"quoted\" name"},
+    ]}
+    path = tmp_path / "s.csv.gz"
+    assert afdc.write_snapshot(afdc.rows(payload), str(path)) == 2
+    back = list(afdc.read_snapshot(str(path)))
+    assert [r["id"] for r in back] == ["2", "3"]  # sorted by id, bad row dropped
+    assert back[1]["name"] == 'Comma, "quoted" name'
+    assert gzip.open(path, "rt").readline().strip() == ",".join(afdc.COLUMNS)
+
+
+OURAIRPORTS = """\
+id,ident,type,name,latitude_deg,longitude_deg,elevation_ft,continent,iso_country,iso_region,municipality,scheduled_service,icao_code,iata_code,gps_code,local_code,home_link,wikipedia_link,keywords
+1,KDFW,large_airport,Dallas Fort Worth International Airport,32.896801,-97.038002,607,NA,US,US-TX,Dallas-Fort Worth,yes,KDFW,DFW,KDFW,DFW,,,
+2,KADS,medium_airport,Addison Airport,32.9686,-96.8364,644,NA,US,US-TX,Dallas,yes,KADS,ADS,KADS,ADS,,,
+6,KXXX,large_airport,Closed Field,32.85,-96.85,500,NA,US,US-TX,Dallas,no,KXXX,XXX,,,,,
+3,KDEN,large_airport,Denver International Airport,39.8617,-104.6731,5431,NA,US,US-CO,Denver,yes,KDEN,DEN,KDEN,DEN,,,
+4,CYYZ,large_airport,Toronto Pearson,43.6772,-79.6306,569,NA,CA,CA-ON,Toronto,yes,CYYZ,YYZ,CYYZ,,,,
+5,XX01,small_airport,Little Field,32.8,-96.8,500,NA,US,US-TX,Dallas,yes,,,,,,,
+"""
+
+
+def test_airports_filtering():
+    got = list(venues.airports_from_csv(OURAIRPORTS))
+    assert [a["id"] for a in got] == ["airport:KDFW"]  # medium / not one of the cities / Canada / small / no service
+    assert got[0] | {} == {
+        "id": "airport:KDFW", "name": "Dallas Fort Worth International Airport", "type": "airport",
+        "city": "dallas", "lat": 32.896801, "lon": -97.038002, "source": "ourairports", "ref": "DFW",
+    }
+
+
+def test_osm_elements_to_venues():
+    city = BY_SLUG["dallas"]
+    els = [
+        {"type": "way", "id": 1, "center": {"lat": 32.7473, "lon": -97.0945},
+         "tags": {"leisure": "stadium", "name": "AT&T Stadium", "wikidata": "Q1"}},
+        {"type": "relation", "id": 2, "center": {"lat": 32.7474, "lon": -97.0944},
+         "tags": {"building": "stadium", "name": "AT&T Stadium", "wikidata": "Q1"}},  # same stadium again
+        {"type": "node", "id": 3, "lat": 32.78, "lon": -96.80, "tags": {"tourism": "hotel", "name": "The Adolphus"}},
+        {"type": "way", "id": 4, "tags": {"tourism": "hotel", "name": "No geometry"}},
+        {"type": "way", "id": 5, "center": {"lat": 32.9, "lon": -97.04}, "tags": {"aeroway": "terminal"}},
+    ]
+    got = list(venues.osm_elements_to_venues(els, city))
+    assert [(v["id"], v["type"]) for v in got] == [("osm:way/1", "stadium"), ("osm:node/3", "hotel")]
+    assert got[0]["ref"] == "Q1" and got[1]["ref"] == ""
+    assert venues.terminals_from_elements(els) == [(32.9, -97.04)]
+
+
+def test_overpass_query_mentions_every_feature():
+    q = venues.overpass_query(BY_SLUG["houston"])
+    for needle in ('"leisure"="stadium"', '"building"="stadium"', '"tourism"="hotel"', '"aeroway"="terminal"',
+                   "around:40000,29.7604,-95.3698", "out center tags"):
+        assert needle in q
+
+
+def test_snap_airports_to_terminals():
+    a = [{"id": "airport:A", "lat": "32.0", "lon": "-97.0", "source": "ourairports"},
+         {"id": "airport:B", "lat": "32.1", "lon": "-97.0", "source": "ourairports"},
+         {"id": "airport:C", "lat": "33.0", "lon": "-97.0", "source": "ourairports"}]
+    terminals = [(32.004, -97.0), (32.006, -97.002),  # A's
+                 (32.095, -97.0),                     # B's (closer to B than to A)
+                 (32.5, -97.0)]                       # 40+ km from every airport: ignored
+    out = {x["id"]: x for x in venues.snap_airports_to_terminals(a, terminals)}
+    assert (out["airport:A"]["lat"], out["airport:A"]["lon"]) == (32.005, -97.001)
+    assert out["airport:A"]["source"] == "ourairports+osm-terminals(2)"
+    assert out["airport:B"]["lat"] == 32.095
+    assert out["airport:C"] == a[2]  # no terminal: unchanged
+
+
+def test_write_csv_dedupes_and_sorts(tmp_path):
+    rows = [
+        {"id": "osm:node/2", "name": "B", "type": "hotel", "city": "dallas", "lat": 1, "lon": 2, "source": "s", "ref": ""},
+        {"id": "osm:node/1", "name": "A", "type": "hotel", "city": "dallas", "lat": 1, "lon": 2, "source": "s", "ref": ""},
+        {"id": "osm:node/2", "name": "B", "type": "hotel", "city": "houston", "lat": 1, "lon": 2, "source": "s", "ref": ""},
+    ]
+    path = str(tmp_path / "v.csv")
+    assert venues.write_csv(rows, path) == 2
+    assert [r["id"] for r in venues.read_csv(path)] == ["osm:node/1", "osm:node/2"]
+
+
+def test_overpass_retries_then_succeeds(monkeypatch):
+    calls = []
+
+    def fake_get(url, data=None, timeout=300):
+        calls.append(url)
+        if len(calls) < 3:
+            raise OSError("502 Bad Gateway")
+        return b'{"elements": [{"type": "node", "id": 1}]}'
+
+    monkeypatch.setattr(venues, "_get", fake_get)
+    monkeypatch.setattr(venues.time, "sleep", lambda s: None)
+    assert venues.overpass("[out:json];") == [{"type": "node", "id": 1}]
+    assert calls == list(venues.OVERPASS_URLS)  # rotated through all three servers
+
+
+def test_overpass_gives_up(monkeypatch):
+    monkeypatch.setattr(venues, "_get", lambda *a, **k: (_ for _ in ()).throw(OSError("down")))
+    monkeypatch.setattr(venues.time, "sleep", lambda s: None)
+    with pytest.raises(RuntimeError, match="after 2 attempts"):
+        venues.overpass("[out:json];", attempts=2)
+
+
+def test_miles_constant():
+    assert METERS_PER_MILE == 1609.344

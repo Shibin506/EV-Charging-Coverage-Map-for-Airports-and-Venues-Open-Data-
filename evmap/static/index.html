@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EV Charging Coverage: Airports, Stadiums and Hotels</title>
+  <meta name="description" content="Distance from airports, stadiums and hotels in 10 large U.S. cities to the nearest public DC fast charger, from DOE AFDC open data.">
+  <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside id="panel">
+    <header>
+      <h1>EV charging coverage</h1>
+      <p class="sub">Airports, stadiums and hotels in 10 U.S. cities, ranked by distance to the nearest public DC fast charger.</p>
+    </header>
+
+    <form id="filters" autocomplete="off">
+      <label class="field">
+        <span>City</span>
+        <select name="city" id="city">
+          <option value="">All 10 cities</option>
+        </select>
+      </label>
+
+      <fieldset class="field">
+        <legend>Venue type</legend>
+        <div class="chips" id="types">
+          <label><input type="checkbox" name="type" value="airport" checked> Airports</label>
+          <label><input type="checkbox" name="type" value="stadium" checked> Stadiums</label>
+          <label><input type="checkbox" name="type" value="hotel" checked> Hotels</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>Coverage</legend>
+        <div class="chips" id="tiers">
+          <label class="tier-gap"><input type="checkbox" name="tier" value="gap" checked> Gap <small>&gt; 3 mi</small></label>
+          <label class="tier-thin"><input type="checkbox" name="tier" value="thin" checked> Thin <small>1–3 mi</small></label>
+          <label class="tier-covered"><input type="checkbox" name="tier" value="covered" checked> Covered <small>≤ 1 mi</small></label>
+        </div>
+      </fieldset>
+
+      <label class="field">
+        <span>Search</span>
+        <input type="search" name="q" id="q" placeholder="Venue name">
+      </label>
+    </form>
+
+    <section id="summary" aria-live="polite"></section>
+
+    <div class="toolbar">
+      <label class="sort">Sort
+        <select id="sort">
+          <option value="distance_desc">Biggest gaps first</option>
+          <option value="distance_asc">Best covered first</option>
+          <option value="ports_asc">Fewest fast ports nearby</option>
+          <option value="name">Name</option>
+        </select>
+      </label>
+      <a id="export" class="button" href="/api/coverage.csv" download>Export CSV</a>
+    </div>
+
+    <table id="ranking">
+      <thead>
+        <tr><th>#</th><th>Venue</th><th class="num">Nearest fast</th><th>Tier</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button type="button" id="more" class="button secondary" hidden>Show more</button>
+
+    <footer>
+      Stations: <a href="https://afdc.energy.gov/stations" target="_blank" rel="noopener">DOE Alternative Fuels Data Center</a>.
+      Airports: <a href="https://ourairports.com/data/" target="_blank" rel="noopener">OurAirports</a>.
+      Stadiums, hotels, terminals: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.
+      Distances are straight-line from the venue point.
+    </footer>
+  </aside>
+
+  <main id="map" aria-label="Map of venues and fast chargers"></main>
+
+  <script src="/static/vendor/leaflet/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
