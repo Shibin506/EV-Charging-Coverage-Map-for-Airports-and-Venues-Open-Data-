@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import time
 from pathlib import Path
 from typing import Iterable
 
@@ -13,8 +14,17 @@ from evmap.cities import CITIES
 SCHEMA = Path(__file__).resolve().parent.parent / "db" / "schema.sql"
 
 
-def connect(url: str | None = None) -> psycopg.Connection:
-    return psycopg.connect(url or os.environ.get("DATABASE_URL", "postgresql://localhost/evmap"))
+def connect(url: str | None = None, wait_s: float = 30.0) -> psycopg.Connection:
+    """Connect, retrying for up to `wait_s` seconds while the server starts."""
+    url = url or os.environ.get("DATABASE_URL", "postgresql://localhost/evmap")
+    deadline = time.monotonic() + wait_s
+    while True:
+        try:
+            return psycopg.connect(url, connect_timeout=5)
+        except psycopg.OperationalError:
+            if time.monotonic() >= deadline:
+                raise
+            time.sleep(1)
 
 
 def create_schema(conn: psycopg.Connection) -> None:
