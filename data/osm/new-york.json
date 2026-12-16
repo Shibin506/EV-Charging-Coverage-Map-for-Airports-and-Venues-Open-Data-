@@ -1,0 +1,9785 @@
+{
+"city": "new-york",
+"venues": [
+{
+"id": "osm:way/24221553",
+"name": "MetLife Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.813523,
+"lon": -74.074346,
+"source": "openstreetmap",
+"ref": "Q10862290"
+},
+{
+"id": "osm:way/24801630",
+"name": "Yankee Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.829616,
+"lon": -73.926497,
+"source": "openstreetmap",
+"ref": "Q753529"
+},
+{
+"id": "osm:way/34412409",
+"name": "Richmond County Bank Ballpark at Saint George",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.645448,
+"lon": -74.076424,
+"source": "openstreetmap",
+"ref": "Q7330798"
+},
+{
+"id": "osm:way/59384268",
+"name": "Icahn Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.793249,
+"lon": -73.925321,
+"source": "openstreetmap",
+"ref": "Q2420704"
+},
+{
+"id": "osm:way/75692796",
+"name": "Sports Illustrated Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.736864,
+"lon": -74.150274,
+"source": "openstreetmap",
+"ref": "Q761682"
+},
+{
+"id": "osm:way/138141251",
+"name": "Madison Square Garden",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.750518,
+"lon": -73.993506,
+"source": "openstreetmap",
+"ref": "Q186125"
+},
+{
+"id": "osm:way/169295796",
+"name": "Westchester County Center",
+"type": "stadium",
+"city": "new-york",
+"lat": 41.037154,
+"lon": -73.778811,
+"source": "openstreetmap",
+"ref": "Q7987239"
+},
+{
+"id": "osm:way/260669012",
+"name": "Hinchliffe Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.918381,
+"lon": -74.181377,
+"source": "openstreetmap",
+"ref": "Q14705575"
+},
+{
+"id": "osm:way/264408707",
+"name": "DeSilva Memorial Field and Track",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.722723,
+"lon": -73.796708,
+"source": "openstreetmap",
+"ref": "Q49482955"
+},
+{
+"id": "osm:way/266063817",
+"name": "Maimonides Park",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.57434,
+"lon": -73.984078,
+"source": "openstreetmap",
+"ref": "Q6715011"
+},
+{
+"id": "osm:way/284859611",
+"name": "Arthur Ashe Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.749889,
+"lon": -73.847043,
+"source": "openstreetmap",
+"ref": "Q609551"
+},
+{
+"id": "osm:way/328876880",
+"name": "UBS Arena",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.711694,
+"lon": -73.725865,
+"source": "openstreetmap",
+"ref": "Q48742753"
+},
+{
+"id": "osm:way/446152545",
+"name": "Newark Schools Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.76998,
+"lon": -74.184567,
+"source": "openstreetmap",
+"ref": "Q7016750"
+},
+{
+"id": "osm:way/604023701",
+"name": "Citi Field",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.757037,
+"lon": -73.845859,
+"source": "openstreetmap",
+"ref": "Q1072882"
+},
+{
+"id": "osm:way/663796104",
+"name": "James M. Shuart Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.715584,
+"lon": -73.596249,
+"source": "openstreetmap",
+"ref": "Q2081139"
+},
+{
+"id": "osm:way/959819314",
+"name": "Meadowlands Arena",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.811605,
+"lon": -74.06759,
+"source": "openstreetmap",
+"ref": "Q538218"
+},
+{
+"id": "osm:way/1104133896",
+"name": "Mitchel Athletic Complex Stadium",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.724132,
+"lon": -73.597306,
+"source": "openstreetmap",
+"ref": "Q6881055"
+},
+{
+"id": "osm:way/1204497488",
+"name": "Grandstand",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.748049,
+"lon": -73.847826,
+"source": "openstreetmap",
+"ref": "Q28451256"
+},
+{
+"id": "osm:way/1421198650",
+"name": "Prudential Center",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.73349,
+"lon": -74.171143,
+"source": "openstreetmap",
+"ref": "Q849027"
+},
+{
+"id": "osm:way/1592821769",
+"name": "Nassau Veterans Memorial Coliseum",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.722876,
+"lon": -73.59058,
+"source": "openstreetmap",
+"ref": "Q1048921"
+},
+{
+"id": "osm:relation/8610205",
+"name": "Barclays Center",
+"type": "stadium",
+"city": "new-york",
+"lat": 40.682562,
+"lon": -73.975346,
+"source": "openstreetmap",
+"ref": "Q807966"
+},
+{
+"id": "osm:node/368061294",
+"name": "Cullens Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.112778,
+"lon": -74.045833,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/368061418",
+"name": "Hotel Belleclaire",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.782375,
+"lon": -73.981172,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/368061423",
+"name": "Hotel Churchill",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.781944,
+"lon": -73.9825,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/622409660",
+"name": "Country Inn & Suites by Carlson",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753067,
+"lon": -73.938488,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/759982892",
+"name": "Royal Regency Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.955472,
+"lon": -73.863376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/822939198",
+"name": "Amsterdam Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.781419,
+"lon": -73.979942,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/889117109",
+"name": "Conrad",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.714956,
+"lon": -74.015694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/889473084",
+"name": "The Frederick Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715575,
+"lon": -74.008857,
+"source": "openstreetmap",
+"ref": "Q22674044"
+},
+{
+"id": "osm:node/990032612",
+"name": "Latham",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744344,
+"lon": -73.986707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/999526140",
+"name": "Mandarin Oriental",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76901,
+"lon": -73.982912,
+"source": "openstreetmap",
+"ref": "Q6747858"
+},
+{
+"id": "osm:node/1061531752",
+"name": "Hotel 99",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.796654,
+"lon": -73.970828,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1103801857",
+"name": "The Standard, East Village",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.727834,
+"lon": -73.99074,
+"source": "openstreetmap",
+"ref": "Q5167816"
+},
+{
+"id": "osm:node/1273406878",
+"name": "Tempo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759012,
+"lon": -73.984484,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1297296350",
+"name": "Clarion Hotel Park Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744134,
+"lon": -73.983213,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1427273334",
+"name": "Fitzpatrick Grand Central Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752659,
+"lon": -73.974485,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1428427563",
+"name": "adour alan ducasse",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761069,
+"lon": -73.973973,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1428427564",
+"name": "St Regis",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761246,
+"lon": -73.974332,
+"source": "openstreetmap",
+"ref": "Q2322983"
+},
+{
+"id": "osm:node/1707825821",
+"name": "TRYP by Wyndham New York City Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75375,
+"lon": -73.994593,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1809517485",
+"name": "Night Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.793258,
+"lon": -73.972207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1821451551",
+"name": "YOTEL",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759085,
+"lon": -73.995439,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1873813874",
+"name": "Ink 48 Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764515,
+"lon": -73.995886,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1982205051",
+"name": "Inn at Great Neck",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.78607,
+"lon": -73.729849,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2019077610",
+"name": "Nu Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.688831,
+"lon": -73.988803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2047267696",
+"name": "Hotel Beacon",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.780735,
+"lon": -73.981091,
+"source": "openstreetmap",
+"ref": "Q30626016"
+},
+{
+"id": "osm:node/2165157812",
+"name": "W Hotels",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755986,
+"lon": -73.972503,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2285673938",
+"name": "Hotel Verve",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752112,
+"lon": -73.93554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2286893393",
+"name": "Hotel Vetiver",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753355,
+"lon": -73.933876,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2291512774",
+"name": "Nesva Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753241,
+"lon": -73.934872,
+"source": "openstreetmap",
+"ref": "Q111112953"
+},
+{
+"id": "osm:node/2307164617",
+"name": "Senton Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745138,
+"lon": -73.990021,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2307164624",
+"name": "Broadway Plaza Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744469,
+"lon": -73.989109,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2317577533",
+"name": "Hotel Giraffe",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.742143,
+"lon": -73.984716,
+"source": "openstreetmap",
+"ref": "Q5911529"
+},
+{
+"id": "osm:node/2325990473",
+"name": "Hotel Chelsea",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744374,
+"lon": -73.996818,
+"source": "openstreetmap",
+"ref": "Q240711"
+},
+{
+"id": "osm:node/2355891394",
+"name": "Vista LIC Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754379,
+"lon": -73.93571,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2377128188",
+"name": "The GEM Hotel Chelsea",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744653,
+"lon": -73.999381,
+"source": "openstreetmap",
+"ref": "Q7735570"
+},
+{
+"id": "osm:node/2402042613",
+"name": "Wythe Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.721904,
+"lon": -73.958061,
+"source": "openstreetmap",
+"ref": "Q111395094"
+},
+{
+"id": "osm:node/2477507999",
+"name": "Modernhaus SoHo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.72263,
+"lon": -74.004844,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2494160712",
+"name": "St. Mark's Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.729281,
+"lon": -73.989632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2535060647",
+"name": "Roger Smith Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754938,
+"lon": -73.974234,
+"source": "openstreetmap",
+"ref": "Q18156930"
+},
+{
+"id": "osm:node/2547247028",
+"name": "Sohotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719533,
+"lon": -73.994728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2555099371",
+"name": "NobleDen",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719283,
+"lon": -73.996808,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2555126668",
+"name": "The Gatsby Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.723191,
+"lon": -73.990208,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2563985401",
+"name": "U.S. Pacific",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.717922,
+"lon": -73.995266,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2572411292",
+"name": "SoHo 54 Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.72382,
+"lon": -74.005259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2610440255",
+"name": "Crowne Plaza Manhattan Times Square by IHG",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762173,
+"lon": -73.982966,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2629371837",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757398,
+"lon": -73.969893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2639531871",
+"name": "Renaissance New York Times Square Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759737,
+"lon": -73.984584,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2704104151",
+"name": "Carlton Arms Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740196,
+"lon": -73.982668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2704105139",
+"name": "The Marcel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.739463,
+"lon": -73.982246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2706918023",
+"name": "Parksouth Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.742784,
+"lon": -73.983095,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2706939797",
+"name": "The Fifth Avenue Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744993,
+"lon": -73.987794,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2708083600",
+"name": "The Quin",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764653,
+"lon": -73.977476,
+"source": "openstreetmap",
+"ref": "Q19878233"
+},
+{
+"id": "osm:node/2708164841",
+"name": "WestHouse Hotel New York, an SLH Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764376,
+"lon": -73.981099,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2709335872",
+"name": "Mondrian Park Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744797,
+"lon": -73.983236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2709702498",
+"name": "Refinery",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752171,
+"lon": -73.985362,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2709702525",
+"name": "Americana Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752234,
+"lon": -73.985508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2711712840",
+"name": "Westgate New York Grand Central Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.7495,
+"lon": -73.971892,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2714855400",
+"name": "70 Park Avenue Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749859,
+"lon": -73.979628,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2717355355",
+"name": "M Social Hotel New York Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762759,
+"lon": -73.983591,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2758752391",
+"name": "Hotel Belnord",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.788788,
+"lon": -73.975273,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2759308679",
+"name": "The Hotel Newton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.793544,
+"lon": -73.972262,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2777135780",
+"name": "Best Western Convention Center",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757326,
+"lon": -73.998296,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2824641182",
+"name": "World Center Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709825,
+"lon": -74.013878,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2824972485",
+"name": "Sonder at Battery Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705701,
+"lon": -74.015476,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2825051771",
+"name": "Hyatt Centric",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705039,
+"lon": -74.007892,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2825051790",
+"name": "Eurostars Wall Street",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705188,
+"lon": -74.0062,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2825052305",
+"name": "Fairfield Inn New York Manhattan/Financial District",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.70598,
+"lon": -74.005049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2825125240",
+"name": "33 Hotel, New York City, Seaport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.708008,
+"lon": -74.001418,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2826494992",
+"name": "Hotel91",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.713636,
+"lon": -73.993627,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2832426859",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754614,
+"lon": -73.853925,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2847093111",
+"name": "Feather Factory Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74418,
+"lon": -73.94065,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2853370185",
+"name": "WESTWAY HOTEL LAGUARDIA AIRPORT",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.767119,
+"lon": -73.896672,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2945458607",
+"name": "Andaz",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752831,
+"lon": -73.981093,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3008612563",
+"name": "Hilton New York Fashion District",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745587,
+"lon": -73.993604,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3016579710",
+"name": "Ramada Flushing",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761548,
+"lon": -73.832707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3116191043",
+"name": "Park Hyatt New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76542,
+"lon": -73.979056,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3397225678",
+"name": "The Parc Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758372,
+"lon": -73.834588,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3507260981",
+"name": "The Paul",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746097,
+"lon": -73.989147,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3576702127",
+"name": "Hotel Boutique",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75376,
+"lon": -73.97413,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3576702128",
+"name": "Club Quarters Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753146,
+"lon": -73.974424,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3676888125",
+"name": "Union Square Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.733106,
+"lon": -73.986326,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3683156293",
+"name": "Sunshine Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.722641,
+"lon": -73.992915,
+"source": "openstreetmap",
+"ref": "Q24675804"
+},
+{
+"id": "osm:node/3799397613",
+"name": "Chelsea Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.738673,
+"lon": -73.994572,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3822448401",
+"name": "Residence Inn The Bronx",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.849966,
+"lon": -73.842516,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3822448402",
+"name": "Hilton Garden Inn Queens/JFK Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.665678,
+"lon": -73.806289,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3822448403",
+"name": "Gate Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.665705,
+"lon": -73.806704,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3829129593",
+"name": "Millennium Hilton One UN Plaza",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750554,
+"lon": -73.969431,
+"source": "openstreetmap",
+"ref": "Q6858964"
+},
+{
+"id": "osm:node/3876344857",
+"name": "The Townhouse Inn of Chelsea",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.743519,
+"lon": -73.993848,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3885908737",
+"name": "The Boro Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754695,
+"lon": -73.935944,
+"source": "openstreetmap",
+"ref": "Q111395097"
+},
+{
+"id": "osm:node/3902065229",
+"name": "World Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.71747,
+"lon": -73.994976,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3938512821",
+"name": "The Tillary Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.696601,
+"lon": -73.984534,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3953222220",
+"name": "The Renwick Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75018,
+"lon": -73.977621,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3966939350",
+"name": "Hotel Seville NoMad",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744645,
+"lon": -73.985597,
+"source": "openstreetmap",
+"ref": "Q9076588"
+},
+{
+"id": "osm:node/3973268195",
+"name": "Chambers Hotel New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762928,
+"lon": -73.975365,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4061847835",
+"name": "Wyndham Garden Manhattan Chelsea West",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.743213,
+"lon": -73.990867,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4137166213",
+"name": "Ramada by Wyndham Fairfield NJ",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.892552,
+"lon": -74.271533,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4140516089",
+"name": "Mint House",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.706395,
+"lon": -74.007442,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4157970366",
+"name": "The Wallace",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.781863,
+"lon": -73.981891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4213565912",
+"name": "Efuru Guest House",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.804714,
+"lon": -73.948567,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4227288661",
+"name": "Hilton Garden Inn Long Island City/New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750229,
+"lon": -73.936904,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4243439484",
+"name": "Sanctuary Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758474,
+"lon": -73.983213,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4252963690",
+"name": "Viceroy Park Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.743891,
+"lon": -73.98389,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4257985392",
+"name": "Radio City Apartment",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760016,
+"lon": -73.982948,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4294989329",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.780242,
+"lon": -73.946123,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4316033908",
+"name": "The Inn at Irving Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.736021,
+"lon": -73.987028,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4320917144",
+"name": "Residence Inn New York Manhattan/Central Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764342,
+"lon": -73.982699,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4402339491",
+"name": "Chelsea Savoy Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744088,
+"lon": -73.996008,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4409340621",
+"name": "Richmond Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.639947,
+"lon": -74.076284,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4434875689",
+"name": "Ameritania at Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764064,
+"lon": -73.982811,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4460449816",
+"name": "49 Crosby",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.722181,
+"lon": -73.998248,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4496779320",
+"name": "JG Sohotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.71878,
+"lon": -74.000409,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4619360051",
+"name": "Arthouse Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.782164,
+"lon": -73.980387,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4654873356",
+"name": "Soho Grand Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.722004,
+"lon": -74.004356,
+"source": "openstreetmap",
+"ref": "Q7554755"
+},
+{
+"id": "osm:node/4795942922",
+"name": "The William Vale",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.722412,
+"lon": -73.956922,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4995839502",
+"name": "Red Lion Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750024,
+"lon": -73.941366,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5037321599",
+"name": "Four Seasons Private Residences New York Downtown;Four Seasons Hotel New York Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.712755,
+"lon": -74.009211,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5043356681",
+"name": "Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.689544,
+"lon": -73.987961,
+"source": "openstreetmap",
+"ref": "Q111395087"
+},
+{
+"id": "osm:node/5082816270",
+"name": "The Queens Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.7413,
+"lon": -73.899957,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5098756521",
+"name": "Nolitan Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.720614,
+"lon": -73.995317,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5122652629",
+"name": "New York EDITION",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74128,
+"lon": -73.987385,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5124295521",
+"name": "U Hotel Fifth Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749135,
+"lon": -73.983825,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5152015321",
+"name": "Best Western Plaza",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755938,
+"lon": -73.941157,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5187017438",
+"name": "Apollo Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.806582,
+"lon": -73.949736,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5228777783",
+"name": "Residence Inn Manhattan/Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752831,
+"lon": -73.985845,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5265708147",
+"name": "Colonial House",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744884,
+"lon": -73.99997,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5275169326",
+"name": "Howard Johnson Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.668595,
+"lon": -73.781288,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5279616841",
+"name": "John Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760219,
+"lon": -73.834305,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5281899576",
+"name": "Best Western",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761845,
+"lon": -73.760845,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5281963249",
+"name": "Heritage Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.743283,
+"lon": -73.990036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5296021049",
+"name": "St Nicholas Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.830697,
+"lon": -73.941636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5312845219",
+"name": "Haven Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715401,
+"lon": -73.860082,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5356822882",
+"name": "The Mark",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.775317,
+"lon": -73.96326,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5415641574",
+"name": "Orchard Street Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.721147,
+"lon": -73.988855,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5425887871",
+"name": "SpringHill Suites Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758234,
+"lon": -73.857395,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5452641060",
+"name": "Flushing Meadows hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752126,
+"lon": -73.85358,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5474022221",
+"name": "Hotel Riu Plaza New York Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760213,
+"lon": -73.988191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5490015829",
+"name": "Flushing Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762084,
+"lon": -73.831626,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5652846284",
+"name": "Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.666367,
+"lon": -73.780192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5694655124",
+"name": "Elmhurst Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748014,
+"lon": -73.884792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5749566253",
+"name": "Mercer Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.724912,
+"lon": -73.998643,
+"source": "openstreetmap",
+"ref": "Q7751035"
+},
+{
+"id": "osm:node/5758246021",
+"name": "Hotel Hayden",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746875,
+"lon": -73.992151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5801872753",
+"name": "Four Points by Sheraton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.707458,
+"lon": -74.006455,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5802781398",
+"name": "Best Western",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759762,
+"lon": -73.832793,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5804901025",
+"name": "Duane Street Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715988,
+"lon": -74.007339,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5935797285",
+"name": "The Hoxton, Williamsburg",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.720828,
+"lon": -73.958782,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6013503382",
+"name": "Avalon Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74663,
+"lon": -73.984595,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6030762121",
+"name": "Sheraton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.720859,
+"lon": -74.004268,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6150552527",
+"name": "The Gardens Sonesta ES Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764387,
+"lon": -73.96311,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6150564513",
+"name": "The Fifty Sonesta Select",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756149,
+"lon": -73.97089,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6150575536",
+"name": "The Shelburne Sonesta",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748443,
+"lon": -73.978056,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6190406585",
+"name": "Ramada Yonkers",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.955967,
+"lon": -73.864896,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6224227897",
+"name": "McCarren Hotel & Pool",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.720906,
+"lon": -73.955531,
+"source": "openstreetmap",
+"ref": "Q111395096"
+},
+{
+"id": "osm:node/6227799210",
+"name": "TWA Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.645769,
+"lon": -73.777674,
+"source": "openstreetmap",
+"ref": "Q47321188"
+},
+{
+"id": "osm:node/6236928048",
+"name": "Sago Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719493,
+"lon": -73.989937,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6262714386",
+"name": "hotel mela",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756516,
+"lon": -73.984341,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6288548793",
+"name": "Soho Garden Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719021,
+"lon": -74.001668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6296048085",
+"name": "Marco LaGuardia Hotel & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.763465,
+"lon": -73.831036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6296847387",
+"name": "Ramada",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.656522,
+"lon": -73.62321,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6309444106",
+"name": "Courtyard New York Downtown Manhattan/World Trade Center Area",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.708272,
+"lon": -74.013619,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6479506185",
+"name": "Club Quarters Hotel at World Trade Center",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.70979,
+"lon": -74.013891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6564006743",
+"name": "The Pod Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758498,
+"lon": -73.993228,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6611254406",
+"name": "Club Quarter Hôtel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755992,
+"lon": -73.981264,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6615272826",
+"name": "The Hotel @ Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757114,
+"lon": -73.981296,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6630276322",
+"name": "The Industrialist",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.677781,
+"lon": -73.983617,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6702620776",
+"name": "Park Terrace Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752451,
+"lon": -73.982974,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6928864652",
+"name": "Oyo Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.699648,
+"lon": -73.810943,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6953084786",
+"name": "Archer Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.779888,
+"lon": -74.426974,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7026934319",
+"name": "The Henry Norman Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.728028,
+"lon": -73.944251,
+"source": "openstreetmap",
+"ref": "Q111395098"
+},
+{
+"id": "osm:node/7058179832",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750121,
+"lon": -73.937292,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7078649959",
+"name": "East Village Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.728427,
+"lon": -73.985173,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7156301612",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.667228,
+"lon": -73.794158,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7156301617",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.667408,
+"lon": -73.794896,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7415479526",
+"name": "Hilton Garden Inn Midtown Park Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746814,
+"lon": -73.982336,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7523892446",
+"name": "Hotel Nyack",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.094754,
+"lon": -73.930963,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7747395789",
+"name": "Paramount Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759245,
+"lon": -73.986923,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7799196906",
+"name": "Fairfield Inn & Suites New York Queens/Jamaica",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.701012,
+"lon": -73.805184,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7799196913",
+"name": "Residence Inn New York JFK Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.667954,
+"lon": -73.79666,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7799209411",
+"name": "Four Points by Sheraton Flushing",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76486,
+"lon": -73.832414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7868765654",
+"name": "The Franklin",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.779588,
+"lon": -73.953999,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8095210058",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.662896,
+"lon": -74.417253,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8499200881",
+"name": "The Opus Westchester, Autograph Collection",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.03289,
+"lon": -73.767306,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8587042215",
+"name": "Now Now",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.726083,
+"lon": -73.992151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8622609142",
+"name": "The SoLita SoHo Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719837,
+"lon": -73.998914,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8783820872",
+"name": "Garden Plaza Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.9075,
+"lon": -74.097983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8789014418",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.090225,
+"lon": -73.995159,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8789019371",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.101712,
+"lon": -74.028178,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8805837307",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.054664,
+"lon": -73.822424,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8808753151",
+"name": "Walker Hotel Tribeca",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.718348,
+"lon": -74.00214,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8931429663",
+"name": "Corona Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752345,
+"lon": -73.853743,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9018305569",
+"name": "Leon Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.71604,
+"lon": -73.995222,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9095733851",
+"name": "The Beekman, A Thompson Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.711033,
+"lon": -74.006936,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9105695788",
+"name": "Madison Les Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.712355,
+"lon": -73.992681,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9325661454",
+"name": "tba",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756878,
+"lon": -73.99323,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9423683677",
+"name": "Equinox",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754471,
+"lon": -74.002416,
+"source": "openstreetmap",
+"ref": "Q111394932"
+},
+{
+"id": "osm:node/9466649181",
+"name": "Eastern Mirage Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757272,
+"lon": -73.823898,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9543354337",
+"name": "Navy Lodge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.598731,
+"lon": -74.062177,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9652327519",
+"name": "The Wall Street Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705483,
+"lon": -74.007574,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9765590687",
+"name": "Marina Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.68786,
+"lon": -73.918797,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9906583737",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.6988,
+"lon": -73.800788,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9923066116",
+"name": "Truss Hotel Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756583,
+"lon": -73.994499,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9968004717",
+"name": "Asiatic Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761172,
+"lon": -73.832427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10003182621",
+"name": "Residence Inn Orangeburg Rockland/Bergen",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.038863,
+"lon": -73.948661,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10109915579",
+"name": "The Lounge at Watt Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.605943,
+"lon": -74.275662,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10158815517",
+"name": "Astoria Inn LaGuardia Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.768281,
+"lon": -73.911678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10213036731",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.586782,
+"lon": -74.191014,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10357823727",
+"name": "Franklin Guesthouse",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.733003,
+"lon": -73.957889,
+"source": "openstreetmap",
+"ref": "Q111395090"
+},
+{
+"id": "osm:node/10587759216",
+"name": "EnVue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.776993,
+"lon": -74.011339,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10699464134",
+"name": "Loews Regency",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764521,
+"lon": -73.96911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10751819501",
+"name": "Linden Motor Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.648397,
+"lon": -74.223595,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11030790954",
+"name": "Casa Cipriani New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.701058,
+"lon": -74.011976,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11034907911",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.777619,
+"lon": -74.011222,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11048911149",
+"name": "Moxy",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719191,
+"lon": -73.994228,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11148643129",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.102201,
+"lon": -74.022813,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11157772487",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.721702,
+"lon": -73.98769,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11226171700",
+"name": "Arlo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755668,
+"lon": -73.993609,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11509114969",
+"name": "Residence Inn New York Downtown Manhattan/World Trade Center Area",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709566,
+"lon": -74.009795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11524814891",
+"name": "42-59 Crescent Street Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748992,
+"lon": -73.941844,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11645497589",
+"name": "Latisha House",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.658589,
+"lon": -73.894207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11663319552",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.877928,
+"lon": -73.87147,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11663319555",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.954476,
+"lon": -73.848775,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11748989360",
+"name": "Moxy NYC Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752228,
+"lon": -73.989264,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11765095578",
+"name": "Springhill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758115,
+"lon": -73.944029,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11850467068",
+"name": "Courtyard New York Manhattan/Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753622,
+"lon": -73.986166,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11862536064",
+"name": "The High Line Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745931,
+"lon": -74.005017,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11899462035",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.713251,
+"lon": -73.992887,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11954802577",
+"name": "Hotel de Point",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.781405,
+"lon": -73.840745,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11954802578",
+"name": "voco Fiorello LaGuardia East",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.781386,
+"lon": -73.840843,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11979354947",
+"name": "La Quinta",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758677,
+"lon": -73.943294,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12064166436",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.927289,
+"lon": -73.853849,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12106911201",
+"name": "Moderne Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76516,
+"lon": -73.982929,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12273325701",
+"name": "Elysée New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759908,
+"lon": -73.973171,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12273452602",
+"name": "Lowell Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.765713,
+"lon": -73.969248,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12300169234",
+"name": "The Artezen",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709629,
+"lon": -74.008699,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12326900425",
+"name": "Off Soho Suites Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.721296,
+"lon": -73.992679,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12495990801",
+"name": "Motto by Hilton Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75891,
+"lon": -73.983391,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12540015996",
+"name": "The Old Bermuda Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.553635,
+"lon": -74.217348,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12544896793",
+"name": "Hampton Inn & Suites Staten Island",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.613206,
+"lon": -74.178707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12715466601",
+"name": "Motto by Hilton Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758912,
+"lon": -73.98339,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12770917770",
+"name": "The Madison Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.777525,
+"lon": -74.444689,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12815082597",
+"name": "Wyndham Garden",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.732343,
+"lon": -73.866326,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12847527227",
+"name": "Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756642,
+"lon": -73.988839,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12981270965",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.873748,
+"lon": -74.422239,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12984861715",
+"name": "Courtyard New York Manhattan/Central Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764375,
+"lon": -73.982685,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12990538056",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.639697,
+"lon": -74.131891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13007391801",
+"name": "Hotel 1080",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.694418,
+"lon": -73.931,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13012209901",
+"name": "Civilian Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761514,
+"lon": -73.987771,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13069250996",
+"name": "Riviera Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.724459,
+"lon": -74.184473,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13124831501",
+"name": "Placemakr Wall Street",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.704912,
+"lon": -74.006334,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13361377026",
+"name": "Kimpton Theta New York - Times Square by IHG",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761364,
+"lon": -73.986508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13363181665",
+"name": "Millennium Premier Hotel New York Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756893,
+"lon": -73.984309,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13370753398",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.66537,
+"lon": -73.807475,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13415843343",
+"name": "The Shoreham",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762524,
+"lon": -73.976349,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13433380153",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.650601,
+"lon": -73.957354,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13446122648",
+"name": "Untitled",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.72188,
+"lon": -73.992792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13482821702",
+"name": "faena hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74472,
+"lon": -74.00735,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13538103701",
+"name": "Riverside Tower Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.78563,
+"lon": -73.98174,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13628862169",
+"name": "Long Beach Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.585048,
+"lon": -73.652141,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13891609501",
+"name": "Pointe Plaza Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.699249,
+"lon": -73.959092,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13906809502",
+"name": "The Ridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.722942,
+"lon": -73.989337,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13915696741",
+"name": "Tribeca Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.708364,
+"lon": -74.01358,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13991571083",
+"name": "Hotel Scherman",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760418,
+"lon": -73.989707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14053098599",
+"name": "The Manhattan Club",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764943,
+"lon": -73.981256,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14093069501",
+"name": "The Bayard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755694,
+"lon": -73.972069,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14148151901",
+"name": "The Flat NYC - Hotel & Event Space",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.743105,
+"lon": -73.990642,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14181244447",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.548532,
+"lon": -74.327335,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14191381901",
+"name": "河 奶奶食堂",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.780399,
+"lon": -73.533513,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14287456101",
+"name": "Moxy NYC Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.710718,
+"lon": -74.007843,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14481772301",
+"name": "Voco Time Square South",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754286,
+"lon": -73.994224,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/27111276",
+"name": "Courtyard Jersey City Newport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.727559,
+"lon": -74.033917,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/27111277",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.723579,
+"lon": -74.036756,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/27111278",
+"name": "The Westin Jersey City Newport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.724957,
+"lon": -74.036326,
+"source": "openstreetmap",
+"ref": "Q111394929"
+},
+{
+"id": "osm:way/27151977",
+"name": "W Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.739204,
+"lon": -74.027657,
+"source": "openstreetmap",
+"ref": "Q124024890"
+},
+{
+"id": "osm:way/46132353",
+"name": "Holiday Inn Express Ramsey-Mahwah",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.065456,
+"lon": -74.12936,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/46135541",
+"name": "Best Western - the Inn at Ramsey",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.07152,
+"lon": -74.141047,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/46145185",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.089461,
+"lon": -74.154538,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/51653646",
+"name": "Marriott Newark Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.692306,
+"lon": -74.181744,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/85393997",
+"name": "Waldorf Astoria New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756502,
+"lon": -73.973361,
+"source": "openstreetmap",
+"ref": "Q1123997"
+},
+{
+"id": "osm:way/96660309",
+"name": "Homestead Studio Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.538325,
+"lon": -74.299414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/143858914",
+"name": "The Hotel Edison NYC",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75964,
+"lon": -73.986337,
+"source": "openstreetmap",
+"ref": "Q14706412"
+},
+{
+"id": "osm:way/144919873",
+"name": "InterContinental New York Barclay",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755752,
+"lon": -73.973512,
+"source": "openstreetmap",
+"ref": "Q6044880"
+},
+{
+"id": "osm:way/145427087",
+"name": "Hilton New York Midtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762454,
+"lon": -73.979714,
+"source": "openstreetmap",
+"ref": "Q2632341"
+},
+{
+"id": "osm:way/150520452",
+"name": "Trump International Hotel and Tower",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.769121,
+"lon": -73.981544,
+"source": "openstreetmap",
+"ref": "Q1783427"
+},
+{
+"id": "osm:way/162755457",
+"name": "Baccarat Hotel New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760807,
+"lon": -73.977364,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/162764018",
+"name": "Lotte New York Palace",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757987,
+"lon": -73.974918,
+"source": "openstreetmap",
+"ref": "Q7753810"
+},
+{
+"id": "osm:way/163474780",
+"name": "New York Marriott Marquis",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758599,
+"lon": -73.98626,
+"source": "openstreetmap",
+"ref": "Q7013741"
+},
+{
+"id": "osm:way/184240416",
+"name": "Allegria Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.5843,
+"lon": -73.666412,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/189256738",
+"name": "The Kenilworth",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.677271,
+"lon": -74.279905,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/201828690",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.537005,
+"lon": -74.294606,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/204592355",
+"name": "Delta Hotels Woodbridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.557315,
+"lon": -74.311352,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/207556738",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.71827,
+"lon": -73.986209,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/218348086",
+"name": "Club Quarters",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759972,
+"lon": -73.977785,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/219541897",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753022,
+"lon": -73.934104,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/221413966",
+"name": "The Garden City Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.724589,
+"lon": -73.640709,
+"source": "openstreetmap",
+"ref": "Q5522210"
+},
+{
+"id": "osm:way/226070923",
+"name": "Fairfield Inn East Rutherford Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.829591,
+"lon": -74.083903,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/226070924",
+"name": "Residence Inn East Rutherford Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.828193,
+"lon": -74.083137,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229361976",
+"name": "Holiday Inn Express Haskell-Wayne Area",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.017661,
+"lon": -74.301581,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/230056183",
+"name": "Renaissance Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.811502,
+"lon": -74.104101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/234059675",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.789911,
+"lon": -74.049772,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/236107988",
+"name": "Eventi",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.747096,
+"lon": -73.99015,
+"source": "openstreetmap",
+"ref": "Q5416740"
+},
+{
+"id": "osm:way/238320858",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.763989,
+"lon": -73.994564,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/239019191",
+"name": "Marriott Glenpointe",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.872323,
+"lon": -74.00525,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/239020210",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.851942,
+"lon": -74.013775,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/239020216",
+"name": "Hampton Inn Ridgefield Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.844661,
+"lon": -74.014655,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/239362959",
+"name": "Baymont Pompton Plains/Wayne",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.955132,
+"lon": -74.27917,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/239369239",
+"name": "Days Inn Wayne",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.947629,
+"lon": -74.273051,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/239914566",
+"name": "Ramada Wayne Fairfield Area",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.893015,
+"lon": -74.245707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240666320",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746127,
+"lon": -73.602193,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240714259",
+"name": "Hilton Garden Inn Westbury",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746144,
+"lon": -73.589556,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240725137",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74646,
+"lon": -74.164838,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241824287",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.614956,
+"lon": -74.176438,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241830483",
+"name": "Country Inn & Suites by Radisson",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.586491,
+"lon": -74.19047,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241830498",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.586231,
+"lon": -74.190071,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241845922",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.680574,
+"lon": -73.983555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241846001",
+"name": "Essence Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.679235,
+"lon": -73.983147,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241846076",
+"name": "New York Marriott at the Brooklyn Bridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.693844,
+"lon": -73.988019,
+"source": "openstreetmap",
+"ref": "Q111395085"
+},
+{
+"id": "osm:way/241850500",
+"name": "Hotel le Bleu",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.673268,
+"lon": -73.987102,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/244974577",
+"name": "Long Island Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.723596,
+"lon": -73.587654,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/245924594",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.045915,
+"lon": -73.943706,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247443046",
+"name": "Ramada",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.608578,
+"lon": -74.146592,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247611043",
+"name": "Bk Way Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.679677,
+"lon": -73.87761,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247841540",
+"name": "The Bowery Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.726038,
+"lon": -73.991456,
+"source": "openstreetmap",
+"ref": "Q30681477"
+},
+{
+"id": "osm:way/247861602",
+"name": "Hyatt Union Square New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.733424,
+"lon": -73.990224,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247865135",
+"name": "Sixty SoHo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.72394,
+"lon": -74.003072,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247866641",
+"name": "Crosby Street Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.723003,
+"lon": -73.997412,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247892575",
+"name": "NoMo SoHo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719744,
+"lon": -73.999815,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247979630",
+"name": "Inn At Great Neck",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.786357,
+"lon": -73.729092,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248143642",
+"name": "The Evelyn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74397,
+"lon": -73.986988,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248143652",
+"name": "The Ned",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74494,
+"lon": -73.988486,
+"source": "openstreetmap",
+"ref": "Q55635426"
+},
+{
+"id": "osm:way/248143769",
+"name": "Flatiron Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74402,
+"lon": -73.989262,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248144051",
+"name": "Holiday Inn Manhattan",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745416,
+"lon": -73.992232,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248144105",
+"name": "The Chelsean New York Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744912,
+"lon": -73.994254,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248144136",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746178,
+"lon": -73.991448,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248144156",
+"name": "Motto By Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744088,
+"lon": -73.99292,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248156242",
+"name": "Aloft - W Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.691699,
+"lon": -73.984672,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248156247",
+"name": "Sheraton Brooklyn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.691484,
+"lon": -73.984661,
+"source": "openstreetmap",
+"ref": "Q111395088"
+},
+{
+"id": "osm:way/248156251",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.691226,
+"lon": -73.984096,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248178053",
+"name": "The Brooklyn Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.678843,
+"lon": -73.951178,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248178075",
+"name": "La Quinta",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.678736,
+"lon": -73.95013,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248240942",
+"name": "Essence Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.663557,
+"lon": -73.997557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248241016",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.663651,
+"lon": -73.996116,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248514371",
+"name": "Best Western Gregory Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.62437,
+"lon": -74.027332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248547990",
+"name": "Paramount Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.728001,
+"lon": -73.70802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248562072",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.583936,
+"lon": -73.932387,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248594811",
+"name": "Hotel Pergola",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.708691,
+"lon": -73.776936,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248771367",
+"name": "Hotel MB",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.716679,
+"lon": -73.994944,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/248771393",
+"name": "Wyndham Garden Chinatown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.717042,
+"lon": -73.995163,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249041777",
+"name": "Club Wyndham",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752708,
+"lon": -73.972443,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249577635",
+"name": "Insignia Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.635736,
+"lon": -74.011113,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249592262",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.650996,
+"lon": -74.011767,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249606232",
+"name": "L Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.657243,
+"lon": -74.002833,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249606359",
+"name": "Liberty View Brooklyn Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.658611,
+"lon": -74.000457,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249606386",
+"name": "Hotel BPM",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.65661,
+"lon": -74.003298,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249606390",
+"name": "GLo Best Western Brooklyn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.657687,
+"lon": -74.001345,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249606612",
+"name": "Brooklyn Way Hotel Prospect Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.660323,
+"lon": -73.998638,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249606814",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.652224,
+"lon": -74.004992,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249606905",
+"name": "Wyndham Garden",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.651864,
+"lon": -74.004502,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249623363",
+"name": "Phoenix Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.65108,
+"lon": -74.003284,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249657360",
+"name": "W Hotels",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.73658,
+"lon": -73.98854,
+"source": "openstreetmap",
+"ref": "Q5551912"
+},
+{
+"id": "osm:way/249664609",
+"name": "Four Points by Sheraton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.72694,
+"lon": -74.006122,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249664631",
+"name": "The Dominick",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.725321,
+"lon": -74.005496,
+"source": "openstreetmap",
+"ref": "Q7847781"
+},
+{
+"id": "osm:way/249665040",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.727547,
+"lon": -74.005809,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249786505",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.634577,
+"lon": -73.967749,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249796859",
+"name": "Brooklyn Vybe Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.646008,
+"lon": -73.958422,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249848265",
+"name": "Hotel Mulberry",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715217,
+"lon": -73.999366,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249979925",
+"name": "Artel 535",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.692125,
+"lon": -73.927667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/249979930",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.692121,
+"lon": -73.927209,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250052699",
+"name": "AMTD Idea Tribeca Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.7208,
+"lon": -74.005622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250052719",
+"name": "Roxy Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719371,
+"lon": -74.004786,
+"source": "openstreetmap",
+"ref": "Q19878317"
+},
+{
+"id": "osm:way/250227114",
+"name": "Imperial Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.676501,
+"lon": -73.900209,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250231817",
+"name": "Hotel Omega",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.677475,
+"lon": -73.896968,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250266597",
+"name": "The Ludlow Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.721828,
+"lon": -73.987195,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250266732",
+"name": "Hotel on Rivington",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719777,
+"lon": -73.98809,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250266779",
+"name": "The Redford Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.720321,
+"lon": -73.988024,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250267770",
+"name": "Blue Moon Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.718572,
+"lon": -73.989733,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250268016",
+"name": "Hotel Richland",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.714739,
+"lon": -73.993082,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250325740",
+"name": "Mirage Brooklyn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.677849,
+"lon": -73.943315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250351703",
+"name": "Condor Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.697434,
+"lon": -73.958928,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250366572",
+"name": "Atlantic Motor Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.677196,
+"lon": -73.931603,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250372703",
+"name": "Hampton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.695678,
+"lon": -73.983958,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250490286",
+"name": "Hotel Gansevoort",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.739877,
+"lon": -74.005733,
+"source": "openstreetmap",
+"ref": "Q5911516"
+},
+{
+"id": "osm:way/250490358",
+"name": "The Standard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740853,
+"lon": -74.008166,
+"source": "openstreetmap",
+"ref": "Q14707458"
+},
+{
+"id": "osm:way/250490393",
+"name": "Soho House New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740586,
+"lon": -74.006031,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/251410778",
+"name": "Best Western Plus Murray Hill Inn and Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.699119,
+"lon": -74.403143,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/255739214",
+"name": "Best Western",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.657905,
+"lon": -73.648612,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/255840705",
+"name": "Residence Inn by Marriott Saddle River",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.036525,
+"lon": -74.113992,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/256763965",
+"name": "Westfield Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.649738,
+"lon": -74.349102,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/257502397",
+"name": "World of Blue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.805135,
+"lon": -74.078508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/257502400",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.805369,
+"lon": -74.075795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/258619232",
+"name": "W Times Square Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759391,
+"lon": -73.985657,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/259492801",
+"name": "Courtyard Downtown Newark",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.733495,
+"lon": -74.172915,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/259492807",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.735423,
+"lon": -74.165204,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/259774436",
+"name": "Hyatt Regency Jersey City on the Hudson",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.717095,
+"lon": -74.031602,
+"source": "openstreetmap",
+"ref": "Q111394931"
+},
+{
+"id": "osm:way/260180778",
+"name": "Hyatt Centric Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757569,
+"lon": -73.984024,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/262154395",
+"name": "Residence Inn Wayne",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.964921,
+"lon": -74.225075,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264624844",
+"name": "Chelsea Pines Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740369,
+"lon": -74.003365,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264624845",
+"name": "Hotel 309",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740247,
+"lon": -74.003091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264625640",
+"name": "Dream Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.742288,
+"lon": -74.003436,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264625648",
+"name": "Maritime Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.742436,
+"lon": -74.003867,
+"source": "openstreetmap",
+"ref": "Q6765810"
+},
+{
+"id": "osm:way/264649355",
+"name": "Hampton Inn Manhattan/Times Square South",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.743636,
+"lon": -73.993094,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264649395",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744149,
+"lon": -73.994316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264656535",
+"name": "Hotel Alameda High Line",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750445,
+"lon": -74.003396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264674579",
+"name": "Midtown West Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749951,
+"lon": -73.99565,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264678451",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74834,
+"lon": -73.994617,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264685121",
+"name": "Moxy NYC Chelsea",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746458,
+"lon": -73.990958,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264685131",
+"name": "Hampton Inn Manhattan-Madison Square Garden Area",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748043,
+"lon": -73.990183,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264685133",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746651,
+"lon": -73.99141,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264685140",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746812,
+"lon": -73.99171,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264685147",
+"name": "Courtyard Marriot",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748224,
+"lon": -73.991191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264685212",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746964,
+"lon": -73.991409,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264752132",
+"name": "Hotel 17",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.734914,
+"lon": -73.984554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264761245",
+"name": "Lex Hotel NYC",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740958,
+"lon": -73.983407,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264867495",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75469,
+"lon": -73.998651,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265042483",
+"name": "Best Western Premier",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745302,
+"lon": -73.985533,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265042555",
+"name": "Ace Hotel New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745656,
+"lon": -73.98824,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265147726",
+"name": "Park Lane New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764854,
+"lon": -73.975393,
+"source": "openstreetmap",
+"ref": "Q18155724"
+},
+{
+"id": "osm:way/265147729",
+"name": "The Ritz-Carlton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.765162,
+"lon": -73.976034,
+"source": "openstreetmap",
+"ref": "Q5911999"
+},
+{
+"id": "osm:way/265147735",
+"name": "JW Marriott Essex House",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.766172,
+"lon": -73.978511,
+"source": "openstreetmap",
+"ref": "Q6109252"
+},
+{
+"id": "osm:way/265147962",
+"name": "AKA Central Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764305,
+"lon": -73.975667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265147973",
+"name": "1 Hotel Central Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764709,
+"lon": -73.976507,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265148508",
+"name": "West 57th Street",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764373,
+"lon": -73.977933,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265148531",
+"name": "Thompson Central Park New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764325,
+"lon": -73.978476,
+"source": "openstreetmap",
+"ref": "Q96398432"
+},
+{
+"id": "osm:way/265149283",
+"name": "The Peninsula New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761625,
+"lon": -73.975418,
+"source": "openstreetmap",
+"ref": "Q2413390"
+},
+{
+"id": "osm:way/265149284",
+"name": "Warwick Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76245,
+"lon": -73.978093,
+"source": "openstreetmap",
+"ref": "Q7971165"
+},
+{
+"id": "osm:way/265150609",
+"name": "The Luxury Collection Hotel Manhattan Midtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.763456,
+"lon": -73.980508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265151113",
+"name": "Da Vinci Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.765637,
+"lon": -73.983001,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265151157",
+"name": "Park Central Hotel New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764716,
+"lon": -73.981191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265151169",
+"name": "Dream Midtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764433,
+"lon": -73.981945,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265152155",
+"name": "6 Columbus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.767483,
+"lon": -73.983194,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265159067",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745037,
+"lon": -73.933864,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265159068",
+"name": "Fairfield Inn Long Island City/Manhattan View",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.736227,
+"lon": -73.936741,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265159244",
+"name": "Holiday Inn Express Long Island City E",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.736944,
+"lon": -73.936367,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265159321",
+"name": "City View Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.736167,
+"lon": -73.934213,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265258287",
+"name": "New Yorker by Lotte Hotels",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752745,
+"lon": -73.993669,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265260814",
+"name": "The Hotel @ 5th Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.747824,
+"lon": -73.986503,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265260820",
+"name": "Life Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.747219,
+"lon": -73.986997,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265260910",
+"name": "Hotel Wolcott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746621,
+"lon": -73.986705,
+"source": "openstreetmap",
+"ref": "Q5912116"
+},
+{
+"id": "osm:way/265260913",
+"name": "Hotel Stanford",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748233,
+"lon": -73.987464,
+"source": "openstreetmap",
+"ref": "Q5911845"
+},
+{
+"id": "osm:way/265260921",
+"name": "nyma",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74727,
+"lon": -73.986346,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265260929",
+"name": "Hyatt Herald Square New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746989,
+"lon": -73.987677,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265260930",
+"name": "Martinique New York on Broadway, Curio Collection by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748456,
+"lon": -73.987718,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265261748",
+"name": "The Marmara Park Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745272,
+"lon": -73.981623,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265261769",
+"name": "Hotel 31",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.744563,
+"lon": -73.981805,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265261806",
+"name": "Hotel 32 32",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746041,
+"lon": -73.983427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265261807",
+"name": "HGU",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746002,
+"lon": -73.98332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265261826",
+"name": "Hotel AKA",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745584,
+"lon": -73.984203,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265272951",
+"name": "Crowne Plaza HY36 Midtown Manhattan",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753738,
+"lon": -73.993746,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265272953",
+"name": "EVEN Hotel New York - Times Square South",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753483,
+"lon": -73.99387,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265272965",
+"name": "Staypineapple",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754314,
+"lon": -73.993926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265272968",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753935,
+"lon": -73.994205,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265272997",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755263,
+"lon": -73.997351,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265276939",
+"name": "Henn Na Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752386,
+"lon": -73.991201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265282680",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754489,
+"lon": -73.992562,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296128",
+"name": "Doxie Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754711,
+"lon": -73.991079,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296131",
+"name": "Artel Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755716,
+"lon": -73.991569,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296137",
+"name": "Element",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755837,
+"lon": -73.991788,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296151",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75555,
+"lon": -73.993029,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296155",
+"name": "Delta Hotels by Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756534,
+"lon": -73.992706,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296161",
+"name": "Distrikt Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756594,
+"lon": -73.992869,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296163",
+"name": "DoubleTree by Hilton Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756689,
+"lon": -73.993074,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296251",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756054,
+"lon": -73.993486,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296263",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756252,
+"lon": -73.992847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296268",
+"name": "Holiday Inn Express New York City Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756354,
+"lon": -73.993089,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296275",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756305,
+"lon": -73.992972,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265296309",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755315,
+"lon": -73.991788,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301854",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75114,
+"lon": -73.984582,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301856",
+"name": "Hotel Hendricks",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751781,
+"lon": -73.984081,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301877",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751179,
+"lon": -73.984687,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301882",
+"name": "Grayson",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752019,
+"lon": -73.983913,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301889",
+"name": "Marriott Vacation Club, New York City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751273,
+"lon": -73.98482,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301922",
+"name": "The Draper",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750437,
+"lon": -73.983981,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301933",
+"name": "The Gregorian New York City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74971,
+"lon": -73.98609,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301939",
+"name": "The Kixby",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75013,
+"lon": -73.985951,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301987",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750343,
+"lon": -73.986351,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301995",
+"name": "Embassy Suites by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751213,
+"lon": -73.985903,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265301998",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750424,
+"lon": -73.986548,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265302164",
+"name": "Archer Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75204,
+"lon": -73.984697,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265302168",
+"name": "The Knickerbocker Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755243,
+"lon": -73.986027,
+"source": "openstreetmap",
+"ref": "Q4642538"
+},
+{
+"id": "osm:way/265318790",
+"name": "Skyline Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764599,
+"lon": -73.992554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265320185",
+"name": "Ramada",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759557,
+"lon": -73.990677,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265331289",
+"name": "Washington Jefferson Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.763164,
+"lon": -73.986784,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265338414",
+"name": "Belvedere Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761701,
+"lon": -73.988016,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265343855",
+"name": "The Empire Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.771336,
+"lon": -73.982717,
+"source": "openstreetmap",
+"ref": "Q16985502"
+},
+{
+"id": "osm:way/265345338",
+"name": "Four Seasons Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762305,
+"lon": -73.971273,
+"source": "openstreetmap",
+"ref": "Q992616"
+},
+{
+"id": "osm:way/265345371",
+"name": "Sherry Netherlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76431,
+"lon": -73.97253,
+"source": "openstreetmap",
+"ref": "Q2414200"
+},
+{
+"id": "osm:way/265345851",
+"name": "The Pierre",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.765079,
+"lon": -73.971664,
+"source": "openstreetmap",
+"ref": "Q7757079"
+},
+{
+"id": "osm:way/265424275",
+"name": "Courtyard New York Manhattan/Fifth Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752098,
+"lon": -73.981076,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265424380",
+"name": "Hyatt Centric 39th & 5th New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750928,
+"lon": -73.981692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265438048",
+"name": "AKA Sutton Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757869,
+"lon": -73.964571,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265451685",
+"name": "Beekman Tower",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753331,
+"lon": -73.966082,
+"source": "openstreetmap",
+"ref": "Q4879827"
+},
+{
+"id": "osm:way/265483493",
+"name": "Hilton Garden Inn New York/Manhattan-Midtown East",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756647,
+"lon": -73.969441,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265483607",
+"name": "The Pod Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755718,
+"lon": -73.969104,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265516385",
+"name": "United Nations Apartment Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751371,
+"lon": -73.97054,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265864902",
+"name": "Seton Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749645,
+"lon": -73.976285,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265864905",
+"name": "Pod 39",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749405,
+"lon": -73.976574,
+"source": "openstreetmap",
+"ref": "Q124135292"
+},
+{
+"id": "osm:way/265864912",
+"name": "Murray Hill East Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749278,
+"lon": -73.976315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265875541",
+"name": "Pestana Park Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75087,
+"lon": -73.980075,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265875558",
+"name": "The William",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75047,
+"lon": -73.980254,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265875622",
+"name": "Dylan Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751603,
+"lon": -73.979125,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265875634",
+"name": "The Kitano New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749603,
+"lon": -73.980007,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265875639",
+"name": "Library Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752125,
+"lon": -73.979405,
+"source": "openstreetmap",
+"ref": "Q6542503"
+},
+{
+"id": "osm:way/265875646",
+"name": "NH Collection New York Madison Avenue",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749967,
+"lon": -73.980946,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265883452",
+"name": "EVEN Hotel Midtown East",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751837,
+"lon": -73.972358,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265884383",
+"name": "The Bernic",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754421,
+"lon": -73.972657,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265884385",
+"name": "San Carlos",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755894,
+"lon": -73.971531,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265884389",
+"name": "Hotel 48LEX",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755314,
+"lon": -73.972916,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265884390",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754714,
+"lon": -73.97258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265884394",
+"name": "The Lexington",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754896,
+"lon": -73.973022,
+"source": "openstreetmap",
+"ref": "Q18157223"
+},
+{
+"id": "osm:way/265884678",
+"name": "Doubletree by Hilton Hotel Metropolitan",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756658,
+"lon": -73.971425,
+"source": "openstreetmap",
+"ref": "Q112623493"
+},
+{
+"id": "osm:way/265884680",
+"name": "The Kimberly",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756341,
+"lon": -73.971373,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265884682",
+"name": "The Benjamin Royal Sonesta New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756593,
+"lon": -73.971989,
+"source": "openstreetmap",
+"ref": "Q45064066"
+},
+{
+"id": "osm:way/265943080",
+"name": "The Carvi Hotel New York, Ascend Hotel Collection",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759065,
+"lon": -73.969355,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/265947371",
+"name": "Grand Hyatt New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752045,
+"lon": -73.976336,
+"source": "openstreetmap",
+"ref": "Q5594659"
+},
+{
+"id": "osm:way/266010285",
+"name": "Gotham Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755402,
+"lon": -73.978094,
+"source": "openstreetmap",
+"ref": "Q5587799"
+},
+{
+"id": "osm:way/266034045",
+"name": "InterContinental New York Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758591,
+"lon": -73.989579,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266034056",
+"name": "The Westin",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757434,
+"lon": -73.989089,
+"source": "openstreetmap",
+"ref": "Q123516111"
+},
+{
+"id": "osm:way/266084216",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75648,
+"lon": -73.992508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266084217",
+"name": "Four Points by Sheraton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756414,
+"lon": -73.992348,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266097831",
+"name": "Aliz Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756108,
+"lon": -73.991694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266108507",
+"name": "Homewood Suites by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754267,
+"lon": -73.993083,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266108508",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754455,
+"lon": -73.993615,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266143309",
+"name": "Hampton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755612,
+"lon": -73.988609,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266143348",
+"name": "Margaritaville Resort Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755061,
+"lon": -73.988124,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266149308",
+"name": "Cambria Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759473,
+"lon": -73.985853,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266149312",
+"name": "Paramount Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759647,
+"lon": -73.987008,
+"source": "openstreetmap",
+"ref": "Q7135335"
+},
+{
+"id": "osm:way/266149348",
+"name": "The Gallivant Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760523,
+"lon": -73.986382,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266151925",
+"name": "Mayfair",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761176,
+"lon": -73.985968,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266151929",
+"name": "Hyatt Regency Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760636,
+"lon": -73.985112,
+"source": "openstreetmap",
+"ref": "Q5189543"
+},
+{
+"id": "osm:way/266151938",
+"name": "citizenM",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761581,
+"lon": -73.984966,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170533",
+"name": "The Algonquin Hotel Times Square Autograph Collection",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75594,
+"lon": -73.982349,
+"source": "openstreetmap",
+"ref": "Q689447"
+},
+{
+"id": "osm:way/266170536",
+"name": "Casablanca Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756497,
+"lon": -73.985396,
+"source": "openstreetmap",
+"ref": "Q5911733"
+},
+{
+"id": "osm:way/266170538",
+"name": "City Club Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755936,
+"lon": -73.982109,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170539",
+"name": "Broadway @ Times Square Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758127,
+"lon": -73.983436,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170544",
+"name": "45 Times Square Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757447,
+"lon": -73.983801,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170545",
+"name": "Hotel St. James",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757209,
+"lon": -73.983199,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170597",
+"name": "Citadines Connect",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755929,
+"lon": -73.980205,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170604",
+"name": "Hard Rock Hotel New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759715,
+"lon": -73.98328,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170649",
+"name": "DoubleTree by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759983,
+"lon": -73.978162,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170752",
+"name": "Iroquois New York Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755852,
+"lon": -73.981934,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170756",
+"name": "Millennium Hotel Broadway Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757079,
+"lon": -73.984796,
+"source": "openstreetmap",
+"ref": "Q25345177"
+},
+{
+"id": "osm:way/266170757",
+"name": "Night Theater District",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757158,
+"lon": -73.984201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170761",
+"name": "Royalton New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755405,
+"lon": -73.982393,
+"source": "openstreetmap",
+"ref": "Q3446105"
+},
+{
+"id": "osm:way/266170763",
+"name": "Sofitel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755926,
+"lon": -73.981634,
+"source": "openstreetmap",
+"ref": "Q3488860"
+},
+{
+"id": "osm:way/266170764",
+"name": "The Chatwal",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756475,
+"lon": -73.984598,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170765",
+"name": "The Muse New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757781,
+"lon": -73.983778,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170769",
+"name": "Hotel Riu Plaza Manhattan Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758941,
+"lon": -73.983387,
+"source": "openstreetmap",
+"ref": "Q136498781"
+},
+{
+"id": "osm:way/266170772",
+"name": "VOCO Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759445,
+"lon": -73.983973,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170798",
+"name": "The Michelangelo New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761269,
+"lon": -73.982563,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266170799",
+"name": "Sheraton New York Times Square Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762384,
+"lon": -73.981442,
+"source": "openstreetmap",
+"ref": "Q7494693"
+},
+{
+"id": "osm:way/266170800",
+"name": "AKA Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756792,
+"lon": -73.98413,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266206864",
+"name": "The Palladin",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762157,
+"lon": -73.962805,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266212055",
+"name": "Fitzpatrick",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760518,
+"lon": -73.969092,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266233368",
+"name": "Lombardy Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760805,
+"lon": -73.970354,
+"source": "openstreetmap",
+"ref": "Q6669405"
+},
+{
+"id": "osm:way/266233402",
+"name": "Concorde Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759978,
+"lon": -73.970415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266233454",
+"name": "Hotel 57",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760795,
+"lon": -73.969593,
+"source": "openstreetmap",
+"ref": "Q4732143"
+},
+{
+"id": "osm:way/266864017",
+"name": "Plaza Athénée",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.766596,
+"lon": -73.968291,
+"source": "openstreetmap",
+"ref": "Q28206674"
+},
+{
+"id": "osm:way/266898264",
+"name": "The Carlyle",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.774387,
+"lon": -73.96299,
+"source": "openstreetmap",
+"ref": "Q3378613"
+},
+{
+"id": "osm:way/266899058",
+"name": "The Surrey",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.774319,
+"lon": -73.964026,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/266899063",
+"name": "The Mark",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.775316,
+"lon": -73.963259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/267035000",
+"name": "Le Méridien New York, Central Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764575,
+"lon": -73.978469,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/269201903",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.770213,
+"lon": -73.989736,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/269223975",
+"name": "The Phillips Club",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.774516,
+"lon": -73.983139,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/269248862",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.776264,
+"lon": -73.97762,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/269313812",
+"name": "The Lucerne",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.783506,
+"lon": -73.978463,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/270898203",
+"name": "Imperial Court Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.784831,
+"lon": -73.981643,
+"source": "openstreetmap",
+"ref": "Q46842842"
+},
+{
+"id": "osm:way/271800354",
+"name": "Aloft Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.809143,
+"lon": -73.951428,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/274983220",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751451,
+"lon": -73.935117,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275085314",
+"name": "Hotel Moca",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.848568,
+"lon": -73.931283,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275134092",
+"name": "Garner Hotels",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.891668,
+"lon": -74.220825,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275285069",
+"name": "Opera House Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.81492,
+"lon": -73.915634,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275307804",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757443,
+"lon": -73.942903,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277480665",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705074,
+"lon": -74.187315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277848064",
+"name": "The Vine Hotel Bronx",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.881834,
+"lon": -73.864411,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277937723",
+"name": "La Quinta Inn & Suites Clifton - Rutherford",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.826789,
+"lon": -74.134165,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277937745",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.809723,
+"lon": -74.104636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277937982",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.798729,
+"lon": -74.066385,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277937983",
+"name": "Meadowlands Plaza Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.797408,
+"lon": -74.063601,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277956176",
+"name": "Hilton Garden Inn New York/Times Square Central",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755189,
+"lon": -73.985662,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277956177",
+"name": "Renaissance",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751732,
+"lon": -73.991065,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278033597",
+"name": "The Washington New York City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709207,
+"lon": -74.013668,
+"source": "openstreetmap",
+"ref": "Q7958500"
+},
+{
+"id": "osm:way/278033626",
+"name": "Marriott Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709429,
+"lon": -74.014343,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278039445",
+"name": "M Social Hotel New York Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.71113,
+"lon": -74.010217,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278042243",
+"name": "Holiday Inn New York City - Wall Street",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709077,
+"lon": -74.009221,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278053490",
+"name": "The FiDi Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.704229,
+"lon": -74.012268,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278053505",
+"name": "DoubleTree by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.703861,
+"lon": -74.012327,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278053540",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.702973,
+"lon": -74.012234,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278053567",
+"name": "Wall Street Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.704583,
+"lon": -74.010272,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278069551",
+"name": "Radisson Hotel New York Wall Street",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.706736,
+"lon": -74.008908,
+"source": "openstreetmap",
+"ref": "Q111395217"
+},
+{
+"id": "osm:way/278076359",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705589,
+"lon": -74.00723,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278084866",
+"name": "Hampton Inn Manhattan-Seaport-Financial District",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.708901,
+"lon": -74.002032,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278135376",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.786465,
+"lon": -74.044267,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278135381",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.783181,
+"lon": -74.044712,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278135404",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.785647,
+"lon": -74.04511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278138631",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.786405,
+"lon": -74.042454,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278138635",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.788531,
+"lon": -74.043164,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278138647",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.789058,
+"lon": -74.044339,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278138658",
+"name": "SureStay Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.788837,
+"lon": -74.046201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278245531",
+"name": "Hotel Mimosa",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.714134,
+"lon": -73.993784,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278371852",
+"name": "Brooklyn Motor Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.681795,
+"lon": -74.006577,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278371860",
+"name": "The Lodge Red Hook",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.679999,
+"lon": -74.005963,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278404322",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.684574,
+"lon": -74.194076,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278404324",
+"name": "Renaissance Newark Airport Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.683555,
+"lon": -74.194275,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278404325",
+"name": "Crowne Plaza",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.678882,
+"lon": -74.193856,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278728173",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.927065,
+"lon": -74.092736,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/278728595",
+"name": "Ramada Rochelle Park Near Paramus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.918525,
+"lon": -74.086451,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279400339",
+"name": "Sheraton Lincoln Harbor",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758795,
+"lon": -74.023786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279649103",
+"name": "Nova Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.707235,
+"lon": -73.934092,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279772312",
+"name": "The Penny",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715454,
+"lon": -73.952985,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279777213",
+"name": "The Pod",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715346,
+"lon": -73.958856,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279786562",
+"name": "Fairfield Inn & Suites New York Midtown Manhattan/Penn Station",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752271,
+"lon": -73.995108,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280075318",
+"name": "Hotel Le Jolie",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.716578,
+"lon": -73.950803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280122409",
+"name": "Arlo Williamsburg",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.721625,
+"lon": -73.958873,
+"source": "openstreetmap",
+"ref": "Q104529562"
+},
+{
+"id": "osm:way/280146674",
+"name": "Box House Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.737806,
+"lon": -73.953685,
+"source": "openstreetmap",
+"ref": "Q111395092"
+},
+{
+"id": "osm:way/280307181",
+"name": "Pan American Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.73776,
+"lon": -73.884641,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280320813",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740686,
+"lon": -73.901332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280352611",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.743697,
+"lon": -73.927378,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280561702",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.767733,
+"lon": -73.90594,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280642193",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.757614,
+"lon": -73.938415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280642317",
+"name": "Giorgio Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75659,
+"lon": -73.941396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280642397",
+"name": "Sleep Inn Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755924,
+"lon": -73.941198,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280642491",
+"name": "Mayflower Howard Johnson Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756539,
+"lon": -73.94207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280642669",
+"name": "Baymont",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759613,
+"lon": -73.941132,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280645297",
+"name": "Ramada Long Island City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755235,
+"lon": -73.936721,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/280851728",
+"name": "Hilton Garden Inn Secaucus/Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.781536,
+"lon": -74.048097,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281324351",
+"name": "Romer Hell's Kitchen",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.763365,
+"lon": -73.985818,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281330428",
+"name": "LIC Manhattan View",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753232,
+"lon": -73.934376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281330799",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752017,
+"lon": -73.934476,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281332437",
+"name": "LIC Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749409,
+"lon": -73.947192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281332449",
+"name": "Ravel Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75374,
+"lon": -73.948941,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281332493",
+"name": "Z NYC Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751977,
+"lon": -73.947493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281332543",
+"name": "Wyndham Garden",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.749551,
+"lon": -73.951764,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281343190",
+"name": "Aloft",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748469,
+"lon": -73.939837,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281393825",
+"name": "Courtyard Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.769146,
+"lon": -73.879464,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281398264",
+"name": "Aloft New York LaGuardia Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.770353,
+"lon": -73.869919,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281406425",
+"name": "Hampton Inn LaGuardia",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.767996,
+"lon": -73.867802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281406917",
+"name": "LaGuardia Plaza Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.767044,
+"lon": -73.866906,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281406918",
+"name": "New York LaGuardia Airport Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.769007,
+"lon": -73.867609,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/282065776",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756459,
+"lon": -73.980644,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/282406808",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.667332,
+"lon": -73.798595,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/282418151",
+"name": "Travelodge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.67177,
+"lon": -73.844235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/282860708",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76453,
+"lon": -73.982995,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/282896320",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.696674,
+"lon": -73.805654,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/282932413",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.668946,
+"lon": -73.781551,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283161965",
+"name": "Hillcrest Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.708979,
+"lon": -73.797404,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283167066",
+"name": "Blue Bird Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.69785,
+"lon": -73.81003,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283172382",
+"name": "Wingate by Wyndham",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.699613,
+"lon": -73.811367,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283175515",
+"name": "Springhill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.703194,
+"lon": -73.814441,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283175913",
+"name": "Lexington Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.702714,
+"lon": -73.815272,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283176101",
+"name": "Best Western Jamaica Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705909,
+"lon": -73.81732,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283346493",
+"name": "Bryant Park Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.752833,
+"lon": -73.983941,
+"source": "openstreetmap",
+"ref": "Q466979"
+},
+{
+"id": "osm:way/283703385",
+"name": "Courtyard Edison Woodbridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.529871,
+"lon": -74.33272,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284427480",
+"name": "Anchor Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760483,
+"lon": -73.766188,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284434944",
+"name": "Adria Hotel & Conference Center",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.762024,
+"lon": -73.759927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284468792",
+"name": "Courtyard By Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740292,
+"lon": -73.790844,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284468793",
+"name": "Fairfield Inn & Suites By Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740427,
+"lon": -73.790247,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284617274",
+"name": "Hotel Key",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76538,
+"lon": -73.831678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284620903",
+"name": "Flushing Central Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760701,
+"lon": -73.831579,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284620964",
+"name": "The One Boutique Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.763489,
+"lon": -73.828421,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284624373",
+"name": "Sky Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760769,
+"lon": -73.833667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284624556",
+"name": "Sheraton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759575,
+"lon": -73.831474,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284820790",
+"name": "Ramada",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.87987,
+"lon": -73.831461,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284860710",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.739114,
+"lon": -73.848692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284926967",
+"name": "The Grand Summit Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715038,
+"lon": -74.366974,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/286179492",
+"name": "East New York Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.676167,
+"lon": -73.903143,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/287201282",
+"name": "Hilton Short Hills",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.741736,
+"lon": -74.367353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/288431450",
+"name": "Hotel Riu Plaza New York Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.760204,
+"lon": -73.98819,
+"source": "openstreetmap",
+"ref": "Q111394950"
+},
+{
+"id": "osm:way/288448678",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758813,
+"lon": -73.990111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/290821393",
+"name": "The Westin New York",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750168,
+"lon": -73.973984,
+"source": "openstreetmap",
+"ref": "Q7774328"
+},
+{
+"id": "osm:way/292151070",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764156,
+"lon": -73.994957,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292375847",
+"name": "The Holland Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.72971,
+"lon": -74.04019,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292706409",
+"name": "Four Points by Sheraton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.707358,
+"lon": -74.006501,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292727024",
+"name": "Aloft Manhattan Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.71041,
+"lon": -74.00667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292743602",
+"name": "LeSoleil",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750261,
+"lon": -73.985458,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292838359",
+"name": "Arlo NoMad",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746332,
+"lon": -73.98491,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292840083",
+"name": "Best Western",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75034,
+"lon": -73.985668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292840084",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750499,
+"lon": -73.986046,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292840085",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750406,
+"lon": -73.985811,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292851217",
+"name": "Hyatt House",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746287,
+"lon": -73.9907,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/292870388",
+"name": "Cambria Hotel & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746738,
+"lon": -73.991557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/293183674",
+"name": "Cassa Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756339,
+"lon": -73.982189,
+"source": "openstreetmap",
+"ref": "Q5049203"
+},
+{
+"id": "osm:way/294108957",
+"name": "Dolce by Wyndham Parsippany",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.861656,
+"lon": -74.412265,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/294118258",
+"name": "Travelodge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.860797,
+"lon": -74.370553,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/294118269",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.860677,
+"lon": -74.372455,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/301471961",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.750977,
+"lon": -73.972168,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/303772389",
+"name": "Fairfield Inn New York Manhattan/Financial District",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705899,
+"lon": -74.004949,
+"source": "openstreetmap",
+"ref": "Q123698827"
+},
+{
+"id": "osm:way/310235664",
+"name": "Extended Stay America - Secaucus - Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.799957,
+"lon": -74.065011,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/314331294",
+"name": "Hyatt Place Garden City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.741396,
+"lon": -73.608488,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/317111780",
+"name": "PUBLIC, an Ian Schrager hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.723052,
+"lon": -73.992018,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/320487241",
+"name": "Arlo Soho",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.724431,
+"lon": -74.008249,
+"source": "openstreetmap",
+"ref": "Q104529528"
+},
+{
+"id": "osm:way/320678937",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.678317,
+"lon": -74.194547,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/321754283",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.712884,
+"lon": -74.166488,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/322170532",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.092342,
+"lon": -73.815906,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/327349016",
+"name": "Radisson Hotel New Rochelle",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.913913,
+"lon": -73.777826,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/337068521",
+"name": "Comfort Inn Edgewater",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.820831,
+"lon": -73.975598,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/338216419",
+"name": "SpringHill Suites Newark Liberty International Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709445,
+"lon": -74.17,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340532679",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.806641,
+"lon": -73.989882,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/364419957",
+"name": "La Quinta",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.66874,
+"lon": -73.99297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/369868758",
+"name": "Courtyard New York Downtown Financial District",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.707222,
+"lon": -74.006328,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/369962304",
+"name": "The Cloud One New York-Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.70934,
+"lon": -74.012655,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/370573981",
+"name": "Best Western",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.773517,
+"lon": -74.039673,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/371372580",
+"name": "Garner Hotels",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.77398,
+"lon": -74.040909,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/371372814",
+"name": "Days Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.773174,
+"lon": -74.041128,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/371765889",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748146,
+"lon": -73.941246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/375340301",
+"name": "AC Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705772,
+"lon": -74.005101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/387208889",
+"name": "Element",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.739865,
+"lon": -74.156285,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391862897",
+"name": "Hampton Inn & Suites Yonkers",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.970751,
+"lon": -73.876952,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/392296362",
+"name": "Cambria Hotel & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.033172,
+"lon": -73.764221,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/397405482",
+"name": "Fairfield Inn & Suites Newark Liberty International Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709551,
+"lon": -74.170902,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/400865233",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75582,
+"lon": -74.054702,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/401498883",
+"name": "Travelodge Jersey City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.758924,
+"lon": -74.052701,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/404282305",
+"name": "Garner Hotels",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.093072,
+"lon": -74.156046,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/405649188",
+"name": "Canopy by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719859,
+"lon": -74.040679,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/405656982",
+"name": "Residence Inn Jersey City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.719092,
+"lon": -74.040958,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/409910698",
+"name": "Haiban Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.735314,
+"lon": -74.064663,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/410144604",
+"name": "Sonesta Simply Suites Jersey City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.720982,
+"lon": -74.034242,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/411538056",
+"name": "Ramada Jersey City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.732981,
+"lon": -74.067639,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413234884",
+"name": "Best Western Robert Treat Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.738855,
+"lon": -74.167858,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413234888",
+"name": "TRYP Newark",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.738219,
+"lon": -74.16803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420672888",
+"name": "Courtyard Newark Liberty International Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709403,
+"lon": -74.172561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/421673472",
+"name": "Hilton Pearl River",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.048384,
+"lon": -74.001516,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424199618",
+"name": "Holiday Inn Carteret Rahway",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.592802,
+"lon": -74.230666,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424998825",
+"name": "Hyatt House New Jersey",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715923,
+"lon": -74.033837,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428046689",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.734056,
+"lon": -73.6036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429476420",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.718513,
+"lon": -74.185396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429531594",
+"name": "Hilton Newark Liberty",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.686796,
+"lon": -74.193851,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/433887299",
+"name": "Walker Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.736166,
+"lon": -73.996643,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/434357939",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.862902,
+"lon": -74.065851,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/434357940",
+"name": "Hilton Hasbrouck Heights / Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.871511,
+"lon": -74.061783,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/434360448",
+"name": "Comfort Inn & Suites Paramus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.923716,
+"lon": -74.070463,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/436760664",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.873846,
+"lon": -74.421979,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440501052",
+"name": "Comfort Suites Newark - Harrison",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754965,
+"lon": -74.16659,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/447301167",
+"name": "Palace Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.523761,
+"lon": -74.322398,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/448200366",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.522216,
+"lon": -74.338191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/448210064",
+"name": "Edison Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.522546,
+"lon": -74.336635,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/448217729",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.521381,
+"lon": -74.340342,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/448220427",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.52142,
+"lon": -74.340317,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451424864",
+"name": "Hyatt House",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.858231,
+"lon": -74.410656,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451589309",
+"name": "Candlewood Suites Secaucus - Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.77348,
+"lon": -74.059344,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/453825087",
+"name": "Courtyard Paramus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.942236,
+"lon": -74.070561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/453839119",
+"name": "Best Western Hotel & Suites Paramus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.935519,
+"lon": -74.071767,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/458501298",
+"name": "LUMA Hotel Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754389,
+"lon": -73.985774,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/468432381",
+"name": "Sheraton Tarrytown",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.061279,
+"lon": -73.837305,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/468893586",
+"name": "Homewood Suites by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.829559,
+"lon": -74.093715,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/475902822",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.699062,
+"lon": -74.187707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/480497073",
+"name": "Holiday Inn Brooklyn Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.68745,
+"lon": -73.982639,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/481832767",
+"name": "Home2 Suites by Hilton Newark Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.709524,
+"lon": -74.171478,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/481833155",
+"name": "Howard Johnson by Wyndham Newark Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.710434,
+"lon": -74.156994,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/491632888",
+"name": "MC Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.817249,
+"lon": -74.222347,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/492396144",
+"name": "APA Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.561802,
+"lon": -74.325773,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/501411691",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.713485,
+"lon": -73.95258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/541143884",
+"name": "Virgin Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746566,
+"lon": -73.988943,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/545343592",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748587,
+"lon": -73.620189,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548457136",
+"name": "Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74296,
+"lon": -74.366463,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/550717610",
+"name": "Towneplace Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.67736,
+"lon": -73.984402,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/551365915",
+"name": "Hampton Inn & Suites Rockville Centre",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.657845,
+"lon": -73.651897,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/551382265",
+"name": "Rockville Centre Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.656138,
+"lon": -73.65692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/551382268",
+"name": "Rockville Centre Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.656541,
+"lon": -73.658169,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/555362665",
+"name": "Hyatt House",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.019939,
+"lon": -73.724434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/556547767",
+"name": "24 Oak Drive",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.808372,
+"lon": -73.515952,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/558166383",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745068,
+"lon": -73.588765,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/560257698",
+"name": "Hampton Inn Garden City Long Island",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.741194,
+"lon": -73.609534,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/561658742",
+"name": "Hampton Inn Westbury-Jericho",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.7814,
+"lon": -73.558473,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/561658780",
+"name": "101 Jericho Tpk",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.779307,
+"lon": -73.560187,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/561658781",
+"name": "Inn At Jericho",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.779208,
+"lon": -73.560424,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/561926048",
+"name": "3998 Brush Hollow Road",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.776399,
+"lon": -73.558929,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/563123279",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.738323,
+"lon": -73.602291,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/563123285",
+"name": "The Vanderbilt",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.738787,
+"lon": -73.600786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/566006902",
+"name": "Marriott Renaissance",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.017611,
+"lon": -73.718018,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/571621249",
+"name": "The Vue Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753554,
+"lon": -73.941053,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/575440914",
+"name": "Ace Hotel Brooklyn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.687841,
+"lon": -73.983722,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/575449026",
+"name": "EVEN Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.687644,
+"lon": -73.981825,
+"source": "openstreetmap",
+"ref": "Q111395091"
+},
+{
+"id": "osm:way/576128431",
+"name": "Courtyard Wayne Fairfield",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.894632,
+"lon": -74.255985,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/576925925",
+"name": "l",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.770135,
+"lon": -73.86931,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/578665886",
+"name": "The Freeport Inn and Marina",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.644246,
+"lon": -73.574872,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/583565188",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.763982,
+"lon": -74.047891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/583565194",
+"name": "Howard Johnson",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764872,
+"lon": -74.047367,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/583565196",
+"name": "Howard Johnson by Wyndham North Bergen",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764336,
+"lon": -74.047227,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/588481488",
+"name": "Hilton Garden Inn Wayne",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.966612,
+"lon": -74.226055,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/598237532",
+"name": "Ramada Parsippany",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.862049,
+"lon": -74.379861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/603563965",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.687555,
+"lon": -73.784415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/605733816",
+"name": "Hotel Executive Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.590603,
+"lon": -74.239024,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/607163908",
+"name": "1 Hotel Brooklyn Bridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.702274,
+"lon": -73.995518,
+"source": "openstreetmap",
+"ref": "Q111395081"
+},
+{
+"id": "osm:way/612474824",
+"name": "The Roslyn, Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.801578,
+"lon": -73.652302,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/613224970",
+"name": "Travelodge by Wyndham Manhasset",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.791449,
+"lon": -73.702536,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/613550561",
+"name": "The Andrew Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.788214,
+"lon": -73.725278,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/613909792",
+"name": "Fathoms Hotel & Marina",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.828997,
+"lon": -73.702664,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/614147766",
+"name": "Best Western - Roslyn, Long Island",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.79866,
+"lon": -73.664297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/615326973",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.96011,
+"lon": -74.067763,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/624215665",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.961578,
+"lon": -74.066985,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/624259202",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.890243,
+"lon": -74.26838,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/628609789",
+"name": "Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.043034,
+"lon": -74.07989,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/635639732",
+"name": "Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759316,
+"lon": -73.983534,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/636505579",
+"name": "Canal Loft Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715283,
+"lon": -73.993792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/641364466",
+"name": "Stony Hill Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.87486,
+"lon": -74.060827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/653639394",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.101267,
+"lon": -74.022893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/656104848",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.79966,
+"lon": -74.0221,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/665717721",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.802813,
+"lon": -73.992957,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/673895007",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.674685,
+"lon": -73.905772,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/681339852",
+"name": "Wyndham Garden Fresh Meadows",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.739396,
+"lon": -73.787732,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/681511429",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.809265,
+"lon": -74.094976,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/682535585",
+"name": "Hotel Nirvana",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759202,
+"lon": -73.939879,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685551273",
+"name": "Meadowbrook Motor Lodge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.795786,
+"lon": -73.535321,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/696043275",
+"name": "Hampton Inn & Suites Teaneck Glenpointe",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.871296,
+"lon": -74.003003,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/697882748",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.734379,
+"lon": -73.616121,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707003674",
+"name": "Surface Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.669485,
+"lon": -73.909025,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707003707",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.671942,
+"lon": -73.91295,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/713786052",
+"name": "Bogart Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.70381,
+"lon": -73.933146,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/715606203",
+"name": "citizenM",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.720587,
+"lon": -73.993499,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/722561589",
+"name": "Westchester Marriott",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.059338,
+"lon": -73.83256,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/722563071",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.062792,
+"lon": -73.844014,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/722869391",
+"name": "Baymont",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.073756,
+"lon": -73.816723,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/725695366",
+"name": "Courtyard Montvale",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.054625,
+"lon": -74.070073,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/727598203",
+"name": "Wingate by Wyndham Long Island City",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.756598,
+"lon": -73.942648,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/755645737",
+"name": "Hilton Garden Inn Westchester Dobbs Ferry",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.004164,
+"lon": -73.857489,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/766219012",
+"name": "Marriott New York JFK Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.667314,
+"lon": -73.796664,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/769701576",
+"name": "Hilton Garden Inn - Roslyn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.808343,
+"lon": -73.657415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/772461611",
+"name": "The Mansion at Glen Cove",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.885615,
+"lon": -73.628863,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/775597981",
+"name": "Home2 Suites by Hilton Wayne",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.893252,
+"lon": -74.249529,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/785585477",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.753836,
+"lon": -73.99266,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/787486346",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.740726,
+"lon": -73.985045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/788269399",
+"name": "The Ritz-Carlton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.745674,
+"lon": -73.989075,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/788697787",
+"name": "Holiday Inn GW Bridge-Fort Lee NYC Area",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.867254,
+"lon": -73.974496,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/789047720",
+"name": "Best Western Fort Lee",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.865701,
+"lon": -73.973321,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/821269313",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.663883,
+"lon": -74.176456,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/821269315",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.662832,
+"lon": -74.17669,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/821269317",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.662816,
+"lon": -74.178377,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/821269318",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.663437,
+"lon": -74.17814,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/821269339",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.662106,
+"lon": -74.177184,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/828911214",
+"name": "Hampton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.703052,
+"lon": -74.012271,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/835570800",
+"name": "Element Spring Valley",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.104942,
+"lon": -74.021343,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/835570974",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.953403,
+"lon": -73.82063,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849488300",
+"name": "Casa Blanca Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.696421,
+"lon": -73.973841,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/869766821",
+"name": "Hotel 50 Bowery",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715964,
+"lon": -73.996829,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/872098771",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.584528,
+"lon": -73.983253,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/878398440",
+"name": "avid Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.618847,
+"lon": -74.02237,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/878823801",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.98952,
+"lon": -73.672396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/885730696",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.818019,
+"lon": -73.930191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/888476339",
+"name": "Fairfield Inn & Suites Woodbridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.593195,
+"lon": -74.274852,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/888476347",
+"name": "SpringHill Suites East Rutherford Meadowlands/Carlstadt",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.824356,
+"lon": -74.072742,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/891417655",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.810065,
+"lon": -73.929427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/908191404",
+"name": "The Rockaway Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.581518,
+"lon": -73.830239,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/910494819",
+"name": "Umbrella Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.818904,
+"lon": -73.914926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/925756676",
+"name": "Homewood Suites by Hilton Edison",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.552747,
+"lon": -74.333479,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/928736219",
+"name": "Element New York Wood Ridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.848749,
+"lon": -74.076437,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/928736943",
+"name": "Aloft Secaucus Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.790549,
+"lon": -74.045781,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/928737379",
+"name": "SpringHill Suites Woodbridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.547086,
+"lon": -74.289988,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/929187892",
+"name": "42 Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.706993,
+"lon": -73.951916,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/934137489",
+"name": "Hotel Central Times Square",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75433,
+"lon": -73.994123,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/939043705",
+"name": "Microtel Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.751908,
+"lon": -73.935278,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/946507301",
+"name": "Crowne Plaza",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.883828,
+"lon": -73.984621,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/948061003",
+"name": "Marriott Park Ridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.043909,
+"lon": -74.062773,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/948075178",
+"name": "The Wilshire Grand Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.812951,
+"lon": -74.258086,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/948075456",
+"name": "Holiday Inn Express & Suites Meadowlands Area",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.831426,
+"lon": -74.0844,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/955251241",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.877732,
+"lon": -74.297057,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/955252590",
+"name": "Comfort Suites at Woodbridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.592861,
+"lon": -74.274879,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/955291355",
+"name": "Quality Inn Spring Valley - Nanuet",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.104718,
+"lon": -74.020669,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956513438",
+"name": "La Quinta Inn & Suites Far Rockaway",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.593401,
+"lon": -73.775154,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/957169535",
+"name": "Travelodge Avenel Woodbridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.578811,
+"lon": -74.286669,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/957172957",
+"name": "Ramada East Orange",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.761906,
+"lon": -74.221835,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/962021770",
+"name": "Hampton Inn Carlstadt-At The Meadowlands",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.82166,
+"lon": -74.068924,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/969646769",
+"name": "Crowne Plaza",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.902614,
+"lon": -74.103053,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/972745606",
+"name": "Westminster Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.797867,
+"lon": -74.349816,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/988804250",
+"name": "Extended Stay America Hanover - Parsippany",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.813939,
+"lon": -74.398875,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/989796590",
+"name": "Sonesta Simply Suites Nanuet",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.107018,
+"lon": -74.027533,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/989796591",
+"name": "Sonesta White Plains Downtown",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.029953,
+"lon": -73.760377,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1001213740",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.72901,
+"lon": -73.90466,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1014482850",
+"name": "Hyatt House Morristown",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.792322,
+"lon": -74.433242,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1018688972",
+"name": "Home2 Suites by Hilton East Hanover",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.810082,
+"lon": -74.379287,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024683956",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.646943,
+"lon": -73.996318,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024683958",
+"name": "King Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.64902,
+"lon": -74.000703,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1025728211",
+"name": "Days Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.644016,
+"lon": -73.987926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1040992638",
+"name": "Cambria Hotel West Orange",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.796014,
+"lon": -74.254951,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1041407124",
+"name": "Sleep Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.692307,
+"lon": -73.808895,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1049357300",
+"name": "Gateway Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.660762,
+"lon": -73.559732,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1049571184",
+"name": "Lotus BLU Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755548,
+"lon": -73.937751,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1050341484",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.705528,
+"lon": -74.007353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1051952840",
+"name": "DoubleTree by Hilton Hotel Newark Airport",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.712953,
+"lon": -74.164351,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1052167050",
+"name": "Efficiency Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.663827,
+"lon": -74.209768,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058740981",
+"name": "Travelodge South Hackensack",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.858396,
+"lon": -74.050842,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058751427",
+"name": "Residence Inn Woodbridge Edison/Raritan Center",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.548824,
+"lon": -74.289551,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1059942568",
+"name": "Courtyard West Orange",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.795562,
+"lon": -74.254067,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1059943139",
+"name": "The George",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.821665,
+"lon": -74.22208,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1059943706",
+"name": "Hampton Inn & Suites Fairfield",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.86899,
+"lon": -74.307417,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1066034975",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.973209,
+"lon": -73.878665,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1074688554",
+"name": "The Allen Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.718042,
+"lon": -73.990638,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1076997167",
+"name": "Pendry Manhattan West",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.75316,
+"lon": -73.998493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1093017701",
+"name": "Apple Motor Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.014616,
+"lon": -73.844932,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1093623975",
+"name": "Ardsley Acres Hotel Court",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.008578,
+"lon": -73.852161,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1105622433",
+"name": "Tarrytown House Estate on The Hudson",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.049804,
+"lon": -73.85753,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109172681",
+"name": "Best Western Riverview Inn & Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.604071,
+"lon": -74.262709,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109179221",
+"name": "Clinton Inn Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.922528,
+"lon": -73.96481,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109195180",
+"name": "Best Western Plus Fairfield Executive Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.874652,
+"lon": -74.300822,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109195824",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.621656,
+"lon": -74.246759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109196695",
+"name": "Days Inn by Wyndham Ridgefield NJ",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.844948,
+"lon": -74.007992,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109198075",
+"name": "Holiday Inn Clark",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.627153,
+"lon": -74.301978,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109198573",
+"name": "Holiday Inn Express & Suites Jersey City - Holland Tunnel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.732014,
+"lon": -74.040378,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109199574",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.604528,
+"lon": -74.262017,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109204184",
+"name": "Marriott Saddle Brook",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.904981,
+"lon": -74.101405,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109204211",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.685445,
+"lon": -74.330656,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109205183",
+"name": "Holiday Inn Express & Suites Woodbridge",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.574825,
+"lon": -74.289093,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1128358851",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.707756,
+"lon": -74.013295,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1149260763",
+"name": "Renaissance New York Chelsea Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.74431,
+"lon": -73.992738,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1189439421",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.831648,
+"lon": -73.931528,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1192235640",
+"name": "Made Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.746159,
+"lon": -73.989544,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1208498066",
+"name": "Radio Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.847935,
+"lon": -73.931564,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1216061950",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.91191,
+"lon": -73.780668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227370740",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.057666,
+"lon": -73.826344,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1234781195",
+"name": "Warren Street Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.715566,
+"lon": -74.010475,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1238653621",
+"name": "Best Western Plus Soho Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.718242,
+"lon": -74.001214,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1242226071",
+"name": "Tru by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.677592,
+"lon": -73.98512,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1244916921",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.973174,
+"lon": -73.879535,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1245304226",
+"name": "Hampton Inn White Plains/Tarrytown",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.05777,
+"lon": -73.827259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1251295977",
+"name": "Hotel Bliss",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.664011,
+"lon": -73.877104,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1262197331",
+"name": "Super 8",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.677448,
+"lon": -73.894145,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1274005719",
+"name": "Best Western",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.584042,
+"lon": -73.982109,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1281320337",
+"name": "The Westin",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764103,
+"lon": -73.829323,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1289737983",
+"name": "Tappan Zee Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.096624,
+"lon": -73.949752,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1317760326",
+"name": "Ramada",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.630021,
+"lon": -73.947135,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1317983503",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759377,
+"lon": -73.986366,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1366259071",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.861907,
+"lon": -73.976086,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1396638254",
+"name": "Moxy",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.731407,
+"lon": -73.989437,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1408407482",
+"name": "Moxy",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.711473,
+"lon": -73.962925,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1426253876",
+"name": "Ramada",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.663812,
+"lon": -73.956299,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1562645962",
+"name": "Wingate by Wyndham Bronx/Haven Par",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.812917,
+"lon": -73.928465,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1585675096",
+"name": "AC Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.755398,
+"lon": -73.990092,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1585882694",
+"name": "East Norwich Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.843347,
+"lon": -73.534213,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1594197485",
+"name": "Holiday Inn Express & Suites Jersey City North - Hoboken",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.754641,
+"lon": -74.056561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/2399300",
+"name": "Wellington Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.764294,
+"lon": -73.98047,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3343754",
+"name": "Washington Square Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.732498,
+"lon": -73.998659,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3365139",
+"name": "The Jane",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.738304,
+"lon": -74.00933,
+"source": "openstreetmap",
+"ref": "Q7742946"
+},
+{
+"id": "osm:relation/3576201",
+"name": "OYO Times Square Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.759073,
+"lon": -73.983701,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3623014",
+"name": "Astor on the Park",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.798525,
+"lon": -73.960046,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3623587",
+"name": "Park View Hotel",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.798274,
+"lon": -73.951866,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3668266",
+"name": "Courtyard",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.066642,
+"lon": -73.844225,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3693734",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.809186,
+"lon": -74.103408,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7523268",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.64108,
+"lon": -74.287419,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7670090",
+"name": "Hyatt House Parsippany/Whippany",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.837226,
+"lon": -74.442678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8473253",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.814257,
+"lon": -74.24458,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9771573",
+"name": "The Plaza",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.76446,
+"lon": -73.974492,
+"source": "openstreetmap",
+"ref": "Q1066676"
+},
+{
+"id": "osm:relation/10900028",
+"name": "Glen Rock Inn",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.962285,
+"lon": -74.131424,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/13102596",
+"name": "Sonesta Hamilton Park Morristown Hotel & Conference Center",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.779441,
+"lon": -74.430624,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/13282787",
+"name": "Sonesta Select Whippany Hanover",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.814655,
+"lon": -74.400644,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14103004",
+"name": "Homewood Suites by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 40.748825,
+"lon": -73.61926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19178118",
+"name": "Homewood Suites by Hilton",
+"type": "hotel",
+"city": "new-york",
+"lat": 41.086189,
+"lon": -74.15621,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+40.7101073,
+-74.1073661
+],
+[
+40.6136596,
+-74.2443499
+],
+[
+40.8512783,
+-74.0684725
+],
+[
+40.7015663,
+-74.0092008
+],
+[
+40.6416264,
+-73.782809
+],
+[
+40.8455155,
+-74.067693
+],
+[
+40.6144143,
+-74.2445554
+],
+[
+40.7015013,
+-74.0091733
+],
+[
+40.6880848,
+-74.179935
+],
+[
+40.735285,
+-73.9738745
+],
+[
+40.7735651,
+-73.8858226
+],
+[
+40.7735417,
+-73.8846353
+],
+[
+40.6426566,
+-73.7913468
+],
+[
+40.6465464,
+-73.7755922
+],
+[
+40.6499623,
+-73.7933017
+],
+[
+40.6477345,
+-73.7920654
+],
+[
+40.7957119,
+-74.4212686
+],
+[
+40.6876789,
+-74.1825209
+],
+[
+40.8533559,
+-74.0660541
+],
+[
+40.8549594,
+-74.0648154
+],
+[
+40.6963076,
+-74.1801825
+],
+[
+40.7737638,
+-73.8688954
+],
+[
+40.7729066,
+-73.8716297
+],
+[
+40.7734397,
+-73.8702344
+],
+[
+40.775585,
+-73.8727301
+],
+[
+40.7745648,
+-73.8724313
+],
+[
+40.7739293,
+-73.8724441
+],
+[
+40.6839734,
+-74.1855334
+],
+[
+40.6408205,
+-73.7874047
+],
+[
+40.6479889,
+-73.780151
+],
+[
+40.6900193,
+-74.1759751
+],
+[
+40.6465464,
+-73.7764875
+],
+[
+40.6486728,
+-73.7925991
+],
+[
+41.0686419,
+-73.7042497
+],
+[
+40.6963214,
+-74.1765914
+],
+[
+40.7701492,
+-73.862141
+],
+[
+40.6398219,
+-73.7808867
+]
+]
+}

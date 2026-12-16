@@ -1,0 +1,4551 @@
+{
+"city": "phoenix",
+"venues": [
+{
+"id": "osm:way/28753079",
+"name": "Desert Financial Arena",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.424509,
+"lon": -111.931011,
+"source": "openstreetmap",
+"ref": "Q770570"
+},
+{
+"id": "osm:way/29018708",
+"name": "Phoenix Municipal Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.449273,
+"lon": -111.954142,
+"source": "openstreetmap",
+"ref": "Q7186932"
+},
+{
+"id": "osm:way/30704257",
+"name": "Arizona Financial Theatre",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.448783,
+"lon": -112.0796,
+"source": "openstreetmap",
+"ref": "Q5151539"
+},
+{
+"id": "osm:way/151370137",
+"name": "Peoria Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.632142,
+"lon": -112.233272,
+"source": "openstreetmap",
+"ref": "Q12065608"
+},
+{
+"id": "osm:way/154976502",
+"name": "Scottsdale Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.488845,
+"lon": -111.920204,
+"source": "openstreetmap",
+"ref": "Q7438198"
+},
+{
+"id": "osm:way/162039428",
+"name": "Surprise Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.627985,
+"lon": -112.378402,
+"source": "openstreetmap",
+"ref": "Q7646611"
+},
+{
+"id": "osm:way/169921105",
+"name": "Hohokam Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.438515,
+"lon": -111.829483,
+"source": "openstreetmap",
+"ref": "Q14680395"
+},
+{
+"id": "osm:way/219731320",
+"name": "Tempe Diablo Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.400991,
+"lon": -111.970427,
+"source": "openstreetmap",
+"ref": "Q7698251"
+},
+{
+"id": "osm:way/265724613",
+"name": "Salt River Fields at Talking Stick",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.545327,
+"lon": -111.885357,
+"source": "openstreetmap",
+"ref": "Q6619833"
+},
+{
+"id": "osm:way/338707130",
+"name": "Sloan Park",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.431323,
+"lon": -111.88162,
+"source": "openstreetmap",
+"ref": "Q7010105"
+},
+{
+"id": "osm:way/437676751",
+"name": "GCU Arena",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.510149,
+"lon": -112.128922,
+"source": "openstreetmap",
+"ref": "Q5513053"
+},
+{
+"id": "osm:way/980377325",
+"name": "Brazell Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.512229,
+"lon": -112.132968,
+"source": "openstreetmap",
+"ref": "Q16632776"
+},
+{
+"id": "osm:way/1203515330",
+"name": "Veterans Memorial Coliseum",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.4696,
+"lon": -112.096625,
+"source": "openstreetmap",
+"ref": "Q670890"
+},
+{
+"id": "osm:way/1463563118",
+"name": "Phoenix Rising Soccer Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.445187,
+"lon": -112.001794,
+"source": "openstreetmap",
+"ref": "Q106506352"
+},
+{
+"id": "osm:way/1577282988",
+"name": "Mortgage Matchup Center",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.446061,
+"lon": -112.07124,
+"source": "openstreetmap",
+"ref": "Q1538690"
+},
+{
+"id": "osm:relation/7312612",
+"name": "Mountain America Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.426404,
+"lon": -111.932588,
+"source": "openstreetmap",
+"ref": "Q1849318"
+},
+{
+"id": "osm:relation/16519067",
+"name": "Phoenix Raceway",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.373865,
+"lon": -112.321292,
+"source": "openstreetmap",
+"ref": "Q1803538"
+},
+{
+"id": "osm:relation/21027024",
+"name": "Goodyear Ballpark",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.428949,
+"lon": -112.390255,
+"source": "openstreetmap",
+"ref": "Q3110740"
+},
+{
+"id": "osm:relation/21437659",
+"name": "Desert Diamond Arena",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.532703,
+"lon": -112.260402,
+"source": "openstreetmap",
+"ref": "Q1421377"
+},
+{
+"id": "osm:relation/21437660",
+"name": "State Farm Stadium",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.52506,
+"lon": -112.261817,
+"source": "openstreetmap",
+"ref": "Q756433"
+},
+{
+"id": "osm:relation/21951331",
+"name": "Chase Field",
+"type": "stadium",
+"city": "phoenix",
+"lat": 33.445151,
+"lon": -112.066759,
+"source": "openstreetmap",
+"ref": "Q1068011"
+},
+{
+"id": "osm:node/608630206",
+"name": "The Wigwam",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.495385,
+"lon": -112.355225,
+"source": "openstreetmap",
+"ref": "Q56426680"
+},
+{
+"id": "osm:node/1925599742",
+"name": "The Canyon Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.506646,
+"lon": -111.952694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2470073524",
+"name": "Hotel San Carlos",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.450529,
+"lon": -112.074206,
+"source": "openstreetmap",
+"ref": "Q5911942"
+},
+{
+"id": "osm:node/2470073528",
+"name": "Hyatt Regency Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.449852,
+"lon": -112.071845,
+"source": "openstreetmap",
+"ref": "Q16892547"
+},
+{
+"id": "osm:node/2520167198",
+"name": "Hyatt House Scottsdale/Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.49791,
+"lon": -111.921852,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2621450221",
+"name": "Omni Scottsdale Resort & Spa at Montelucia",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.529412,
+"lon": -111.972351,
+"source": "openstreetmap",
+"ref": "Q26699681"
+},
+{
+"id": "osm:node/3050598110",
+"name": "Courtyard Phoenix Chandler/Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.290073,
+"lon": -111.893344,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3050598111",
+"name": "Fairfield Inn & Suites Phoenix Chandler/Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.289597,
+"lon": -111.893128,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3434680936",
+"name": "Hawthorn Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.30594,
+"lon": -111.943717,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3971315992",
+"name": "Grand Hyatt Scottsdale Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.566893,
+"lon": -111.918258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3996124363",
+"name": "Marriott's Canyon Villas",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.68452,
+"lon": -111.972231,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095017712",
+"name": "Hilton Garden Inn Phoenix Midtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.492581,
+"lon": -112.075192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095017713",
+"name": "Budget Suites of America",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.493419,
+"lon": -112.081987,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095017714",
+"name": "The Peak Phoenix, a Hilton Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.548023,
+"lon": -112.046227,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095017715",
+"name": "Hermosa Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.518414,
+"lon": -112.004724,
+"source": "openstreetmap",
+"ref": "Q16892264"
+},
+{
+"id": "osm:node/4095017716",
+"name": "Sonesta Select Phoenix Camelback",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.507542,
+"lon": -112.03621,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095205467",
+"name": "La Quinta Inn Phoenix North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.626013,
+"lon": -112.114672,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095229666",
+"name": "DoubleTree Suites by Hilton Hotel Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451766,
+"lon": -111.988025,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095308338",
+"name": "Arizona Grand Resort & Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.375472,
+"lon": -111.971023,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415191",
+"name": "Scottsdale Links Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.639724,
+"lon": -111.897048,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415193",
+"name": "Extended Stay America - Phoenix - Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.583524,
+"lon": -111.933077,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415195",
+"name": "The Scottsdale Resort & Spa, Curio Collection by Hilton",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.5487,
+"lon": -111.916246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415196",
+"name": "Kimpton Miralina Resort & Villas by IHG",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.541516,
+"lon": -111.926566,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415197",
+"name": "SmokeTree Resort & Bungalows",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.530727,
+"lon": -111.929141,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415201",
+"name": "W Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.501596,
+"lon": -111.923995,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415203",
+"name": "Aloft Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.500818,
+"lon": -111.921066,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4095415207",
+"name": "Hotel Valley Ho",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.49333,
+"lon": -111.934044,
+"source": "openstreetmap",
+"ref": "Q5912068"
+},
+{
+"id": "osm:node/4095415210",
+"name": "Holiday Inn Express Hotel and Suites Scottsdale - Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.484639,
+"lon": -111.925159,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4515713317",
+"name": "WorldMark Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.536648,
+"lon": -111.902613,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4890377904",
+"name": "Wild Horse Pass Hotel & Casino",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.281539,
+"lon": -111.974495,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4973279323",
+"name": "Best Western Phoenix Goodyear Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.446726,
+"lon": -112.357528,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5613756082",
+"name": "Grand Canyon University Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.511269,
+"lon": -112.113881,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6184584185",
+"name": "Lamp lighter",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451131,
+"lon": -112.102129,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6866389060",
+"name": "Mountain Shadows Resort Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.530378,
+"lon": -111.963779,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7740470804",
+"name": "Home2 Suites by Hilton Scottsdale Salt River",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.556401,
+"lon": -111.88178,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7935982480",
+"name": "Howard Johnson Phoenix North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.642073,
+"lon": -112.114428,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8547150745",
+"name": "Hyatt Place Scottsdale - North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.652092,
+"lon": -111.92376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8547150746",
+"name": "Hyatt House North Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.651974,
+"lon": -111.92321,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8547162742",
+"name": "Hyatt House Tempe / Phoenix / University",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.423711,
+"lon": -111.930019,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8547162743",
+"name": "Hyatt Place Tempe / Phoenix / University",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.423263,
+"lon": -111.929653,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9382949932",
+"name": "Tru by Hilton Scottsdale Salt River",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.556754,
+"lon": -111.882034,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9865035245",
+"name": "La Quinta Inn & Suites Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.307751,
+"lon": -111.97326,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10234904423",
+"name": "InTown Suites Extended Stay",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.306454,
+"lon": -111.976689,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10883892230",
+"name": "Best Western",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.279458,
+"lon": -111.963895,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10930244421",
+"name": "Royal Palms Resort and Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.504774,
+"lon": -111.968537,
+"source": "openstreetmap",
+"ref": "Q56426752"
+},
+{
+"id": "osm:node/11535203957",
+"name": "Extend-a-Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.425237,
+"lon": -112.029274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11817937888",
+"name": "TownePlace Suites Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.428552,
+"lon": -111.903697,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11876198706",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.452581,
+"lon": -112.085982,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11876198707",
+"name": "Courtyard",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.44644,
+"lon": -112.074073,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12214779455",
+"name": "Everhome Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.550055,
+"lon": -112.270188,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12523083665",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.284521,
+"lon": -111.893161,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12523083666",
+"name": "Everhome Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.283813,
+"lon": -111.893123,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12616273259",
+"name": "Red Roof Inn Phoenix - Midtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.496191,
+"lon": -112.115049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13111807846",
+"name": "Element by Marriott Phoenix North Norterra",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.714193,
+"lon": -112.10807,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13291408425",
+"name": "AC Hotel by Marriott Phoenix North Norterra",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.714414,
+"lon": -112.108169,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13291408426",
+"name": "SpringHill Suites Phoenix Gilbert",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.318619,
+"lon": -111.742063,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13291408489",
+"name": "Fairfield Inn & Suites Surprise Prasada",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.606512,
+"lon": -112.411762,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13291408490",
+"name": "TownePlace Suites Surprise Prasada",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.606249,
+"lon": -112.411641,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13692301965",
+"name": "Westin Phoenix Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451705,
+"lon": -112.073177,
+"source": "openstreetmap",
+"ref": "Q111393581"
+},
+{
+"id": "osm:node/14175534270",
+"name": "Talking Stick Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.54134,
+"lon": -111.869264,
+"source": "openstreetmap",
+"ref": "Q17041182"
+},
+{
+"id": "osm:node/14365659840",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.545348,
+"lon": -112.273044,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14397565601",
+"name": "Marriott Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.28254,
+"lon": -111.892876,
+"source": "openstreetmap",
+"ref": "Q112026616"
+},
+{
+"id": "osm:way/28787751",
+"name": "Best Western - Superstition Springs Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.390966,
+"lon": -111.685967,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28822616",
+"name": "Graduate by Hilton Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.414289,
+"lon": -111.936229,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/35881945",
+"name": "Marriott Phoenix Resort Tempe at The Buttes",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.40351,
+"lon": -111.970759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/37057858",
+"name": "Downtown Phoenix Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451709,
+"lon": -112.079827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/37057917",
+"name": "Sheraton Grand Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.45222,
+"lon": -112.070613,
+"source": "openstreetmap",
+"ref": "Q7494700"
+},
+{
+"id": "osm:way/37057927",
+"name": "Renaissance Phoenix Downtown Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.449612,
+"lon": -112.073196,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/37057973",
+"name": "New Windsor Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.449602,
+"lon": -112.081246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/45703971",
+"name": "La Quinta Inn & Suites by Wyndham Phoenix Mesa West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.390835,
+"lon": -111.852307,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/65742683",
+"name": "Embassy Suites by Hilton Phoenix Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.595725,
+"lon": -111.985678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/66585003",
+"name": "Embassy Suites by Hilton Hotel Phoenix Biltmore",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.511174,
+"lon": -112.024613,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/66585508",
+"name": "Hampton Inn Phoenix-Biltmore",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.50613,
+"lon": -112.032066,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/67392756",
+"name": "GreenTree Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.408414,
+"lon": -111.978983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/68295631",
+"name": "Hyatt Place Phoenix-North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.585016,
+"lon": -112.11603,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/73105219",
+"name": "Red Roof Plus+ Phoenix West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464396,
+"lon": -112.171617,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/73105231",
+"name": "GreenTree Hotel Phoenix West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464449,
+"lon": -112.170298,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/73105251",
+"name": "Budget Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.465265,
+"lon": -112.173804,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/73105260",
+"name": "Hotel Rising - Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.465432,
+"lon": -112.173117,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/79848284",
+"name": "The Westin Kierland Resort & Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.625733,
+"lon": -111.932744,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/80315183",
+"name": "Extended Stay America - Phoenix - Scottsdale - North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.628938,
+"lon": -111.922803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/90943731",
+"name": "Baymont Phoenix I-10",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.462078,
+"lon": -112.173273,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/95606056",
+"name": "Red Lion Inn & Suites Goodyear Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.460688,
+"lon": -112.357386,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/109740062",
+"name": "Best Western Downtown Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.455051,
+"lon": -112.06683,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/109835115",
+"name": "Hotel Palomar Phoenix - a Kimpton Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.447474,
+"lon": -112.073212,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111089044",
+"name": "Azure Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.414565,
+"lon": -111.816886,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/115028034",
+"name": "SpringHill Suites Phoenix Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451774,
+"lon": -112.062781,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/115569947",
+"name": "Days Inn Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.683052,
+"lon": -112.116155,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/116513488",
+"name": "Hilton Garden Inn Phoenix Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.450072,
+"lon": -112.073473,
+"source": "openstreetmap",
+"ref": "Q7247936"
+},
+{
+"id": "osm:way/121875594",
+"name": "Crowne Plaza - San Marcos Golf Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.303976,
+"lon": -111.842752,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/125118985",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.480708,
+"lon": -112.07225,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/127533364",
+"name": "Holiday Inn Phoenix-Midtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.499681,
+"lon": -112.07348,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/131159038",
+"name": "Courtyard Phoenix West/Avondale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.46607,
+"lon": -112.267112,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/131239833",
+"name": "Hilton Garden Inn Phoenix/Avondale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.457611,
+"lon": -112.304371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/131239834",
+"name": "Homewood Suites by Hilton Phoenix-Avondale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.457632,
+"lon": -112.303547,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/134185635",
+"name": "Ramada",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.416007,
+"lon": -111.838528,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/136625492",
+"name": "Delta Hotels",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.41981,
+"lon": -111.82855,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/137283628",
+"name": "DoubleTree by Hilton Phoenix Mesa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.387364,
+"lon": -111.853786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144114812",
+"name": "FOUND:RE Phoenix Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.460364,
+"lon": -112.074313,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144358754",
+"name": "Fairfield Inn & Suites Phoenix Midtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.476009,
+"lon": -112.074471,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/150740383",
+"name": "Hampton Inn Phoenix-Midtown-Downtown Area",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.482434,
+"lon": -112.077414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/152232926",
+"name": "Super 8",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.455289,
+"lon": -112.342778,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153106921",
+"name": "Wyndham Garden Phoenix Midtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.48849,
+"lon": -112.076847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153106923",
+"name": "Extended Stay America - Phoenix - Midtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.486795,
+"lon": -112.077095,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/155728144",
+"name": "Extended Stay America - Phoenix - Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.317253,
+"lon": -111.973668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/156290528",
+"name": "The Saguaro",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.493551,
+"lon": -111.922777,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/156290538",
+"name": "The Saguaro",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.494339,
+"lon": -111.922856,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/156541178",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.639373,
+"lon": -112.227839,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/156541204",
+"name": "The Hotel Serene",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.641137,
+"lon": -112.230223,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/157628489",
+"name": "Sonesta Select Tempe Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.424916,
+"lon": -111.942926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/179736421",
+"name": "Aloft Phoenix-Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.448588,
+"lon": -111.985949,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/182106067",
+"name": "The Phoenician Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.507444,
+"lon": -111.949459,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/204655887",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.308339,
+"lon": -111.973442,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/205488576",
+"name": "Comfort Inn Chandler - Phoenix South I-10",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.302889,
+"lon": -111.970037,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/205488577",
+"name": "Wingate by Wyndham Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.303505,
+"lon": -111.970436,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/209130146",
+"name": "Renaissance Phoenix Downtown Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.449567,
+"lon": -112.073218,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/215613613",
+"name": "Holiday Inn Express & Suites Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.415943,
+"lon": -112.007287,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/215613631",
+"name": "Hilton Garden Inn Hotel Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.41521,
+"lon": -112.007543,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/216419291",
+"name": "Drury Inn & Suites Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.413273,
+"lon": -112.009041,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/216419304",
+"name": "Extended Stay America - Phoenix - Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.413529,
+"lon": -112.008005,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/218827099",
+"name": "Phoenix Bridge",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.42383,
+"lon": -111.979105,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/218827100",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.422458,
+"lon": -111.980696,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/219583740",
+"name": "SpringHill Suites Phoenix Chandler/Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.306657,
+"lon": -111.897581,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220185277",
+"name": "Homewood Suites by Hilton Phoenix Airport South",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.404098,
+"lon": -111.979839,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220910326",
+"name": "Holiday Inn Hotel & Suites Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.418343,
+"lon": -111.979367,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220935032",
+"name": "Ramada Inn Tempe at Arizona Mills Mall",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.377162,
+"lon": -111.966447,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/223911128",
+"name": "Sanctuary Camelback Mountain",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.522667,
+"lon": -111.959462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/224054983",
+"name": "Extend-a-Suites - Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.349947,
+"lon": -111.96556,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/225763826",
+"name": "Sheraton Grand at Wild Horse Pass",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.266582,
+"lon": -111.992506,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/238110977",
+"name": "DoubleTree by Hilton Phoenix North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.579153,
+"lon": -112.120108,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/243931367",
+"name": "Holiday Inn Express & Suites Phoenix North - Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.67416,
+"lon": -111.982287,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250865564",
+"name": "Hilton Scottsdale Resort & Villas",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.530778,
+"lon": -111.924348,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250874920",
+"name": "Hotel Adeline, Scottsdale, a Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.510802,
+"lon": -111.925491,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250874930",
+"name": "Embassy Suites by Hilton Scottsdale Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.510076,
+"lon": -111.924936,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/252175655",
+"name": "Hampton Inn & Suites Phoenix-Surprise",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.658161,
+"lon": -112.377352,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/257009002",
+"name": "Hotel Tempest - Trademark Collection by Wyndham",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.421552,
+"lon": -111.916026,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/258237091",
+"name": "Comfort Inn & Suites Phoenix North / Deer Valley",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.641226,
+"lon": -112.113237,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/258337131",
+"name": "Red Roof Inn Phoenix North - I-17 at Bell Rd",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.642882,
+"lon": -112.116561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/289126951",
+"name": "Holiday Inn & Suites Phoenix Airport North by IHG",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.46467,
+"lon": -111.986269,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/296695907",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.291706,
+"lon": -111.75212,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/296695909",
+"name": "Hyatt Place Phoenix/Gilbert",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.291486,
+"lon": -111.75282,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/298826493",
+"name": "Residence Inn Phoenix Desert View at Mayo Clinic",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.661646,
+"lon": -111.958942,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/300613098",
+"name": "Aloft Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.434679,
+"lon": -111.924371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/300952498",
+"name": "Hampton Inn & Suites Phoenix Chandler Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.287947,
+"lon": -111.886724,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/300952499",
+"name": "Homewood Suites by Hilton Phoenix Chandler Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.288638,
+"lon": -111.886221,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/301587414",
+"name": "Renaissance Phoenix Glendale Hotel & Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.532392,
+"lon": -112.263482,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/304258862",
+"name": "MainStay Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.581072,
+"lon": -112.115743,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/304258883",
+"name": "Baymont",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.579002,
+"lon": -112.116125,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/305076225",
+"name": "Crowne Plaza Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.44883,
+"lon": -111.988479,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/305810779",
+"name": "The McCormick Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.548279,
+"lon": -111.92462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/308239595",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.637317,
+"lon": -111.928218,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/308917541",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.634183,
+"lon": -112.377161,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/309673637",
+"name": "Holiday Inn & Suites Scottsdale North - Airpark",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.614158,
+"lon": -111.893096,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/310321447",
+"name": "Hampton Inn & Suites Phoenix/Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.637232,
+"lon": -111.927316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/313285516",
+"name": "J.W. Marriot Camelback Inn Resort and Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.535247,
+"lon": -111.963817,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/319189693",
+"name": "Fairfield Inn Scottsdale North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.60913,
+"lon": -111.926846,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332624822",
+"name": "Extended Stay America - Scottsdale - Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.489001,
+"lon": -111.928922,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332925773",
+"name": "Holiday Inn Express Scottsdale North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.579137,
+"lon": -111.92338,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/336435363",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.306591,
+"lon": -111.944993,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/341331495",
+"name": "Hilton Garden Inn Scottsdale North/Perimeter Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.646139,
+"lon": -111.896416,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/359665870",
+"name": "Windmill Suites Surprise, Ascend Hotel Collection",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.63722,
+"lon": -112.331238,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/384178381",
+"name": "Quality Inn Phoenix North I-17",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.555054,
+"lon": -112.111201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/384528181",
+"name": "Best Western North Phoenix Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.572995,
+"lon": -112.114708,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/384528192",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.572213,
+"lon": -112.115917,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/384528195",
+"name": "Courtyard",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.573905,
+"lon": -112.115893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/385077033",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.304528,
+"lon": -111.973943,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/388603980",
+"name": "Extended Stay America - Phoenix - Biltmore",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.513371,
+"lon": -112.04682,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393206218",
+"name": "Marriott Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.460268,
+"lon": -111.985604,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393511479",
+"name": "Days Inn & Suites by Wyndham Surprise",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.637394,
+"lon": -112.328555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/396486912",
+"name": "Holiday Inn Express & Suites Phoenix - Mesa West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.389443,
+"lon": -111.852326,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/396486915",
+"name": "Residence Inn by Marriott Phoenix Mesa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.389653,
+"lon": -111.85219,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/448374161",
+"name": "Residence Inn Phoenix Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.446379,
+"lon": -112.074105,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/463343656",
+"name": "Scottsdale Parkview Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464608,
+"lon": -111.914233,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/478152670",
+"name": "Hampton Inn Phoenix/Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.306624,
+"lon": -111.968556,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/505565004",
+"name": "Holiday Inn Hotel & Suites Goodyear - West Phoenix Area",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.459166,
+"lon": -112.341875,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/507893335",
+"name": "TownePlace Suites Phoenix Goodyear (Marriott)",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.452402,
+"lon": -112.36109,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/509572173",
+"name": "JW Marriott Phoenix Desert Ridge",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.683755,
+"lon": -111.966361,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/510365543",
+"name": "SureStay Plus Mesa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.392425,
+"lon": -111.693431,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/511467657",
+"name": "Days Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.381856,
+"lon": -111.838849,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/514202799",
+"name": "Holiday Inn Express & Suites Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.378912,
+"lon": -111.963595,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/514404186",
+"name": "SpringHill Suites - Tempe at Arizona Mills",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.376951,
+"lon": -111.962109,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/516013156",
+"name": "Comfort Inn & Suites Tempe Phoenix Sky Harbor Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.438035,
+"lon": -111.926856,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/517803619",
+"name": "Holiday Inn Phoenix - Mesa/Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.384793,
+"lon": -111.84129,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/518186334",
+"name": "Hilton Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.297804,
+"lon": -111.892103,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/523235323",
+"name": "Sonesta Select Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.318182,
+"lon": -111.97052,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/542799152",
+"name": "Home2 Suites by Hilton Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.26255,
+"lon": -111.883893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/544049691",
+"name": "Four Points by Sheraton",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.308197,
+"lon": -111.685028,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/544817171",
+"name": "Residence Inn Tempe Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.425003,
+"lon": -111.937302,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/546214041",
+"name": "Courtyard Scottsdale Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.486051,
+"lon": -111.925488,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/549231530",
+"name": "Extended Stay America - Phoenix - Mesa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.378135,
+"lon": -111.842975,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/554804645",
+"name": "The Scott Resort & Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.508682,
+"lon": -111.924934,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/555008949",
+"name": "Hotel Valley Ho",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.493669,
+"lon": -111.933588,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/559970633",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.572016,
+"lon": -111.713868,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/569348510",
+"name": "Arizona Grand Resort & Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.373616,
+"lon": -111.970365,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/583401747",
+"name": "Hilton Garden Inn Phoenix North Happy Valley",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.699568,
+"lon": -112.101498,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/583401921",
+"name": "Drury Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.699712,
+"lon": -112.110656,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/591220558",
+"name": "Radisson",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.453265,
+"lon": -111.986281,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/591451171",
+"name": "Moxy Phoenix Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.413423,
+"lon": -111.925705,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/593454798",
+"name": "Travelers Inn Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.461314,
+"lon": -112.17028,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/628936852",
+"name": "AC Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.430979,
+"lon": -111.937296,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/630005388",
+"name": "InTown Suites Extended Stay Phoenix AZ - Gilbert",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.363061,
+"lon": -111.840129,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/634990198",
+"name": "Comfort Suites Peoria Sports Complex",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.637044,
+"lon": -112.236807,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/634991918",
+"name": "Residence Inn Phoenix Glendale/Peoria",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.63599,
+"lon": -112.237065,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/634992711",
+"name": "Hampton Inn Phoenix/Glendale/Peoria",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.636175,
+"lon": -112.235715,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/646529476",
+"name": "Courtyard Scottsdale Salt River",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.513838,
+"lon": -111.890636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/647048232",
+"name": "Best Western Inns and Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.554348,
+"lon": -112.04741,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/649739037",
+"name": "Hilton Garden Inn Phoenix Airport North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451602,
+"lon": -111.99748,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/659089587",
+"name": "Ramada Phoenix Midtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.487968,
+"lon": -112.076823,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685290661",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.468774,
+"lon": -112.359164,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/699349449",
+"name": "The Camby",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.508714,
+"lon": -112.029353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/723696945",
+"name": "Home2 Suites by Hilton Phoenix Airport South",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.406356,
+"lon": -111.979646,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/731225440",
+"name": "Aloft Glendale at Westgate",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.536291,
+"lon": -112.259198,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/732019938",
+"name": "Holiday Inn Express Peoria North - Glendale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.63614,
+"lon": -112.241265,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/736784486",
+"name": "Hampton Inn & Suites Scottsdale at Talking Stick",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.539693,
+"lon": -111.875004,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/742704947",
+"name": "Fairfield Inn & Suites Phoenix West/Tolleson",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464446,
+"lon": -112.251564,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/767811652",
+"name": "Vacation Inn Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.481576,
+"lon": -112.111683,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/774894870",
+"name": "SpringHill Suites Phoenix/Tempe Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.428771,
+"lon": -111.964071,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/774894874",
+"name": "Hyatt Place Tempe/Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.428748,
+"lon": -111.962825,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/774895664",
+"name": "La Quinta Inn Phoenix Sky Harbor Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.420211,
+"lon": -111.976658,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/774896819",
+"name": "Extended Stay America - Phoenix - Airport - Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.411841,
+"lon": -111.972439,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/774896820",
+"name": "Red Roof Inn Tempe - Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.411465,
+"lon": -111.971523,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/774896840",
+"name": "Comfort Suites Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.410229,
+"lon": -111.969006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/813305284",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.38766,
+"lon": -111.787242,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/813514679",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.415858,
+"lon": -111.793065,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/814423300",
+"name": "WorldMark Phoenix - South Mountain Preserve",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.372413,
+"lon": -111.982936,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/823046061",
+"name": "Budget Suites of America",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.663673,
+"lon": -112.118644,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/827218014",
+"name": "Citrus Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.415543,
+"lon": -111.842968,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/827218015",
+"name": "Citrus Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.415524,
+"lon": -111.84314,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/827218044",
+"name": "Sunshine Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.414465,
+"lon": -111.840385,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/828356908",
+"name": "Best Western - Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.319725,
+"lon": -111.842472,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/828934021",
+"name": "TownePlace Suites Phoenix Glendale Sports & Entertainment District",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.540365,
+"lon": -112.258918,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/828940688",
+"name": "AC Hotel Scottsdale North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.623891,
+"lon": -111.93192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829057170",
+"name": "Hilton Garden Inn Chandler Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.301468,
+"lon": -111.842481,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829251096",
+"name": "Canopy by Hilton Scottsdale Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.492478,
+"lon": -111.927701,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829252114",
+"name": "Home2 Suites by Hilton Phoenix Airport North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.457201,
+"lon": -111.988139,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829252115",
+"name": "Holiday Inn Express & Suites Phoenix - Airport North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.456502,
+"lon": -111.988151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829253505",
+"name": "SpringHill Suites Phoenix Goodyear",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.461813,
+"lon": -112.376936,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829253506",
+"name": "Tru by Hilton Goodyear Phoenix West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.462513,
+"lon": -112.377227,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/830871532",
+"name": "Hyatt Place Phoenix/Mesa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.435946,
+"lon": -111.861543,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/830980788",
+"name": "Courtyard Mesa at Wrigleyville West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.43108,
+"lon": -111.879519,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/830980789",
+"name": "Sheraton Mesa at Wrigleyville West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.431528,
+"lon": -111.878469,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/838018518",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.382995,
+"lon": -111.718779,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/838056754",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.382101,
+"lon": -111.72297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/838377381",
+"name": "Tru by Hilton Gilbert",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.314925,
+"lon": -111.744307,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/839511328",
+"name": "Residence Inn Phoenix West/Avondale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.458619,
+"lon": -112.304852,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/839512872",
+"name": "My Place Hotel Phoenix West/Avondale, AZ",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.45521,
+"lon": -112.306159,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/842255473",
+"name": "Residence Inn Phoenix Chandler/South",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.258888,
+"lon": -111.885831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/842255958",
+"name": "Holiday Inn Phoenix - Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.248114,
+"lon": -111.866372,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/842258064",
+"name": "La Quinta Inn & Suites Phoenix West Peoria",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.635138,
+"lon": -112.232839,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/842270337",
+"name": "Comfort Inn & Suites North Glendale - Bell Road",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.638225,
+"lon": -112.178934,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849389016",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.31704,
+"lon": -111.743462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849561752",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.291553,
+"lon": -111.753601,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/850680623",
+"name": "Sleep Inn Phoenix North I-17",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.652661,
+"lon": -112.11629,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/858700744",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.640715,
+"lon": -111.9268,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/858700750",
+"name": "Courtyard by Marriott Scottsdale North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.639558,
+"lon": -111.926428,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/867892483",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.385785,
+"lon": -111.692575,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/869754525",
+"name": "Extended Stay America Select Suites - Phoenix - West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.463394,
+"lon": -112.153568,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/870952683",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.431168,
+"lon": -111.898336,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/870952692",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.430117,
+"lon": -111.898368,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/871649185",
+"name": "ADERO Scottsdale Resort, Autograph Collection",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.604971,
+"lon": -111.762892,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/875658978",
+"name": "Comfort Inn & Suites Surprise Near Sun City West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.636379,
+"lon": -112.32848,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/878437582",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.385551,
+"lon": -111.686926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/879824830",
+"name": "Caesar's Republic Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.505373,
+"lon": -111.928992,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/882620328",
+"name": "Spark by Hilton",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.334884,
+"lon": -111.687793,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/883080232",
+"name": "Extended Stay America Premier Suites - Phoenix - Chandler Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.304706,
+"lon": -111.878018,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/888727817",
+"name": "La Quinta Inn Phoenix Thomas Road",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.47947,
+"lon": -112.112027,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/893093704",
+"name": "Hilton Garden Inn North Phoenix Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.673981,
+"lon": -111.983014,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/895758477",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.635299,
+"lon": -112.348022,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/896035035",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.455708,
+"lon": -112.394117,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/896855995",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.635119,
+"lon": -112.37827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/901730432",
+"name": "InTown Suites Extended Stay Phoenix AZ - West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464478,
+"lon": -112.167576,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/906712891",
+"name": "Staybridge Suites Scottsdale - Talking Stick",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.54149,
+"lon": -111.883898,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/908942247",
+"name": "Independence 47 Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.544849,
+"lon": -111.892569,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/918888596",
+"name": "Extended Stay America - Phoenix - Deer Valley",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.676118,
+"lon": -112.116628,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/918969684",
+"name": "Homewood Suites by Hilton Phoenix North-Happy Valley",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.707017,
+"lon": -112.113399,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/918969686",
+"name": "Hampton Inn & Suites Phoenix North/Happy Valley",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.707347,
+"lon": -112.114677,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/920577271",
+"name": "Hyatt Place Scottsdale/Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.497485,
+"lon": -111.923448,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/920579933",
+"name": "Hyatt Place Phoenix / Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.449614,
+"lon": -112.076047,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921025917",
+"name": "Hampton Inn & Suites Phoenix/Scottsdale on Shea Boulevard",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.577115,
+"lon": -111.925042,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921033784",
+"name": "Home2 Suites by Hilton Mesa Longbow",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.472883,
+"lon": -111.708527,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921096611",
+"name": "Arizona Biltmore, LXR Hotels & Resorts",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.523623,
+"lon": -112.023124,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921107404",
+"name": "Hilton Garden Inn Scottsdale Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.495457,
+"lon": -111.923182,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921111760",
+"name": "Homewood Suites by Hilton Phoenix-Biltmore",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.505143,
+"lon": -112.038003,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921113436",
+"name": "Embassy Suites by Hilton Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.479657,
+"lon": -112.031511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921114786",
+"name": "Hampton Inn & Suites Phoenix Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.444813,
+"lon": -111.925735,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921523545",
+"name": "Residence Inn Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.456557,
+"lon": -111.986558,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/921867373",
+"name": "Days Hotel by Wyndham Peoria Glendale Area",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.590769,
+"lon": -112.251624,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922295514",
+"name": "Extended Stay America Select Suites - Phoenix - Peoria - Sun City",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.602308,
+"lon": -112.251813,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926901141",
+"name": "Element Scottsdale at SkySong",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.46253,
+"lon": -111.925791,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930841791",
+"name": "University Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.420257,
+"lon": -111.940358,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932218336",
+"name": "Courtyard Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.423414,
+"lon": -111.98055,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932218337",
+"name": "Hampton Inn & Suites Tempe - Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.412062,
+"lon": -111.970043,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932218343",
+"name": "Fairfield Inn & Suites Phoenix Tempe/Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.404144,
+"lon": -111.961461,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933689152",
+"name": "Courtyard by Marriott Phoenix Mesa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.391997,
+"lon": -111.852142,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/934458218",
+"name": "Metro Tempe Extended Stay",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.392491,
+"lon": -111.889983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935703772",
+"name": "Best Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.450337,
+"lon": -112.004536,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/938164631",
+"name": "Howard johnson by wyndham phoenix airport/downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451735,
+"lon": -111.9927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/942305296",
+"name": "Hampton Inn Phoenix-Airport North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.455001,
+"lon": -111.986528,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/952126469",
+"name": "Best Western Tolleson",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464695,
+"lon": -112.241382,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/952126471",
+"name": "Premier Inns Tolleson",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.463884,
+"lon": -112.240057,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/961847646",
+"name": "Sonesta Simply Suites Phoenix Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.377507,
+"lon": -111.959154,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/966312227",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.595963,
+"lon": -111.98518,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/971510157",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.557641,
+"lon": -112.114006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/971518771",
+"name": "Collins Court Apts",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.58087,
+"lon": -112.130842,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/977665640",
+"name": "Drury Inn & Suites - Phoenix Chandler Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.289333,
+"lon": -111.890401,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/979691669",
+"name": "Cambria Hotel Phoenix Chandler - Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.297298,
+"lon": -111.897332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/979879672",
+"name": "Hyatt Place Phoenix/Chandler-Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.304666,
+"lon": -111.903673,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/979879673",
+"name": "TownePlace Suites Phoenix Chandler/Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.304661,
+"lon": -111.905013,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/979879683",
+"name": "Element Chandler Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.302808,
+"lon": -111.90328,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/979905985",
+"name": "Residence Inn Phoenix Chandler/Fashion Center",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.306685,
+"lon": -111.896821,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/983019438",
+"name": "BEST WESTERN PLUS Sundial",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.502535,
+"lon": -111.922453,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/983080407",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.514423,
+"lon": -111.890668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/984766990",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.354506,
+"lon": -111.895383,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/984766991",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.35396,
+"lon": -111.895382,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/997960132",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.378525,
+"lon": -111.718937,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/997960135",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.378297,
+"lon": -111.71879,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/998629015",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.605438,
+"lon": -112.301291,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1018687089",
+"name": "SureStay",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.450489,
+"lon": -112.015519,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1030996526",
+"name": "The Westin Kierland Villas",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.628791,
+"lon": -111.937582,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1033380298",
+"name": "Homewood Suites by Hilton Phoenix / Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.57543,
+"lon": -111.927235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1043681721",
+"name": "AC Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.453096,
+"lon": -112.067871,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1043769351",
+"name": "Courtyard",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.710308,
+"lon": -112.103258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1043773982",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.710371,
+"lon": -112.103865,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1049611318",
+"name": "Staybridge Suites Phoenix – Biltmore Area",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.482321,
+"lon": -112.03794,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1071103285",
+"name": "Hampton Inn & Suites Phoenix Downtown",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.452145,
+"lon": -112.072897,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1075659247",
+"name": "Drury Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.333604,
+"lon": -111.970304,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1079356601",
+"name": "Scottsdale Marriott Suites Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.496373,
+"lon": -111.924628,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1080187727",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.588487,
+"lon": -112.115728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1083336450",
+"name": "Aiden Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.425072,
+"lon": -111.944093,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1103291246",
+"name": "Days Inn Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.451947,
+"lon": -112.018704,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1108970350",
+"name": "Sonesta ES Suites - Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.379413,
+"lon": -111.961907,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1110652990",
+"name": "Courtyard Phoenix Mesa Gateway Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.321069,
+"lon": -111.684207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1110656432",
+"name": "Holiday Inn Express & Suites Gilbert – Mesa Gateway Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.315772,
+"lon": -111.688352,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1120866694",
+"name": "Travelodge",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.416005,
+"lon": -111.739105,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1121144201",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.383421,
+"lon": -111.874122,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1123843157",
+"name": "Hilton North Scottsdale at Cavasson",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.658423,
+"lon": -111.909062,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1125076117",
+"name": "Camelback Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.374254,
+"lon": -111.97103,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1125076118",
+"name": "Mountainside Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.373005,
+"lon": -111.969589,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1125076120",
+"name": "Sedona Suite- Arizona Grand Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.375507,
+"lon": -111.972682,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1151099687",
+"name": "Fairmont Scottsdale - Princess",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.645214,
+"lon": -111.917845,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1153613968",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.540743,
+"lon": -111.882245,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1155611823",
+"name": "Sonesta Simply Suites Phoenix Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.583875,
+"lon": -111.886866,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1155611824",
+"name": "Sonesta Simply Suites Phoenix Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.583955,
+"lon": -111.886385,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1155611827",
+"name": "Sonesta Simply Suites Phoenix Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.584496,
+"lon": -111.886511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1155611828",
+"name": "Aiden by Best Western at Scottsdale North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.584513,
+"lon": -111.887551,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1155616966",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.583544,
+"lon": -111.890052,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1160845409",
+"name": "DoubleTree Resort by Hilton Hotel Paradise Valley - Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.514957,
+"lon": -111.92487,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1175809561",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.633023,
+"lon": -112.377238,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1185799991",
+"name": "The Grand Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.415042,
+"lon": -111.686347,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1198494793",
+"name": "Senna House",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.501747,
+"lon": -111.919993,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1199624120",
+"name": "Great Wolf Lodge",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.543954,
+"lon": -111.890246,
+"source": "openstreetmap",
+"ref": "Q5600260"
+},
+{
+"id": "osm:way/1206770392",
+"name": "Extended Stay America - Phoenix - Peoria",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.637394,
+"lon": -112.216861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219108320",
+"name": "SpringHill Suites Phoenix Glendale Sports & Entertainment District",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.542734,
+"lon": -112.26006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219108321",
+"name": "Residence Inn Phoenix Glendale Sports & Entertainment District",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.542353,
+"lon": -112.260364,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219108324",
+"name": "Holiday Inn Express & Suites Phoenix - Glendale Sports District",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.541197,
+"lon": -112.260606,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219108329",
+"name": "Staybridge Suites Phoenix - Glendale Sports District",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.541315,
+"lon": -112.261063,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219386312",
+"name": "Tru by Hilton Phoenix Glendale Westgate",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.531285,
+"lon": -112.265663,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219386313",
+"name": "Home2 Suites by Hilton Phoenix Glendale-Westgate",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.531395,
+"lon": -112.266647,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219386317",
+"name": "Hampton Inn & Suites Phoenix Glendale-Westgate",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.531375,
+"lon": -112.267571,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1219387814",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.525944,
+"lon": -112.271711,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1220669641",
+"name": "Comfort Suites Glendale - State Farm Stadium Area",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.50991,
+"lon": -112.27059,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222389125",
+"name": "Holiday Inn Express & Suites Phoenix West Tolleson",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.466913,
+"lon": -112.266898,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226327506",
+"name": "Home2 Suites by Hilton Phoenix Avondale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.462891,
+"lon": -112.28059,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226601029",
+"name": "Victory Inn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.463839,
+"lon": -112.24215,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226639780",
+"name": "Envi Phoenix Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.461587,
+"lon": -112.172341,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226639782",
+"name": "Comfort Inn I-10 West at 51st Ave",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.461341,
+"lon": -112.171474,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226643117",
+"name": "La Quinta Inn & Suites Phoenix I-10 West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.465366,
+"lon": -112.166449,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226643118",
+"name": "Days Inn by Wyndham Phoenix West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464357,
+"lon": -112.166881,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227040438",
+"name": "Comfort Inn West Phoenix at 27th Ave & I-10",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.463144,
+"lon": -112.118265,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1231598479",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.667102,
+"lon": -111.923745,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1254441184",
+"name": "Hotel Bixby Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.452571,
+"lon": -111.925958,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1254446224",
+"name": "Sonder The Mariposa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.465138,
+"lon": -111.929964,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1254446229",
+"name": "SpringHill Suites Phoenix Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.464405,
+"lon": -111.927248,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1254491575",
+"name": "SureStay Plus Hotel by Best Western Tempe University",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.445382,
+"lon": -111.925558,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1254496262",
+"name": "Holiday Inn Express & Suites Phoenix-Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.435456,
+"lon": -111.927335,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1264390428",
+"name": "La Quinta Inn & Suites Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.307323,
+"lon": -111.973477,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1271820144",
+"name": "Fairfield Inn & Suites by Marriott Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.428499,
+"lon": -111.903515,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1286086071",
+"name": "Andaz Scottsdale Resort & Bungalows",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.527529,
+"lon": -111.929013,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1286086072",
+"name": "Sonesta ES Suites Scottsdale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.525511,
+"lon": -111.927042,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1286685461",
+"name": "Scottsdale Villa Mirage",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.647001,
+"lon": -111.911316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1286685462",
+"name": "Holiday Inn Club Vacations Scottsdale Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.647017,
+"lon": -111.915387,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1286688781",
+"name": "Sheraton Desert Oasis",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.647,
+"lon": -111.9091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1288172440",
+"name": "AC Hotel Phoenix Biltmore",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.50939,
+"lon": -112.019926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1289405020",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.710125,
+"lon": -112.108219,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1289750426",
+"name": "Embassy Suites by Hilton Phoenix North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.623734,
+"lon": -112.114742,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1319179367",
+"name": "Canopy",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.422164,
+"lon": -111.937731,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1319179368",
+"name": "The Westin Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.422829,
+"lon": -111.938994,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1354280892",
+"name": "Budget Lodge of Phoenix",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.56333,
+"lon": -112.115295,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1387571412",
+"name": "Sonder Ida",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.456762,
+"lon": -112.070349,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1421294460",
+"name": "Woodspring Suites Chandler Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.277741,
+"lon": -111.805877,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1448704558",
+"name": "The REMI., Scottsdale, Autograph Collection",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.501062,
+"lon": -111.923327,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1448704559",
+"name": "Fairfield Inn & Suites Scottsdale Old Town",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.485168,
+"lon": -111.924183,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1448704560",
+"name": "SpringHill Suites by Marriott Surprise",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.636959,
+"lon": -112.369762,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1451896608",
+"name": "Vee Quiva Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.308684,
+"lon": -112.156995,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1468640012",
+"name": "WoodSpring Suites Mesa Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.379812,
+"lon": -111.823388,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1486234151",
+"name": "Homewood Suites by Hilton Gilbert",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.284124,
+"lon": -111.753691,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1558601360",
+"name": "Hilton Vacation Club Scottsdale Links Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.639057,
+"lon": -111.897585,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1564301235",
+"name": "Pointe Hilton Tapatio Cliffs Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.594593,
+"lon": -112.063503,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1566672515",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.472232,
+"lon": -111.987705,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1569008852",
+"name": "SpringHill Suites by Marriott Phoenix West/Avondale",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.472841,
+"lon": -112.274014,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1576738011",
+"name": "Four Seasons Resort Scottsdale at Troon North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.731839,
+"lon": -111.853406,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1577282994",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.444748,
+"lon": -112.071632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/1665598",
+"name": "Crowne Plaza - San Marcos Golf Resort",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.303799,
+"lon": -111.844084,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/1734030",
+"name": "Hotel Embarque, part of Unscripted by Hyatt",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.479765,
+"lon": -111.979739,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/2758905",
+"name": "DoubleTree Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.304293,
+"lon": -111.970511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/2896151",
+"name": "Hilton Phoenix Airport",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.42465,
+"lon": -111.979754,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3184381",
+"name": "Premiere Inns",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.579933,
+"lon": -112.118184,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3972812",
+"name": "Sonesta Select Scottsdale at Mayo Clinic Campus",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.583531,
+"lon": -111.789755,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/4118640",
+"name": "Best Western Plus Scottsdale Thunderbird Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.621709,
+"lon": -111.91787,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6102015",
+"name": "Residence Inn Scottsdale North",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.638806,
+"lon": -111.922892,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7029464",
+"name": "Homewood Suites by Hilton Phoenix Chandler",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.306468,
+"lon": -111.969493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7392544",
+"name": "Quality Inn & Suites Goodyear - Phoenix West",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.456702,
+"lon": -112.342649,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7459568",
+"name": "TownePlace Suites Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.376217,
+"lon": -111.962319,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7459886",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.384379,
+"lon": -111.927921,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9512289",
+"name": "Hampton",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.46794,
+"lon": -112.358952,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9907924",
+"name": "Tempe Mission Palms",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.426472,
+"lon": -111.938845,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/12599137",
+"name": "Wyndham Phoenix Airport/Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.410993,
+"lon": -111.970373,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/12599138",
+"name": "DoubleTree Phoenix Tempe",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.406305,
+"lon": -111.962332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/12613223",
+"name": "American Inn & Suites",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.389777,
+"lon": -111.840981,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/12991435",
+"name": "The Clarendon Hotel and Spa",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.491109,
+"lon": -112.079371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/13964269",
+"name": "Scottsdale Marriott at McDowell Mountains",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.637691,
+"lon": -111.897181,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14862080",
+"name": "Rise Uptown Hotel",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.509789,
+"lon": -112.079661,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/16252787",
+"name": "Sonesta Suites Scottsdale Gainey Ranch",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.564782,
+"lon": -111.923518,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18094599",
+"name": "Omni Tempe Hotel at ASU",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.421382,
+"lon": -111.939459,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19250054",
+"name": "The Quinn",
+"type": "hotel",
+"city": "phoenix",
+"lat": 33.350214,
+"lon": -111.974296,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+33.2722952,
+-111.8136126
+],
+[
+33.6217901,
+-111.9090237
+],
+[
+33.4249682,
+-112.0207839
+],
+[
+33.4263407,
+-112.0228062
+],
+[
+33.4360534,
+-112.0099019
+],
+[
+33.6854753,
+-112.0829596
+],
+[
+33.3107512,
+-111.6698495
+],
+[
+33.4358526,
+-111.9980222
+],
+[
+33.6190496,
+-111.9187502
+],
+[
+33.6206927,
+-111.9167945
+],
+[
+33.5296237,
+-112.2972862
+],
+[
+33.6226294,
+-111.9168356
+],
+[
+33.6213644,
+-111.9161739
+],
+[
+33.4278786,
+-112.3670973
+],
+[
+33.4299021,
+-112.3654963
+],
+[
+33.2722182,
+-111.8135615
+],
+[
+33.3014772,
+-111.6723166
+],
+[
+33.4574363,
+-111.7273745
+],
+[
+33.4342435,
+-112.0008498
+],
+[
+33.3068036,
+-111.6689857
+],
+[
+33.3024677,
+-111.6618366
+]
+]
+}

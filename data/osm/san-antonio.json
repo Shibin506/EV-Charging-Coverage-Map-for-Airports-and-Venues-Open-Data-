@@ -1,0 +1,3047 @@
+{
+"city": "san-antonio",
+"venues": [
+{
+"id": "osm:way/25313089",
+"name": "Frost Bank Center",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.426981,
+"lon": -98.437506,
+"source": "openstreetmap",
+"ref": "Q298573"
+},
+{
+"id": "osm:way/30447259",
+"name": "Alamo Stadium",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.462791,
+"lon": -98.479128,
+"source": "openstreetmap",
+"ref": "Q4705979"
+},
+{
+"id": "osm:way/30517154",
+"name": "Convocation Center",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.582385,
+"lon": -98.621496,
+"source": "openstreetmap",
+"ref": "Q5166596"
+},
+{
+"id": "osm:way/51336828",
+"name": "Freeman Coliseum",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.427,
+"lon": -98.439336,
+"source": "openstreetmap",
+"ref": "Q3087349"
+},
+{
+"id": "osm:way/102368576",
+"name": "Dub Farris Stadium",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.56344,
+"lon": -98.653537,
+"source": "openstreetmap",
+"ref": "Q5310465"
+},
+{
+"id": "osm:way/154823003",
+"name": "Alamodome",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.416882,
+"lon": -98.478893,
+"source": "openstreetmap",
+"ref": "Q1618347"
+},
+{
+"id": "osm:way/275601872",
+"name": "Jerry Comalander Stadium",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.548842,
+"lon": -98.467726,
+"source": "openstreetmap",
+"ref": "Q5150495"
+},
+{
+"id": "osm:way/356185058",
+"name": "Toyota Field",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.539438,
+"lon": -98.394642,
+"source": "openstreetmap",
+"ref": "Q7830784"
+},
+{
+"id": "osm:way/511392325",
+"name": "Heroes Stadium",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.536914,
+"lon": -98.397812,
+"source": "openstreetmap",
+"ref": "Q5743135"
+},
+{
+"id": "osm:way/841095902",
+"name": "Nelson W. Wolff Municipal Stadium",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.408944,
+"lon": -98.601215,
+"source": "openstreetmap",
+"ref": "Q6990777"
+},
+{
+"id": "osm:way/1160000886",
+"name": "Gayle and Tom Benson Stadium",
+"type": "stadium",
+"city": "san-antonio",
+"lat": 29.467552,
+"lon": -98.470028,
+"source": "openstreetmap",
+"ref": "Q5528824"
+},
+{
+"id": "osm:node/4300700577",
+"name": "Homewood Suites by Hilton San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.518635,
+"lon": -98.463836,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9893960917",
+"name": "Homewood Suites by Hilton San Antonio-Northwest",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.537396,
+"lon": -98.565926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10775357182",
+"name": "SureStay Plus Hotel by Best Western",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.440527,
+"lon": -98.643251,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10997144465",
+"name": "Qubed",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.484507,
+"lon": -98.401167,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11364762368",
+"name": "Tru",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.602923,
+"lon": -98.596699,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11364871569",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.603541,
+"lon": -98.596448,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11364871570",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.603429,
+"lon": -98.597622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11364871571",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.603524,
+"lon": -98.598127,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11364871572",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.602261,
+"lon": -98.59832,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11390773156",
+"name": "AC Hotel",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425189,
+"lon": -98.493148,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11390773157",
+"name": "Element",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425462,
+"lon": -98.493151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11959273179",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.521494,
+"lon": -98.502615,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11959273221",
+"name": "Baymont",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.355511,
+"lon": -98.525708,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11959273248",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.446547,
+"lon": -98.431877,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11959273255",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42573,
+"lon": -98.492582,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11959273281",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.503176,
+"lon": -98.585954,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13241609706",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.611783,
+"lon": -98.594295,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13280670360",
+"name": "Everhome Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.44167,
+"lon": -98.669494,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13692319591",
+"name": "Spark by Hilton",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.440775,
+"lon": -98.658878,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/47332318",
+"name": "Comfort Suites San Antonio North - Stone Oak",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.606034,
+"lon": -98.466107,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/51334471",
+"name": "Home2 Suites by Hilton San Antonio Downtown - Riverwalk, TX",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426779,
+"lon": -98.489928,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/51334615",
+"name": "The St. Anthony, a Luxury Collection Hotel, San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42726,
+"lon": -98.489139,
+"source": "openstreetmap",
+"ref": "Q7400983"
+},
+{
+"id": "osm:way/59150994",
+"name": "Residence Inn Marriott",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.603514,
+"lon": -98.597608,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/59150995",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.603621,
+"lon": -98.598078,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/62136746",
+"name": "Hyatt Place San Antonio Airport/Quary Market",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.503316,
+"lon": -98.482336,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/79156153",
+"name": "Hilton Palacio del Rio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.422426,
+"lon": -98.487867,
+"source": "openstreetmap",
+"ref": "Q16984186"
+},
+{
+"id": "osm:way/79156552",
+"name": "The Emily Morgan Hotel - a DoubleTree by Hilton",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426605,
+"lon": -98.485804,
+"source": "openstreetmap",
+"ref": "Q56427673"
+},
+{
+"id": "osm:way/80319865",
+"name": "Hotel Emma",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.442708,
+"lon": -98.481124,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/99940093",
+"name": "Marriott Rivercenter",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.423327,
+"lon": -98.484093,
+"source": "openstreetmap",
+"ref": "Q3294853"
+},
+{
+"id": "osm:way/99940107",
+"name": "Marriott Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.422651,
+"lon": -98.484566,
+"source": "openstreetmap",
+"ref": "Q7413338"
+},
+{
+"id": "osm:way/100056497",
+"name": "Mokara Hotel and Spa",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.424635,
+"lon": -98.490553,
+"source": "openstreetmap",
+"ref": "Q26273890"
+},
+{
+"id": "osm:way/100056504",
+"name": "Hotel Contessa",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.423076,
+"lon": -98.489802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100056505",
+"name": "Drury Inn & Suites Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425297,
+"lon": -98.491847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100056533",
+"name": "The Crockett",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42519,
+"lon": -98.485112,
+"source": "openstreetmap",
+"ref": "Q56426800"
+},
+{
+"id": "osm:way/100056535",
+"name": "The Westin Riverwalk, San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.423455,
+"lon": -98.490795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100056543",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.424118,
+"lon": -98.482555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100057972",
+"name": "O'Brien Historic Hotel, an Ascend Collection Hotel",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42129,
+"lon": -98.490642,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100057996",
+"name": "Homewood Suites by Hilton San Antonio - Riverwalk / Downtown",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.423619,
+"lon": -98.491521,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100361214",
+"name": "Wyndham Riverside Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425781,
+"lon": -98.48896,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100361218",
+"name": "Hotel Gibbs Downtown San Antonio Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426809,
+"lon": -98.486956,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100361264",
+"name": "Sheraton Gunter Hotel San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426843,
+"lon": -98.491021,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100428812",
+"name": "Omni La Mansión del Rio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425486,
+"lon": -98.49036,
+"source": "openstreetmap",
+"ref": "Q26689430"
+},
+{
+"id": "osm:way/100428835",
+"name": "Holiday Inn Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42589,
+"lon": -98.491743,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100428892",
+"name": "Hotel Valencia Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426232,
+"lon": -98.491742,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100428909",
+"name": "The Fairmount Hotel",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.420506,
+"lon": -98.488476,
+"source": "openstreetmap",
+"ref": "Q5430647"
+},
+{
+"id": "osm:way/100428923",
+"name": "Drury Plaza Hotel Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42433,
+"lon": -98.491871,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100440212",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426213,
+"lon": -98.483393,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100577295",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.427058,
+"lon": -98.483845,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100577298",
+"name": "Best Western Premier Historic Travelers Hotel Alamo/Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.428102,
+"lon": -98.487167,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/101048261",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42535,
+"lon": -98.493552,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/107385186",
+"name": "Hampton",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426553,
+"lon": -98.482735,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/107385215",
+"name": "Comfort Suites Alamo/River Walk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426729,
+"lon": -98.481043,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/107385224",
+"name": "Red Roof PLUS+ San Antonio Downtown - Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425588,
+"lon": -98.480833,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/107385709",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426071,
+"lon": -98.482735,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/107385710",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425265,
+"lon": -98.48259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111029935",
+"name": "Quality Inn Downtown - Near Market Square",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.415827,
+"lon": -98.505938,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111032158",
+"name": "Holiday Inn Express Hotel & Suites San Antonio-Downtown Market Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.417779,
+"lon": -98.501091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111032160",
+"name": "Fairfield Inn & Suites San Antonio Downtown/Market Square",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.419711,
+"lon": -98.499018,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111032163",
+"name": "La Quinta Inn & Suites San Antonio Downtown",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.419622,
+"lon": -98.497311,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111047731",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.420828,
+"lon": -98.47903,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111047930",
+"name": "Best Western Sunset Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.422149,
+"lon": -98.479762,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/113444776",
+"name": "BEST WESTERN Alamo Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.415793,
+"lon": -98.501578,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/113444777",
+"name": "Candlewood Suites San Antonio Downtown",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.414886,
+"lon": -98.50198,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/113454533",
+"name": "SpringHill Suites San Antonio Downtown/Riverwalk Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.420038,
+"lon": -98.490438,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/131223965",
+"name": "Embassy Suites by Hilton San Antonio Riverwalk-Downtown",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426988,
+"lon": -98.492831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/131421977",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.547467,
+"lon": -98.674802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/131421986",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.548054,
+"lon": -98.674675,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153735918",
+"name": "Wyndham San Antonio Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.428967,
+"lon": -98.492977,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153743730",
+"name": "Holiday Inn Express San Antonio N-Riverwalk Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425962,
+"lon": -98.495577,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/191150560",
+"name": "Grand Hyatt San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.421629,
+"lon": -98.48395,
+"source": "openstreetmap",
+"ref": "Q5594661"
+},
+{
+"id": "osm:way/204505734",
+"name": "Comfort Suites Near Seaworld",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.458291,
+"lon": -98.623313,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/204505739",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.458993,
+"lon": -98.623721,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/205375773",
+"name": "Holiday Inn Express & Suites San Antonio Rivercenter Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.421129,
+"lon": -98.475126,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210542994",
+"name": "Aloft",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.518665,
+"lon": -98.505884,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/225113749",
+"name": "Hyatt Place San Antonio/Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.419635,
+"lon": -98.49191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/225817799",
+"name": "Courtyard San Antonio Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425527,
+"lon": -98.49175,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/238355992",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.578647,
+"lon": -98.59832,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/238377769",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.674498,
+"lon": -98.633631,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/238904771",
+"name": "Drury Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.588995,
+"lon": -98.600293,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241885608",
+"name": "Drury Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.530933,
+"lon": -98.563702,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/247782469",
+"name": "Holiday Inn Hotel & Suites San Antonio Northwest",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.567975,
+"lon": -98.596006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/257007125",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.55217,
+"lon": -98.583286,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/257494997",
+"name": "Hyatt Wild Oak Ranch",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.452521,
+"lon": -98.675932,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264264136",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.588814,
+"lon": -98.625311,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275585575",
+"name": "InTown Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.456822,
+"lon": -98.63714,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275620593",
+"name": "Springhill Suites by Marriott San Antonio Seaworld/Lackland",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.441123,
+"lon": -98.64222,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275620597",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.439462,
+"lon": -98.642554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/275620600",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.440386,
+"lon": -98.643362,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277117305",
+"name": "Hampton Inn & Suites San Antonio Northwest/Medical Center",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.547658,
+"lon": -98.585703,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279006406",
+"name": "Ramada",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.452728,
+"lon": -98.628077,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279006408",
+"name": "La Quinta Inn San Antonio Sea World Ingram Park",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.453582,
+"lon": -98.627792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279007363",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.474411,
+"lon": -98.60968,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/314947370",
+"name": "Four Points by Sheraton",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.521587,
+"lon": -98.483648,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/314947378",
+"name": "Pear Tree Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.521228,
+"lon": -98.482848,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/320168805",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.602245,
+"lon": -98.598361,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/320182351",
+"name": "Éilan Hotel & Spa",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.610296,
+"lon": -98.606819,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334130136",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.614173,
+"lon": -98.464046,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334274240",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.638777,
+"lon": -98.452109,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/337062034",
+"name": "Spark by Hilton San Antonio Northwest near Six Flags",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.589577,
+"lon": -98.621362,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/337062037",
+"name": "DoubleTree by Hilton San Antonio Northwest",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.58984,
+"lon": -98.622414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/337118608",
+"name": "Signia by Hilton La Cantera Resort & Spa",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.603058,
+"lon": -98.622775,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/337652750",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426617,
+"lon": -98.483607,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340539644",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.52148,
+"lon": -98.486245,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340539645",
+"name": "Estancia del Norte San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.521584,
+"lon": -98.490831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340539646",
+"name": "Drury Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.521213,
+"lon": -98.485268,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340539648",
+"name": "Marriott",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.521395,
+"lon": -98.48871,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340540532",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.522089,
+"lon": -98.483604,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340540534",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.51872,
+"lon": -98.48453,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340541989",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.518106,
+"lon": -98.487753,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340541993",
+"name": "Courtyard San Antonio Airport/North Star Mall",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.518596,
+"lon": -98.487987,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340558892",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.519262,
+"lon": -98.481006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340558894",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.51851,
+"lon": -98.480861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/350001337",
+"name": "Days Inn by Wyndham San Antonio Near Fiesta Park",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.553395,
+"lon": -98.58831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/351541133",
+"name": "Comfort Suites Medical Center Near Six Flags",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.548267,
+"lon": -98.587806,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/355577522",
+"name": "The Westin San Antonio North",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.535663,
+"lon": -98.564038,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/355849879",
+"name": "JW Marriott San Antonio Hill Country Resort & Spa",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.666951,
+"lon": -98.400289,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/357530492",
+"name": "Sleep Inn & Suites At Six Flags",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.572623,
+"lon": -98.590654,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/357530538",
+"name": "Red Roof PLUS+",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.568028,
+"lon": -98.591161,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/357834599",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.35079,
+"lon": -98.429489,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/358546824",
+"name": "Hotel Havana",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.430828,
+"lon": -98.489844,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/358563302",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.440786,
+"lon": -98.643962,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/358704595",
+"name": "Holiday Inn Express Powless House",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.457373,
+"lon": -98.420179,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/359946006",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.532367,
+"lon": -98.681588,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/359946008",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.532793,
+"lon": -98.681328,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/361011480",
+"name": "Residence Inn by Marriott San Antonio North/Stone Oak",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.612349,
+"lon": -98.476775,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/361011481",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.611815,
+"lon": -98.477806,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/361011492",
+"name": "Best Western Plus Hill Country Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.61233,
+"lon": -98.468619,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/365701237",
+"name": "InTown Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.505532,
+"lon": -98.500192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/366384765",
+"name": "Holiday Inn Express & Suites Selma",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.577535,
+"lon": -98.315791,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/366407261",
+"name": "Hotel Discotheque",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.610902,
+"lon": -98.488916,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/369616300",
+"name": "Homewood Suites San Antonio North",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.610918,
+"lon": -98.495192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/370700615",
+"name": "Wyndham Garden San Antonio Riverwalk/Museum Reach",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.434717,
+"lon": -98.484211,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/373713582",
+"name": "WoodSpring Suites San Antonio I-35 North",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.562333,
+"lon": -98.337118,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391513559",
+"name": "Hampton Inn & Suites San Antonio-Downtown/Market Square",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.420385,
+"lon": -98.496861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393202836",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.347216,
+"lon": -98.429386,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393306037",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.517343,
+"lon": -98.555381,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393306038",
+"name": "La Quinta Inn & Suites San Antonio Medical Center",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.516472,
+"lon": -98.55628,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/401126182",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.318257,
+"lon": -98.554814,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/403630287",
+"name": "Holiday Inn Express & Suites San Antonio West - SeaWorld",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.461921,
+"lon": -98.619918,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/403630288",
+"name": "Residence Inn by Marriott San Antonio SeaWorld/Lackland",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.461115,
+"lon": -98.618761,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/448363899",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.440751,
+"lon": -98.658863,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/460379000",
+"name": "In Town Suites Leon Valley North",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.494768,
+"lon": -98.616989,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/462286243",
+"name": "Embassy Suites by Hilton San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.530547,
+"lon": -98.483644,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/462377354",
+"name": "In Town Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.490615,
+"lon": -98.611123,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/477544962",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.615881,
+"lon": -98.597708,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/486223640",
+"name": "Baymont",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.528698,
+"lon": -98.561296,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/488821355",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.491619,
+"lon": -98.400767,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/488821464",
+"name": "Value Place",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.494205,
+"lon": -98.399742,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/501075426",
+"name": "Best Western",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.599542,
+"lon": -98.279512,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/501075453",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.596709,
+"lon": -98.284726,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/501798415",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.593978,
+"lon": -98.291637,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/502198045",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.485819,
+"lon": -98.536632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/502484810",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.485877,
+"lon": -98.536134,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/514929804",
+"name": "Drury Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.611209,
+"lon": -98.481919,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/514929805",
+"name": "Drury Plaza",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.611563,
+"lon": -98.481179,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/523693462",
+"name": "La Hacienda Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.41998,
+"lon": -98.472258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/530462206",
+"name": "Hillside Boutique Hotel",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.349089,
+"lon": -98.897242,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/565185237",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.462218,
+"lon": -98.621052,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/565185247",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.488143,
+"lon": -98.578033,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/565185264",
+"name": "Comfort Suites Airport North",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.570076,
+"lon": -98.478475,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/578657973",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.34956,
+"lon": -98.446219,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/587544299",
+"name": "Tru by Hilton San Antonio Downtown Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425762,
+"lon": -98.482566,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/595670996",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.605692,
+"lon": -98.27771,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/596238691",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.355223,
+"lon": -98.525969,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/628859334",
+"name": "Hilton Garden Inn San Antonio Downtown Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426265,
+"lon": -98.488272,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/635840591",
+"name": "Quality Inn & Suites Fiesta Park",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.545294,
+"lon": -98.58508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/635840679",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.543144,
+"lon": -98.58236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/635840863",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.544682,
+"lon": -98.580831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/636447610",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.352909,
+"lon": -98.425342,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/636447611",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.350458,
+"lon": -98.428473,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/636447706",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.34634,
+"lon": -98.428978,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/636720453",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.539084,
+"lon": -98.5671,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/637676825",
+"name": "Club Wyndham La Cascada",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.42097,
+"lon": -98.493166,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/641439218",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.525138,
+"lon": -98.558831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/656197467",
+"name": "Gateway Villa",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.38996,
+"lon": -98.615586,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/666010481",
+"name": "Hilton Garden Inn San Antonio-Live Oak Conference Center",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.563256,
+"lon": -98.330902,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/666515846",
+"name": "Holiday Inn San Antonio NW",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.448437,
+"lon": -98.679885,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/673748651",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.347393,
+"lon": -98.539727,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/677523793",
+"name": "Hampton",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.434493,
+"lon": -98.65383,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/678523351",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.328842,
+"lon": -98.55163,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/678629298",
+"name": "La Quinta",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.453411,
+"lon": -98.627847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/679389475",
+"name": "Drury Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.513993,
+"lon": -98.39541,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/682129399",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.591634,
+"lon": -98.475039,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/682133188",
+"name": "Days Inn & Suites San Antonio North/Stone Oak",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.602127,
+"lon": -98.472149,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685023761",
+"name": "Best Western",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.460196,
+"lon": -98.62563,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685537422",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.483415,
+"lon": -98.535574,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/687690572",
+"name": "Home2 Suites by Hilton San Antonio North Stone Oak",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.610019,
+"lon": -98.464658,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/688202548",
+"name": "TownePlace Suites San Antonio Northwest at The RIM",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.612363,
+"lon": -98.593955,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/690614749",
+"name": "City View Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.420807,
+"lon": -98.476083,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/704224649",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.400243,
+"lon": -98.628305,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/708160212",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.474351,
+"lon": -98.695982,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/708160213",
+"name": "Fairfield Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.475381,
+"lon": -98.695792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/708172272",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.403878,
+"lon": -98.625288,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/708353372",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.609047,
+"lon": -98.480101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/712438330",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.448888,
+"lon": -98.635218,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/712438392",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.508349,
+"lon": -98.548894,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/712438394",
+"name": "San Antonio Marriott Northwest Medical Center",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.506153,
+"lon": -98.547674,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/714627644",
+"name": "Red Roof Inn San Antonio - Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.529397,
+"lon": -98.486741,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/714991251",
+"name": "SureStay Hotel by Best Western West Sea World",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.416437,
+"lon": -98.711238,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/715995622",
+"name": "Studio 6 San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.543279,
+"lon": -98.492268,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/715995623",
+"name": "Surestay Plus Hotel San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.543677,
+"lon": -98.491911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/715995629",
+"name": "Oyo Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.491702,
+"lon": -98.556056,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/739711502",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.432692,
+"lon": -98.40477,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/746244832",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.399024,
+"lon": -98.393562,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/746790662",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.483925,
+"lon": -98.533767,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/752729362",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.394799,
+"lon": -98.650972,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/772336579",
+"name": "Staybridge Suites San Antonio Sea World",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.462574,
+"lon": -98.689364,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/774903552",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.51156,
+"lon": -98.395619,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817027579",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425193,
+"lon": -98.42283,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817027584",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.427328,
+"lon": -98.415562,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817027598",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.439962,
+"lon": -98.461598,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817032332",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.54605,
+"lon": -98.370224,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817043898",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.599501,
+"lon": -98.27397,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817043899",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.600752,
+"lon": -98.273993,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817408094",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.493874,
+"lon": -98.552892,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817411211",
+"name": "Galaxy Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.464433,
+"lon": -98.516612,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817955788",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.613329,
+"lon": -98.468454,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/823220980",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.604933,
+"lon": -98.459012,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/823240763",
+"name": "Best Western",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.484704,
+"lon": -98.399966,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/823240801",
+"name": "Quality Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.487041,
+"lon": -98.401406,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/823240802",
+"name": "La Quinta Inn San Antonio I-35 N at Rittiman Rd",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.488571,
+"lon": -98.401044,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/840617970",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.222566,
+"lon": -98.413557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/840625618",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.283529,
+"lon": -98.394184,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/846950521",
+"name": "InTown Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.527887,
+"lon": -98.409954,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/846951938",
+"name": "Travelodge Inn & Suites San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.517807,
+"lon": -98.420236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/846952687",
+"name": "Days Inn by Wyndham San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.523569,
+"lon": -98.395266,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/906373224",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.538015,
+"lon": -98.380555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/916891559",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.444234,
+"lon": -98.366787,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/916891560",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.445507,
+"lon": -98.363201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/916894271",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.458853,
+"lon": -98.320719,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922430988",
+"name": "Hyatt Regency San Antonio Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425572,
+"lon": -98.488309,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922449302",
+"name": "Marriott Plaza San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.419021,
+"lon": -98.489115,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923628840",
+"name": "Extended Stay America - San Antonio - Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.568877,
+"lon": -98.479786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923629223",
+"name": "Hilton Garden Inn San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.557465,
+"lon": -98.483234,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923631231",
+"name": "Days Inn by Wyndham San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.518138,
+"lon": -98.472676,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923631478",
+"name": "SpringHill Suites San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.518178,
+"lon": -98.473934,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923632458",
+"name": "Courtyard San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.519627,
+"lon": -98.46301,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923634638",
+"name": "Crowne Plaza San Antonio Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.517204,
+"lon": -98.455779,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923837295",
+"name": "Residence Inn San Antonio Airport/Alamo Heights",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.515375,
+"lon": -98.45814,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924043180",
+"name": "Home2 Suites by Hilton San Antonio Lackland SeaWorld",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.437624,
+"lon": -98.660443,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924043181",
+"name": "Tru By Hilton San Antonio Lackland SeaWorld",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.437839,
+"lon": -98.660944,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924043927",
+"name": "Hampton Inn & Suites San Antonio Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.425668,
+"lon": -98.492663,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930215746",
+"name": "Spark by Hilton Selma",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.582913,
+"lon": -98.30944,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932358025",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.542918,
+"lon": -98.371889,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932408188",
+"name": "Days Inn by Wyndham Morgan's Wonderland / IH-35 N",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.54017,
+"lon": -98.376617,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932427419",
+"name": "La Quinta Inn San Antonio I-35 N at Toepperwein",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.555336,
+"lon": -98.34559,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933359492",
+"name": "Comfort Inn & Suites Airport",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.514576,
+"lon": -98.462236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/934130186",
+"name": "Comfort Suites San Antonio Ft. Sam Houston/SAMMC Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.49059,
+"lon": -98.400089,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/934133014",
+"name": "Quality Inn & Suites I-35 Near AT&T Center",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.451724,
+"lon": -98.422121,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/934133731",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.487803,
+"lon": -98.580837,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/939981773",
+"name": "Home2 Suites By Hilton San Antonio At The Rim",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.603708,
+"lon": -98.596381,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/970260893",
+"name": "Super 8 San Antonio/ATT Center/Coliseum Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.448376,
+"lon": -98.428136,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/986258505",
+"name": "Hilton Garden Inn San Antonio Airport South",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.519331,
+"lon": -98.464614,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1011518601",
+"name": "Tru",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.647203,
+"lon": -98.449033,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1016448805",
+"name": "Holiday Inn Express Building 592",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.46274,
+"lon": -98.451802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042355748",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.464866,
+"lon": -98.689605,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042597106",
+"name": "Fairfield Inn & Suites San Antonio North/Stone Oak",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.609484,
+"lon": -98.474752,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1054046259",
+"name": "Aloft San Antonio UTSA Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.57407,
+"lon": -98.598262,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1059720676",
+"name": "TownePlace Suites By Marriott",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.579036,
+"lon": -98.312406,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1100976939",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.321185,
+"lon": -98.479038,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1121812412",
+"name": "Candlewood Suites San Antonio Lackland Afb Area",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.40582,
+"lon": -98.616037,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1134644858",
+"name": "Best Western Plus Lytle Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.225529,
+"lon": -98.789766,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1224734872",
+"name": "SureStay Plus by Best Western San Antonio North",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.538225,
+"lon": -98.384542,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227408431",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.442325,
+"lon": -98.364623,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227739194",
+"name": "WinnQuest Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.495323,
+"lon": -98.427506,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227741166",
+"name": "Intown Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.560745,
+"lon": -98.39329,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227741624",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.621887,
+"lon": -98.461639,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1255188175",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.57249,
+"lon": -98.329766,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1346065974",
+"name": "Randolph Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.537764,
+"lon": -98.280264,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1348320679",
+"name": "Park Inn by Radisson",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.505502,
+"lon": -98.57198,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1350670433",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.60481,
+"lon": -98.447862,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1448024046",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.443736,
+"lon": -98.635668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1501652547",
+"name": "The Monarch San Antonio",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.421988,
+"lon": -98.486977,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1503789981",
+"name": "The Palace",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.515265,
+"lon": -98.416756,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/1204761",
+"name": "Menger Hotel",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.424627,
+"lon": -98.486027,
+"source": "openstreetmap",
+"ref": "Q6816982"
+},
+{
+"id": "osm:relation/1781550",
+"name": "Sítio El Tropicano",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.432033,
+"lon": -98.488315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5331157",
+"name": "Best Western Plus Fiesta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.572022,
+"lon": -98.592403,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5358214",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.422282,
+"lon": -98.50379,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5863245",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.420116,
+"lon": -98.498351,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5863246",
+"name": "Holiday Inn San Antonio Downtown",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.420759,
+"lon": -98.500093,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5863247",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.423959,
+"lon": -98.499812,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6174746",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.51929,
+"lon": -98.489522,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6491054",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.418928,
+"lon": -98.498569,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7152354",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.518995,
+"lon": -98.571214,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8753128",
+"name": "TownePlace Suites by Marriott San Antonio Downtown Riverwalk",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.426802,
+"lon": -98.488148,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14718915",
+"name": "Studio 6 San Antonio, TX - Six Flags",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.554396,
+"lon": -98.588376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19483637",
+"name": "Howard Johnson",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.494178,
+"lon": -98.546287,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19565055",
+"name": "Riverwalk Plaza",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.422799,
+"lon": -98.493061,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19800005",
+"name": "stayAPT",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.43709,
+"lon": -98.661084,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19838319",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.405635,
+"lon": -98.617336,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/21305322",
+"name": "Waterwalk Hotel Apartments",
+"type": "hotel",
+"city": "san-antonio",
+"lat": 29.593216,
+"lon": -98.592715,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+29.3802872,
+-98.5733557
+],
+[
+29.528072,
+-98.472543
+],
+[
+29.5259257,
+-98.4718415
+],
+[
+29.3389169,
+-98.4680503
+],
+[
+29.3444093,
+-98.8487927
+]
+]
+}
