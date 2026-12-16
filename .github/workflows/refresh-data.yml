@@ -1,14 +1,21 @@
 name: Refresh venue data
 
-# Re-downloads airports (OurAirports) and stadiums, hotels and airport
-# terminals (OpenStreetMap via Overpass), then commits data/venues.csv if it
-# changed. Run it by hand from the Actions tab, or it runs when the venue
-# fetcher or the city list changes.
+# Re-downloads stadiums, hotels and airport terminals from OpenStreetMap (via
+# Overpass) one city at a time, and airports from OurAirports, then commits:
+#   data/osm/<city>.json   what each city's Overpass queries returned
+#   data/venues.csv        all venues, airports moved to their terminals
 #
-# Each city is fetched by its own job: the public Overpass servers are busy,
-# and a failed city can be retried without repeating the others.
+# The public Overpass servers are busy and fail often. A city that fails keeps
+# its last good file, the cities that succeeded are committed anyway, and the
+# run is marked failed so it can be re-run (tick "only missing cities" to
+# fetch just the cities that have no file yet).
 on:
   workflow_dispatch:
+    inputs:
+      only_missing:
+        description: Only fetch cities that have no data/osm file yet
+        type: boolean
+        default: false
   push:
     paths:
       - etl/venues.py
@@ -38,29 +45,44 @@ jobs:
           python-version: "3.12"
       - name: Fetch ${{ matrix.city }}
         timeout-minutes: 40
-        run: python -m etl osm-fetch ${{ matrix.city }} --out-dir osm
+        env:
+          CITY: ${{ matrix.city }}
+          ONLY_MISSING: ${{ inputs.only_missing || false }}
+        run: |
+          if [ "$ONLY_MISSING" = "true" ] && [ -f "data/osm/$CITY.json" ]; then
+            echo "data/osm/$CITY.json exists; skipping"
+            exit 0
+          fi
+          python -m etl osm-fetch "$CITY" --out-dir osm
       - uses: actions/upload-artifact@v4
         with:
           name: osm-${{ matrix.city }}
           path: osm/${{ matrix.city }}.json
+          if-no-files-found: ignore
           retention-days: 7
 
   build:
     needs: osm
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/download-artifact@v4
+      - name: Collect this run's cities
+        uses: actions/download-artifact@v4
         with:
           pattern: osm-*
-          path: osm
+          path: data/osm
           merge-multiple: true
       - name: Build data/venues.csv
-        run: python -m etl venues-build --osm-dir osm --out data/venues.csv
+        id: build
+        run: |
+          ls -la data/osm
+          python -m etl venues-build --osm-dir data/osm --out data/venues.csv
       - name: Summary
+        if: steps.build.outcome == 'success'
         run: |
           python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
           import csv, collections
@@ -72,11 +94,18 @@ jobs:
           print(f"\n{len(rows)} venues")
           PY
       - name: Commit if changed
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/venues.csv
+          git add data/osm
+          [ -f data/venues.csv ] && git add data/venues.csv
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -m "Refresh venue data (OurAirports, OpenStreetMap)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Fail if a city could not be fetched
+        if: needs.osm.result != 'success'
+        run: |
+          echo "::error::Some cities failed to download; their previous files (if any) were kept. Re-run with 'only missing cities' if any are still absent."
+          exit 1

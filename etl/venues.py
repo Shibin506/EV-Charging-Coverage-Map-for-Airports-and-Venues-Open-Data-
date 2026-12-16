@@ -29,10 +29,11 @@ from evmap.cities import CITIES, City
 from evmap.geo import haversine_m, nearest_city
 
 OURAIRPORTS_URL = "https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv"
-# The main public Overpass server, then two public mirrors. The servers are
+# The main public Overpass server, then other public instances. They are
 # busy and often answer 429/502/504, so requests rotate and back off.
 OVERPASS_URLS = (
     "https://overpass-api.de/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
 )

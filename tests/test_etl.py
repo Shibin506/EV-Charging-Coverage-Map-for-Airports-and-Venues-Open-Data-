@@ -173,14 +173,14 @@ def test_overpass_retries_then_succeeds(monkeypatch):
 
     def fake_get(url, data=None, timeout=300):
         calls.append(url)
-        if len(calls) < 3:
+        if len(calls) < len(venues.OVERPASS_URLS):
             raise OSError("502 Bad Gateway")
         return b'{"elements": [{"type": "node", "id": 1}]}'
 
     monkeypatch.setattr(venues, "_get", fake_get)
     monkeypatch.setattr(venues.time, "sleep", lambda s: None)
     assert venues.overpass("[out:json];") == [{"type": "node", "id": 1}]
-    assert calls == list(venues.OVERPASS_URLS)  # rotated through all three servers
+    assert calls == list(venues.OVERPASS_URLS)  # rotated through every server
 
 
 def test_overpass_gives_up(monkeypatch):
