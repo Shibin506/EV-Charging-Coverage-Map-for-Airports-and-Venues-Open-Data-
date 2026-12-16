@@ -4364,8 +4364,6 @@ osm:way/362339996,"Alma San Diego, a Tribute Portfolio Hotel by Marriott",hotel,
 osm:way/1008292540,Aryes Hotel,hotel,san-diego,32.618094,-116.969233,openstreetmap,
 osm:way/105108060,Ayres Lodge Alpine,hotel,san-diego,32.839179,-116.777529,openstreetmap,
 osm:way/327911206,Bahia Resort Hotel,hotel,san-diego,32.77332,-117.246951,openstreetmap,
-osm:way/1235114921,Baja Inn,hotel,san-diego,32.50927,-116.986496,openstreetmap,
-osm:way/1235114922,Baja Inn,hotel,san-diego,32.509291,-116.986014,openstreetmap,
 osm:way/31802034,Bay Inn & Suites,hotel,san-diego,32.750002,-117.212022,openstreetmap,
 osm:relation/8491041,Baymont San Diego Downtown,hotel,san-diego,32.719606,-117.157935,openstreetmap,
 osm:node/596079890,Bayview Inn,hotel,san-diego,32.675484,-117.106411,openstreetmap,
@@ -4398,16 +4396,8 @@ osm:way/926103872,"Carlton Oaks Lodge, Ascend Hotel Collection 2",hotel,san-dieg
 osm:way/329398854,Carté Hotel & Suites,hotel,san-diego,32.719498,-117.166793,openstreetmap,
 osm:way/930986770,Cassia Hotels,hotel,san-diego,32.67865,-117.1089,openstreetmap,
 osm:way/136250908,Catamaran Resort Hotel and Spa,hotel,san-diego,32.789598,-117.252676,openstreetmap,Q111393774
-osm:way/707049891,Cesars Hotel,hotel,san-diego,32.532093,-117.037111,openstreetmap,
 osm:way/1244826494,Chula Vista Inn,hotel,san-diego,32.615935,-117.084117,openstreetmap,
-osm:way/685755920,City Express,hotel,san-diego,32.530716,-116.956566,openstreetmap,
-osm:way/545752420,City Express Inn,hotel,san-diego,32.375331,-117.060775,openstreetmap,
-osm:way/414040785,City Express Insurgentes,hotel,san-diego,32.494768,-116.930131,openstreetmap,
-osm:way/659216810,City Express Junior,hotel,san-diego,32.530776,-116.957182,openstreetmap,
-osm:way/743061710,City Express Plus - Tijuana,hotel,san-diego,32.518309,-117.017839,openstreetmap,
-osm:way/1173602714,City Express Rio,hotel,san-diego,32.524406,-117.014402,openstreetmap,
 osm:node/597182183,Clarion Hotel National City San Diego South,hotel,san-diego,32.676158,-117.107641,openstreetmap,
-osm:node/4983170321,Colonial hotel,hotel,san-diego,32.530775,-117.0393,openstreetmap,
 osm:way/926130616,Comfort Inn Chula Vista San Diego South,hotel,san-diego,32.648717,-117.064585,openstreetmap,
 osm:way/362340822,Comfort Inn Gaslamp Convention Center,hotel,san-diego,32.712833,-117.158573,openstreetmap,
 osm:way/378936828,Comfort Inn San Diego Airport At the Harbor,hotel,san-diego,32.72559,-117.227532,openstreetmap,
@@ -4454,24 +4444,17 @@ osm:way/932340359,Extended Stay America,hotel,san-diego,32.8984,-117.190472,open
 osm:node/596264761,Extended Stay America - San Diego - Fashion Valley,hotel,san-diego,32.77864,-117.161789,openstreetmap,
 osm:way/930897225,Extended Stay America - San Diego - Fashion Valley,hotel,san-diego,32.778626,-117.16178,openstreetmap,
 osm:way/31951491,Extended Stay America - San Diego - Hotel Circle,hotel,san-diego,32.757962,-117.181282,openstreetmap,
-osm:way/1025704970,Extended Suites,hotel,san-diego,32.490197,-116.931059,openstreetmap,
 osm:way/1573794775,Fairfield Inn & Suites,hotel,san-diego,32.801732,-117.214313,openstreetmap,
 osm:relation/6175482,Fairfield Inn & Suites San Diego Old Town,hotel,san-diego,32.747713,-117.191716,openstreetmap,
 osm:way/274708385,Fairfield Inn & Suites San Diego Old Town,hotel,san-diego,32.749582,-117.192808,openstreetmap,
-osm:way/997536528,Fairfield by Marriott,hotel,san-diego,32.518871,-117.013435,openstreetmap,
 osm:way/863688306,Fairmont Grand Del Mar,hotel,san-diego,32.938189,-117.197249,openstreetmap,Q111393760
-osm:way/313592296,Fiesta Inn,hotel,san-diego,32.518202,-117.002521,openstreetmap,
-osm:way/685755928,Fiesta Inn,hotel,san-diego,32.530149,-116.95581,openstreetmap,
 osm:way/930885894,Found San Diego - Little Italy Inn,hotel,san-diego,32.725689,-117.167515,openstreetmap,
 osm:way/228174652,Four Points by Sheraton San Diego,hotel,san-diego,32.810868,-117.148512,openstreetmap,
 osm:way/32502244,Gaslamp Plaza Suites,hotel,san-diego,32.714845,-117.159856,openstreetmap,
 osm:node/9215079108,Gaslamp Quarter Hotel,hotel,san-diego,32.711343,-117.160763,openstreetmap,
 osm:way/1303723229,Gaylord Pacific Resort Hotel,hotel,san-diego,32.628192,-117.104231,openstreetmap,
 osm:way/377001313,Golden West,hotel,san-diego,32.712884,-117.161526,openstreetmap,
-osm:way/1003190795,Golf Hotel Tijuana,hotel,san-diego,32.512282,-117.000301,openstreetmap,
-osm:way/484667407,Grand Hotel Tijuana,hotel,san-diego,32.512811,-117.007699,openstreetmap,
 osm:way/31817771,Grande Colonial La Jolla,hotel,san-diego,32.84725,-117.275352,openstreetmap,Q111393770
-osm:way/505169986,Hacienda Del Rio,hotel,san-diego,32.519662,-117.012991,openstreetmap,
 osm:way/1245300958,Hampton,hotel,san-diego,33.027553,-117.273881,openstreetmap,
 osm:way/66644689,Hampton Inn,hotel,san-diego,32.934852,-117.238508,openstreetmap,
 osm:way/1058218911,Hampton Inn & Suites,hotel,san-diego,32.651348,-116.95877,openstreetmap,
@@ -4482,7 +4465,6 @@ osm:way/729157305,Hampton Inn & Suites San Diego Airport Liberty Station,hotel,s
 osm:way/30407584,Hampton Inn San Diego - Downtown,hotel,san-diego,32.721293,-117.170531,openstreetmap,
 osm:way/930895865,Hampton Inn San Diego - Kearny Mesa,hotel,san-diego,32.834175,-117.143213,openstreetmap,
 osm:way/528521740,Hampton Inn San Diego Mission Valley,hotel,san-diego,32.758502,-117.182256,openstreetmap,
-osm:way/685755922,Hampton Inn by Hilton Tijuana,hotel,san-diego,32.53014,-116.958215,openstreetmap,
 osm:node/4153256354,Handlery Hotel San Diego,hotel,san-diego,32.761003,-117.173187,openstreetmap,
 osm:way/742612716,Handlery Hotel San Diego,hotel,san-diego,32.761241,-117.172891,openstreetmap,
 osm:way/857632164,Harborview Inn & Suites,hotel,san-diego,32.72596,-117.168083,openstreetmap,
@@ -4500,7 +4482,6 @@ osm:node/14125620860,Hilton San Diego Bayfront,hotel,san-diego,32.703689,-117.15
 osm:way/32502447,Hilton San Diego Gaslamp Quarter,hotel,san-diego,32.707978,-117.160711,openstreetmap,Q111393797
 osm:way/930980719,Hilton San Diego Mission Valley,hotel,san-diego,32.763497,-117.156489,openstreetmap,Q111393778
 osm:relation/5972656,Hilton San Diego/Del Mar,hotel,san-diego,32.978372,-117.2548,openstreetmap,Q111393758
-osm:way/1012924963,Holiday Inn,hotel,san-diego,32.531625,-116.952743,openstreetmap,
 osm:way/1223189070,Holiday Inn Express,hotel,san-diego,32.677043,-117.087899,openstreetmap,
 osm:way/932348733,Holiday Inn Express & Suites,hotel,san-diego,32.829639,-117.276779,openstreetmap,
 osm:way/932778754,Holiday Inn Express & Suites San Diego - Mission Valley,hotel,san-diego,32.759264,-117.169218,openstreetmap,
@@ -4518,40 +4499,13 @@ osm:way/500566912,Homewood Suites,hotel,san-diego,32.729523,-117.215814,openstre
 osm:way/31803056,Homewood Suites by Hilton San Diego Mission Valley / Zoo,hotel,san-diego,32.762267,-117.159674,openstreetmap,
 osm:way/374795479,Homewood Suites by Hilton San Diego-Del Mar,hotel,san-diego,32.916613,-117.228756,openstreetmap,
 osm:way/930981262,Hotel Aqua Mar,hotel,san-diego,32.726599,-117.228041,openstreetmap,
-osm:way/555971879,Hotel Aqua Rio,hotel,san-diego,32.526432,-117.03708,openstreetmap,
-osm:way/731736737,Hotel Boutique,hotel,san-diego,32.487707,-116.94772,openstreetmap,
-osm:way/707049885,Hotel Catalina,hotel,san-diego,32.531838,-117.035262,openstreetmap,
-osm:way/475574756,Hotel City Espress Suites Rio,hotel,san-diego,32.523811,-117.021079,openstreetmap,
-osm:way/313586842,Hotel Corona Plaza,hotel,san-diego,32.517591,-117.016991,openstreetmap,
 osm:way/1520316794,Hotel Del Coronado,hotel,san-diego,32.67986,-117.178848,openstreetmap,Q1631096
-osm:node/4164250014,Hotel El Conquistador,hotel,san-diego,32.513636,-117.008254,openstreetmap,
-osm:way/559433117,Hotel Embajador,hotel,san-diego,32.524526,-117.035025,openstreetmap,
-osm:way/1024988900,Hotel Extended Suites - Otay,hotel,san-diego,32.532503,-116.954713,openstreetmap,
-osm:way/1237955829,Hotel Frontiere,hotel,san-diego,32.508802,-116.983109,openstreetmap,
-osm:way/707049882,Hotel Grand One,hotel,san-diego,32.5317,-117.035818,openstreetmap,
-osm:way/555971888,Hotel Guaycura,hotel,san-diego,32.488875,-116.925004,openstreetmap,
-osm:way/179668688,Hotel Hacienda Aeropuerto,hotel,san-diego,32.539468,-116.995417,openstreetmap,
 osm:way/458937040,Hotel Indigo,hotel,san-diego,32.71076,-117.156199,openstreetmap,Q112026628
-osm:way/786551667,Hotel Indio,hotel,san-diego,32.499919,-117.121021,openstreetmap,
 osm:way/524247816,Hotel Iris,hotel,san-diego,32.760171,-117.169137,openstreetmap,
-osm:way/757463746,Hotel Jatay,hotel,san-diego,32.531235,-117.122794,openstreetmap,
 osm:way/406398840,Hotel La Jolla,hotel,san-diego,32.85119,-117.253277,openstreetmap,Q111393768
-osm:node/3109983156,Hotel Lausana,hotel,san-diego,32.532704,-116.947419,openstreetmap,
-osm:way/32517204,Hotel Lucerna,hotel,san-diego,32.521655,-117.010984,openstreetmap,
 osm:way/930955442,Hotel Marisol Coronado,hotel,san-diego,32.684776,-117.180301,openstreetmap,Q111393808
-osm:way/707049823,Hotel Nelson,hotel,san-diego,32.536065,-117.03748,openstreetmap,
 osm:way/715015146,Hotel Occidental,hotel,san-diego,32.724326,-117.160901,openstreetmap,
-osm:node/750205440,Hotel Pueblo Amigo,hotel,san-diego,32.537144,-117.026268,openstreetmap,
-osm:way/1044934486,Hotel Quinta,hotel,san-diego,32.532048,-117.036376,openstreetmap,
-osm:way/314937544,Hotel Real Inn,hotel,san-diego,32.524847,-117.01652,openstreetmap,
-osm:node/5604667223,Hotel Real del Río,hotel,san-diego,32.523202,-117.012406,openstreetmap,
 osm:way/497520834,"Hotel Republic San Diego, Autograph Collection",hotel,san-diego,32.717527,-117.166791,openstreetmap,Q111393785
-osm:way/707049881,Hotel Revolucion,hotel,san-diego,32.531565,-117.036174,openstreetmap,
-osm:node/11793906902,Hotel Santa Fe,hotel,san-diego,32.531463,-117.035173,openstreetmap,
-osm:way/784276793,Hotel Sevilla,hotel,san-diego,32.514456,-117.021704,openstreetmap,
-osm:way/551354995,Hotel Suites Royal,hotel,san-diego,32.518878,-117.022542,openstreetmap,
-osm:way/506878419,Hotel Ticuán,hotel,san-diego,32.528444,-117.037169,openstreetmap,
-osm:way/555971876,Hotel Villa Zaragoza,hotel,san-diego,32.528929,-117.03418,openstreetmap,
 osm:way/410186219,Hotel Z,hotel,san-diego,32.710785,-117.158928,openstreetmap,
 osm:way/930984649,Howard Johnson By Wyndham San Diego Chula Vista Suite Hotel,hotel,san-diego,32.639192,-117.096786,openstreetmap,
 osm:node/596363372,Howard Johnson Inn And Suites San Diego Area/Chula Vista,hotel,san-diego,32.639197,-117.097032,openstreetmap,
@@ -4560,11 +4514,9 @@ osm:way/937468994,Howard Johnson Inn San Diego Sea World,hotel,san-diego,32.7484
 osm:way/545144540,Howard Johnson by Wyndham San Diego State University Area,hotel,san-diego,32.765905,-117.060642,openstreetmap,
 osm:way/1541155892,Humphreys Half Moon Inn,hotel,san-diego,32.717806,-117.223716,openstreetmap,
 osm:way/57247516,Hyatt House San Diego/Sorrento Mesa,hotel,san-diego,32.899137,-117.191692,openstreetmap,
-osm:way/467664293,Hyatt Place Tijuana,hotel,san-diego,32.515491,-117.011673,openstreetmap,
 osm:way/31818137,Hyatt Regency La Jolla at Aventine,hotel,san-diego,32.870792,-117.225665,openstreetmap,Q111887759
 osm:way/289502112,Hyatt Regency Mission Bay Spa and Marina,hotel,san-diego,32.764911,-117.240339,openstreetmap,
 osm:way/31843343,ITH Eco Farm House San Diego,hotel,san-diego,32.722277,-117.165862,openstreetmap,
-osm:way/685729094,Ibis Tijuana,hotel,san-diego,32.529545,-117.027196,openstreetmap,
 osm:way/406802353,Inn at the Park,hotel,san-diego,32.738505,-117.159889,openstreetmap,
 osm:way/406398842,Inn by the Sea,hotel,san-diego,32.845403,-117.275745,openstreetmap,
 osm:way/398072467,InterContinental Hotel,hotel,san-diego,32.716321,-117.171871,openstreetmap,Q111393790
@@ -4586,12 +4538,10 @@ osm:node/9688581245,La Quinta Inn & Suites San Diego SeaWorld/Zoo,hotel,san-dieg
 osm:way/284477772,La Valencia Hotel,hotel,san-diego,32.848611,-117.273733,openstreetmap,
 osm:way/710276924,Lafayette Hotel,hotel,san-diego,32.754868,-117.140728,openstreetmap,
 osm:way/414170726,Lamplighter Inn & Suites at SDSU,hotel,san-diego,32.766549,-117.059884,openstreetmap,
-osm:node/1040474937,Lausana,hotel,san-diego,32.532463,-116.947288,openstreetmap,
 osm:way/725275233,Legacy Resort Hotel & Spa,hotel,san-diego,32.759349,-117.170689,openstreetmap,Q111887762
 osm:way/30929700,Manchester Grand Hyatt San Diego,hotel,san-diego,32.70992,-117.167892,openstreetmap,Q935272
 osm:way/32502468,Margaritaville Hotel San Diego Gaslamp Quarter,hotel,san-diego,32.709743,-117.158746,openstreetmap,
 osm:relation/9878280,Marriott Mission Valley,hotel,san-diego,32.775027,-117.139857,openstreetmap,Q111887761
-osm:node/6401596620,Marriott Tijuana,hotel,san-diego,32.51163,-116.998906,openstreetmap,
 osm:way/935155984,"Marriott Vacation Club Pulse, San Diego",hotel,san-diego,32.718668,-117.157861,openstreetmap,
 osm:node/10135215006,Motel San Diego,hotel,san-diego,32.807051,-117.219634,openstreetmap,
 osm:way/1011575402,Moxy San Diego Downtown/Gaslamp Quarter,hotel,san-diego,32.714127,-117.158977,openstreetmap,
@@ -4610,8 +4560,6 @@ osm:way/30407624,Pacific Inn Hotel & Suites,hotel,san-diego,32.722666,-117.17061
 osm:way/463361764,Pacific Shores Inn,hotel,san-diego,32.801527,-117.25732,openstreetmap,
 osm:way/113101757,Pacific Terrace Hotel,hotel,san-diego,32.79954,-117.257924,openstreetmap,Q111393771
 osm:node/9215079106,Pacifica Hotel,hotel,san-diego,32.711095,-117.160886,openstreetmap,
-osm:way/1312896406,Palacio Azteca Hotel,hotel,san-diego,32.518787,-117.021843,openstreetmap,
-osm:way/305903613,Palacio Azteca Hotel,hotel,san-diego,32.51884,-117.022107,openstreetmap,
 osm:way/32502257,Palihotel San Diego,hotel,san-diego,32.714101,-117.159516,openstreetmap,
 osm:way/1246243346,Palomar Inn,hotel,san-diego,32.603786,-117.088504,openstreetmap,
 osm:way/31846126,Panama-Senator Hotel,hotel,san-diego,32.713421,-117.164104,openstreetmap,
@@ -4626,15 +4574,12 @@ osm:way/926166240,Quality Inn & Suites Near The Border,hotel,san-diego,32.559468
 osm:way/935159873,Quality Inn San Diego Downtown North,hotel,san-diego,32.724735,-117.161434,openstreetmap,
 osm:way/927110863,Quality Inn San Diego I-5 Naval Base,hotel,san-diego,32.683358,-117.11068,openstreetmap,
 osm:way/927125852,Quality Suites San Diego Otay Mesa,hotel,san-diego,32.556034,-116.941728,openstreetmap,
-osm:way/685729046,Quartz Hotel & Spa,hotel,san-diego,32.536709,-117.023636,openstreetmap,
 osm:way/544658126,Ramada,hotel,san-diego,32.952646,-117.061143,openstreetmap,
 osm:way/875033963,Ramada San Diego Airport,hotel,san-diego,32.724967,-117.228207,openstreetmap,
 osm:way/932813706,Ramada San Diego National City,hotel,san-diego,32.676191,-117.107404,openstreetmap,
 osm:way/927126812,Ramada Suites San Diego,hotel,san-diego,32.762973,-117.159245,openstreetmap,
 osm:node/6583288760,Rancho Bernardo Inn,hotel,san-diego,33.031244,-117.066607,openstreetmap,
-osm:node/4998732416,Real Inn de Tijuana Boulvard Agua Caliente,hotel,san-diego,32.511776,-117.00022,openstreetmap,
 osm:way/1382753762,"Red Roof Inn - Pacific Beach, San Diego",hotel,san-diego,32.803781,-117.216909,openstreetmap,
-osm:way/784306446,Reno Hotel,hotel,san-diego,32.516227,-117.021289,openstreetmap,
 osm:way/1221776246,Residence Inn,hotel,san-diego,32.629257,-116.969427,openstreetmap,
 osm:way/1457860048,Residence Inn,hotel,san-diego,32.870398,-117.237127,openstreetmap,
 osm:way/583603037,Residence Inn,hotel,san-diego,32.870158,-117.237297,openstreetmap,
@@ -4645,7 +4590,6 @@ osm:node/4044455278,Residence Inn San Diego Downtown/Bayfront,hotel,san-diego,32
 osm:way/377358714,Residence Inn San Diego Downtown/Gaslamp Quarter,hotel,san-diego,32.709077,-117.159493,openstreetmap,
 osm:way/251114285,Residence Inn San Diego Sorrento Mesa / Sorrento Valley,hotel,san-diego,32.901594,-117.188121,openstreetmap,
 osm:way/564506507,Residence Inn by Marriott San Diego Rancho Bernardo/Scripps Poway,hotel,san-diego,32.937326,-117.10698,openstreetmap,
-osm:way/685700157,Riviera Inn,hotel,san-diego,32.50943,-116.988503,openstreetmap,
 osm:way/1447679412,Ronald McDonald House,hotel,san-diego,32.797183,-117.150291,openstreetmap,
 osm:way/932796929,Salem Court Beach House,hotel,san-diego,32.785158,-117.253308,openstreetmap,
 osm:way/418405230,San Diego Marriott Del Mar,hotel,san-diego,32.935857,-117.238958,openstreetmap,
@@ -4658,7 +4602,6 @@ osm:way/1284176606,Sentral Hotel,hotel,san-diego,32.710693,-117.155867,openstree
 osm:relation/6089138,Sheraton La Jolla Hotel,hotel,san-diego,32.870302,-117.231091,openstreetmap,
 osm:way/410379288,Sheraton Mission Valley San Diego Hotel,hotel,san-diego,32.765108,-117.150602,openstreetmap,Q111393776
 osm:way/31008692,Sheraton San Diego Resort,hotel,san-diego,32.726859,-117.197816,openstreetmap,
-osm:way/701204799,Sleep Inn,hotel,san-diego,32.492159,-116.935513,openstreetmap,
 osm:node/4153510551,Sommerset Suites Hotel,hotel,san-diego,32.750262,-117.159506,openstreetmap,
 osm:node/596599421,Sonesta ES Suites,hotel,san-diego,32.990032,-117.075396,openstreetmap,
 osm:way/130361611,Sonesta ES Suites - Sorrento Mesa,hotel,san-diego,32.905824,-117.174736,openstreetmap,
@@ -4667,7 +4610,6 @@ osm:way/564506503,SpringHill Suites,hotel,san-diego,32.93761,-117.109298,openstr
 osm:node/4114506314,SpringHill Suites San Diego Downtown/Bayfront,hotel,san-diego,32.716886,-117.17178,openstreetmap,
 osm:way/930919064,SpringHill Suites San Diego Mission Valley,hotel,san-diego,32.771708,-117.137274,openstreetmap,
 osm:way/414263831,SuiteAmerica Coronado Bay Club,hotel,san-diego,32.695554,-117.168138,openstreetmap,
-osm:node/4983996122,Suiza Hotel,hotel,san-diego,32.53106,-117.03959,openstreetmap,
 osm:way/956946237,Sunrise Inn San Diego,hotel,san-diego,32.722274,-117.231611,openstreetmap,
 osm:way/218922144,Super 8 Hotel,hotel,san-diego,32.584388,-117.095209,openstreetmap,
 osm:way/1246910420,SureStay Plus Hotel,hotel,san-diego,32.621216,-117.086168,openstreetmap,
@@ -4706,7 +4648,6 @@ osm:way/932786925,Travelodge El Cajon,hotel,san-diego,32.794542,-116.966816,open
 osm:way/932315272,Urban Boutique Hotel,hotel,san-diego,32.722684,-117.167687,openstreetmap,
 osm:relation/7303433,Vantaggio Suites,hotel,san-diego,32.7235,-117.167013,openstreetmap,
 osm:way/1135525538,Vantaggio Suites Extended Stays,hotel,san-diego,32.747966,-117.156583,openstreetmap,
-osm:node/4755695932,Veracruz Hotel,hotel,san-diego,32.534128,-117.033928,openstreetmap,
 osm:way/715015144,West Park Inn,hotel,san-diego,32.724519,-117.161446,openstreetmap,
 osm:relation/12632653,Westgate Hotel,hotel,san-diego,32.716393,-117.162465,openstreetmap,
 osm:way/929875356,Winner Circle Resort,hotel,san-diego,32.980497,-117.258426,openstreetmap,
@@ -4718,10 +4659,8 @@ osm:way/879493500,Wyndham Garden San Diego near SeaWorld,hotel,san-diego,32.7540
 osm:way/32502243,Wyndham Harbour Lights,hotel,san-diego,32.715001,-117.159856,openstreetmap,
 osm:way/487080516,Wyndham San Diego Bayside,hotel,san-diego,32.718756,-117.172035,openstreetmap,
 osm:way/439617343,Canyonview Aquatic Center,stadium,san-diego,32.880618,-117.232219,openstreetmap,Q24693750
-osm:way/415386530,Estadio Caliente,stadium,san-diego,32.506201,-116.993223,openstreetmap,Q2706196
 osm:way/121777136,Pechanga Arena,stadium,san-diego,32.755306,-117.212236,openstreetmap,Q3106621
 osm:way/24616919,Petco Park,stadium,san-diego,32.70718,-117.156867,openstreetmap,Q1194586
-osm:way/15584519,Plaza Monumental de Tijuana,stadium,san-diego,32.533529,-117.121581,openstreetmap,Q4997023
 osm:node/358780173,SDHS Balboa Stadium,stadium,san-diego,32.720711,-117.15042,openstreetmap,Q4850213
 osm:way/1092512810,Snapdragon Stadium,stadium,san-diego,32.784218,-117.122443,openstreetmap,Q100272042
 osm:way/1353960173,Triton Ballpark,stadium,san-diego,32.88151,-117.226169,openstreetmap,Q7844316

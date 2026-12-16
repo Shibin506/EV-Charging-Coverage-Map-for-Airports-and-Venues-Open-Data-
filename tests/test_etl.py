@@ -6,7 +6,7 @@ import pytest
 
 from etl import afdc, venues
 from evmap.cities import BY_SLUG, CITIES
-from evmap.geo import METERS_PER_MILE, haversine_m, nearest_city
+from evmap.geo import METERS_PER_MILE, haversine_m, in_mexico, nearest_city
 
 
 def test_haversine_known_distance():
@@ -192,3 +192,25 @@ def test_overpass_gives_up(monkeypatch):
 
 def test_miles_constant():
     assert METERS_PER_MILE == 1609.344
+
+
+@pytest.mark.parametrize("lat,lon,mexico", [
+    (32.5197, -117.0089, True),    # Estadio Caliente, Tijuana
+    (32.5330, -117.1230, True),    # Plaza Monumental (Playas de Tijuana)
+    (32.5420, -117.0300, False),   # San Ysidro, just north of the border
+    (32.7157, -117.1611, False),   # downtown San Diego
+    (32.4000, -117.2500, True),    # offshore, south of the border
+    (32.6500, -115.4500, True),    # Mexicali
+    (32.6790, -115.4989, False),   # Calexico
+    (40.7580, -73.9855, False),    # New York
+])
+def test_in_mexico(lat, lon, mexico):
+    assert in_mexico(lat, lon) is mexico
+
+
+def test_build_drops_venues_in_mexico():
+    tj = {"id": "osm:way/9", "name": "Estadio Caliente", "type": "stadium", "city": "san-diego",
+          "lat": "32.5197", "lon": "-117.0089", "source": "openstreetmap", "ref": "Q1"}
+    sd = {**tj, "id": "osm:way/10", "name": "Petco Park", "lat": "32.7073", "lon": "-117.1566"}
+    allv, _ = venues.build([], [{"city": "san-diego", "venues": [tj, sd], "terminals": []}])
+    assert [v["name"] for v in allv] == ["Petco Park"]

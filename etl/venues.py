@@ -26,7 +26,7 @@ import urllib.request
 from typing import Iterable, Iterator
 
 from evmap.cities import CITIES, City
-from evmap.geo import haversine_m, nearest_city
+from evmap.geo import haversine_m, in_mexico, nearest_city
 
 OURAIRPORTS_URL = "https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv"
 # The main public Overpass server, then other public instances. They are
@@ -247,14 +247,16 @@ def read_city_osm(path: str) -> dict:
 
 
 def build(airports: list[dict], city_results: Iterable[dict]) -> tuple[list[dict], int]:
-    """All venues: airports moved to their terminals, then stadiums and hotels.
+    """All venues: airports moved to their terminals, then stadiums and hotels
+    (dropping any that lie in Mexico).
 
     Returns the venues and how many airports were moved.
     """
     osm: list[dict] = []
     terminals: list[tuple[float, float]] = []
     for r in city_results:
-        osm.extend(r["venues"])
+        # San Diego's circle takes in Tijuana; AFDC has no stations there.
+        osm.extend(v for v in r["venues"] if not in_mexico(float(v["lat"]), float(v["lon"])))
         terminals.extend(r["terminals"])
     snapped = snap_airports_to_terminals(airports, terminals)
     moved = sum(a["source"] != "ourairports" for a in snapped)
