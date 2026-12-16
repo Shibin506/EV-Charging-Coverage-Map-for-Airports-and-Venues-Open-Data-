@@ -2,15 +2,20 @@
 
     python -m etl stations-fetch      AFDC API -> data/stations.csv.gz
     python -m etl venues-fetch        OurAirports + OpenStreetMap -> data/venues.csv
+    python -m etl osm-fetch CITY      OpenStreetMap for one city -> data/osm/CITY.json
+    python -m etl venues-build        OurAirports + data/osm/*.json -> data/venues.csv
     python -m etl load                both files -> PostGIS, then compute coverage
 """
 
 from __future__ import annotations
 
 import argparse
+import glob
+import os
 import time
 
 from etl import afdc, venues
+from evmap.cities import BY_SLUG, CITIES
 
 
 def main() -> None:
@@ -23,6 +28,14 @@ def main() -> None:
 
     vf = sub.add_parser("venues-fetch", help="download airports, stadiums and hotels")
     vf.add_argument("--out", default="data/venues.csv")
+
+    of = sub.add_parser("osm-fetch", help="download stadiums, hotels and terminals for one city")
+    of.add_argument("city", help="city slug, e.g. chicago")
+    of.add_argument("--out-dir", default="data/osm")
+
+    vb = sub.add_parser("venues-build", help="combine airports with per-city OpenStreetMap files")
+    vb.add_argument("--osm-dir", default="data/osm")
+    vb.add_argument("--out", default="data/venues.csv")
 
     ld = sub.add_parser("load", help="load stations and venues into PostGIS")
     ld.add_argument("--stations", default="data/stations.csv.gz")
@@ -38,11 +51,29 @@ def main() -> None:
     elif args.cmd == "venues-fetch":
         airports = venues.fetch_airports()
         print(f"  {len(airports)} airports")
-        osm, terminals = venues.fetch_osm()
-        airports = venues.snap_airports_to_terminals(airports, terminals)
-        snapped = sum(a["source"] != "ourairports" for a in airports)
-        print(f"  {snapped} of {len(airports)} airports moved to their terminals")
-        n = venues.write_csv(airports + osm, args.out)
+        results = [venues.fetch_city_osm(c) for c in CITIES]
+        all_venues, moved = venues.build(airports, results)
+        print(f"  {moved} of {len(airports)} airports moved to their terminals")
+        n = venues.write_csv(all_venues, args.out)
+        print(f"{n} venues -> {args.out}")
+    elif args.cmd == "osm-fetch":
+        if args.city not in BY_SLUG:
+            p.error(f"unknown city {args.city!r}; one of: {', '.join(BY_SLUG)}")
+        os.makedirs(args.out_dir, exist_ok=True)
+        result = venues.fetch_city_osm(BY_SLUG[args.city])
+        path = os.path.join(args.out_dir, f"{args.city}.json")
+        venues.write_city_osm(result, path)
+        print(f"{len(result['venues'])} stadiums and hotels, {len(result['terminals'])} terminals -> {path}")
+    elif args.cmd == "venues-build":
+        paths = sorted(glob.glob(os.path.join(args.osm_dir, "*.json")))
+        results = [venues.read_city_osm(path) for path in paths]
+        missing = sorted(set(BY_SLUG) - {r["city"] for r in results})
+        if missing:
+            p.error(f"no OpenStreetMap file for: {', '.join(missing)}")
+        airports = venues.fetch_airports()
+        all_venues, moved = venues.build(airports, results)
+        print(f"  {len(airports)} airports, {moved} moved to their terminals")
+        n = venues.write_csv(all_venues, args.out)
         print(f"{n} venues -> {args.out}")
     elif args.cmd == "load":
         from etl import load

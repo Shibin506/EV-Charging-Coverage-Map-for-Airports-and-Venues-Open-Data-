@@ -103,11 +103,38 @@ def test_osm_elements_to_venues():
     assert venues.terminals_from_elements(els) == [(32.9, -97.04)]
 
 
-def test_overpass_query_mentions_every_feature():
-    q = venues.overpass_query(BY_SLUG["houston"])
-    for needle in ('"leisure"="stadium"', '"building"="stadium"', '"tourism"="hotel"', '"aeroway"="terminal"',
-                   "around:40000,29.7604,-95.3698", "out center tags"):
-        assert needle in q
+def test_overpass_queries_mention_every_feature():
+    qs = venues.overpass_queries(BY_SLUG["houston"])
+    assert set(qs) == {"stadiums+terminals", "hotels"}
+    joined = "\n".join(qs.values())
+    for needle in ('"leisure"="stadium"', '"building"="stadium"', '"tourism"="hotel"', '"aeroway"="terminal"'):
+        assert joined.count(needle) == 1
+    for q in qs.values():
+        assert "around:40000,29.7604,-95.3698" in q and "out center tags" in q
+
+
+def test_parse_overpass_rejects_partial_results():
+    assert venues.parse_overpass(b'{"elements": [{"id": 1}]}') == [{"id": 1}]
+    with pytest.raises(ValueError, match="remark"):
+        venues.parse_overpass(b'{"remark": "runtime error: Query timed out in \\"query\\"", "elements": []}')
+    with pytest.raises(ValueError, match="not JSON"):
+        venues.parse_overpass(b"<html>429 Too Many Requests</html>")
+
+
+def test_city_osm_round_trip_and_build(tmp_path):
+    result = {"city": "dallas",
+              "venues": [{"id": "osm:node/3", "name": "H", "type": "hotel", "city": "dallas",
+                          "lat": 32.78, "lon": -96.8, "source": "openstreetmap", "ref": ""}],
+              "terminals": [(32.8990, -97.0400)]}
+    path = str(tmp_path / "dallas.json")
+    venues.write_city_osm(result, path)
+    back = venues.read_city_osm(path)
+    assert back == result
+    airports = [{"id": "airport:KDFW", "name": "DFW", "type": "airport", "city": "dallas",
+                 "lat": 32.896801, "lon": -97.038002, "source": "ourairports", "ref": "DFW"}]
+    allv, moved = venues.build(airports, [back])
+    assert moved == 1 and [v["id"] for v in allv] == ["airport:KDFW", "osm:node/3"]
+    assert (allv[0]["lat"], allv[0]["lon"]) == (32.899, -97.04)
 
 
 def test_snap_airports_to_terminals():

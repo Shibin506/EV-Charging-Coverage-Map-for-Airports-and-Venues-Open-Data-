@@ -103,11 +103,17 @@ def test_coverage_paging_keeps_global_rank(client):
 
 @pytest.mark.parametrize("sort,first", [
     ("distance_asc", "airport:KTST"),
-    ("name", "osm:node/2"),         # "=HYPERLINK..." sorts before letters
     ("ports_asc", "osm:node/3"),
 ])
 def test_coverage_sorts(client, sort, first):
     assert client.get(f"/api/coverage?sort={sort}").get_json()["items"][0]["id"] == first
+
+
+def test_coverage_sort_by_name(client):
+    # Where "=HYPERLINK..." lands depends on the database collation; the rest does not.
+    names = [v["name"] for v in client.get("/api/coverage?sort=name").get_json()["items"]]
+    rest = [n for n in names if not n.startswith("=")]
+    assert rest == ["Desert Hotel", "Test International Airport", "Test Stadium"]
 
 
 def test_csv_export(client):

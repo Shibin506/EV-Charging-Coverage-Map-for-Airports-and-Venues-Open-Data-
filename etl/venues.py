@@ -78,16 +78,22 @@ def fetch_airports(cities: list[City] = CITIES) -> list[dict]:
 
 # --- stadiums and hotels (OpenStreetMap) -------------------------------------
 
-def overpass_query(city: City) -> str:
+def overpass_queries(city: City) -> dict[str, str]:
+    """Two queries per city, hotels on their own: smaller queries time out less."""
     around = f"around:{int(city.radius_km * 1000)},{city.lat},{city.lon}"
-    return f"""[out:json][timeout:180];
+    head = "[out:json][timeout:240];"
+    return {
+        "stadiums+terminals": f"""{head}
 (
   nwr["leisure"="stadium"]["name"]["wikidata"]({around});
   nwr["building"="stadium"]["name"]["wikidata"]({around});
-  nwr["tourism"="hotel"]["name"]({around});
   nwr["aeroway"="terminal"]({around});
 );
-out center tags;"""
+out center tags;""",
+        "hotels": f"""{head}
+nwr["tourism"="hotel"]["name"]({around});
+out center tags;""",
+    }
 
 
 def osm_elements_to_venues(elements: Iterable[dict], city: City) -> Iterator[dict]:
@@ -166,36 +172,81 @@ def snap_airports_to_terminals(
     return out
 
 
-def overpass(query: str, attempts: int = 6, backoff_s: float = 20.0) -> list[dict]:
+def parse_overpass(body: bytes) -> list[dict]:
+    """Elements of an Overpass JSON answer.
+
+    Overpass reports a query that ran out of time or memory with HTTP 200
+    and a `remark` next to whatever partial result it had: that is an error.
+    """
+    try:
+        doc = json.loads(body)
+    except ValueError:
+        raise ValueError(f"not JSON: {body[:120]!r}") from None
+    remark = doc.get("remark", "")
+    if "error" in remark.lower():
+        raise ValueError(f"Overpass remark: {remark[:200]}")
+    return doc["elements"]
+
+
+def overpass(query: str, attempts: int = 8, backoff_s: float = 15.0) -> list[dict]:
     """Run an Overpass query, rotating servers and backing off on failure."""
     body = urllib.parse.urlencode({"data": query}).encode()
     last: Exception | None = None
     for i in range(attempts):
         url = OVERPASS_URLS[i % len(OVERPASS_URLS)]
         try:
-            return json.loads(_get(url, data=body))["elements"]
+            return parse_overpass(_get(url, data=body))
         except (OSError, ValueError, KeyError) as e:  # URLError/HTTPError are OSErrors
             last = e
+            if i + 1 == attempts:
+                break
             wait = backoff_s * (i + 1)
             print(f"    {url} failed ({e}); retrying in {wait:.0f}s", flush=True)
             time.sleep(wait)
     raise RuntimeError(f"Overpass failed after {attempts} attempts") from last
 
 
-def fetch_osm(cities: list[City] = CITIES, pause_s: float = 5.0) -> tuple[list[dict], list[tuple[float, float]]]:
-    """Stadiums and hotels, and airport terminal locations, for every city."""
-    venues: list[dict] = []
-    terminals: list[tuple[float, float]] = []
-    for i, city in enumerate(cities):
+def fetch_city_osm(city: City, pause_s: float = 5.0) -> dict:
+    """Stadiums, hotels and airport terminals around one city."""
+    elements: list[dict] = []
+    for i, (part, query) in enumerate(overpass_queries(city).items()):
         if i:
-            time.sleep(pause_s)  # be polite to the public Overpass server
-        elements = overpass(overpass_query(city))
-        found = list(osm_elements_to_venues(elements, city))
-        terms = terminals_from_elements(elements)
-        print(f"  {city.name}: {len(found)} stadiums and hotels, {len(terms)} terminals", flush=True)
-        venues.extend(found)
-        terminals.extend(terms)
-    return venues, terminals
+            time.sleep(pause_s)  # be polite to the public Overpass servers
+        got = overpass(query)
+        print(f"  {city.name} {part}: {len(got)} elements", flush=True)
+        elements.extend(got)
+    return {
+        "city": city.slug,
+        "venues": list(osm_elements_to_venues(elements, city)),
+        "terminals": terminals_from_elements(elements),
+    }
+
+
+def write_city_osm(result: dict, path: str) -> None:
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=0)
+
+
+def read_city_osm(path: str) -> dict:
+    with open(path, encoding="utf-8") as f:
+        result = json.load(f)
+    result["terminals"] = [tuple(t) for t in result["terminals"]]
+    return result
+
+
+def build(airports: list[dict], city_results: Iterable[dict]) -> tuple[list[dict], int]:
+    """All venues: airports moved to their terminals, then stadiums and hotels.
+
+    Returns the venues and how many airports were moved.
+    """
+    osm: list[dict] = []
+    terminals: list[tuple[float, float]] = []
+    for r in city_results:
+        osm.extend(r["venues"])
+        terminals.extend(r["terminals"])
+    snapped = snap_airports_to_terminals(airports, terminals)
+    moved = sum(a["source"] != "ourairports" for a in snapped)
+    return snapped + osm, moved
 
 
 def dedupe(venues: Iterable[dict]) -> list[dict]:
