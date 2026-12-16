@@ -1,0 +1,38 @@
+name: Refresh venue data
+
+# Re-downloads airports (OurAirports) and stadiums/hotels (OpenStreetMap via
+# Overpass) and commits data/venues.csv if it changed. Run it by hand from the
+# Actions tab, or it runs when the venue fetcher or the city list changes.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - etl/venues.py
+      - evmap/cities.py
+      - .github/workflows/refresh-data.yml
+
+permissions:
+  contents: write
+
+jobs:
+  venues:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch venues
+        run: python -m etl venues-fetch --out data/venues.csv
+      - name: Summary
+        run: |
+          echo "venues by city and type:"
+          tail -n +2 data/venues.csv | python3 -c "import csv,sys,collections; c=collections.Counter((r[3],r[2]) for r in csv.reader(sys.stdin)); [print(f'  {k[0]:<14} {k[1]:<8} {v}') for k,v in sorted(c.items())]"
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/venues.csv
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Refresh venue data (OurAirports, OpenStreetMap)"
+          git push
