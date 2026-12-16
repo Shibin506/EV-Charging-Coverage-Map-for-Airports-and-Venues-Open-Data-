@@ -1,0 +1,5487 @@
+{
+"city": "houston",
+"venues": [
+{
+"id": "osm:way/25312761",
+"name": "Toyota Center",
+"type": "stadium",
+"city": "houston",
+"lat": 29.750743,
+"lon": -95.362233,
+"source": "openstreetmap",
+"ref": "Q1166157"
+},
+{
+"id": "osm:way/44885334",
+"name": "Rice Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.716161,
+"lon": -95.409325,
+"source": "openstreetmap",
+"ref": "Q1857419"
+},
+{
+"id": "osm:way/106576082",
+"name": "Don Coleman Community Coliseum",
+"type": "stadium",
+"city": "houston",
+"lat": 29.776484,
+"lon": -95.604362,
+"source": "openstreetmap",
+"ref": "Q5292437"
+},
+{
+"id": "osm:way/119420928",
+"name": "Reliant Astrodome",
+"type": "stadium",
+"city": "houston",
+"lat": 29.68487,
+"lon": -95.407743,
+"source": "openstreetmap",
+"ref": "Q1025406"
+},
+{
+"id": "osm:way/119422708",
+"name": "Reliant Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.684857,
+"lon": -95.410799,
+"source": "openstreetmap",
+"ref": "Q1058864"
+},
+{
+"id": "osm:way/129025430",
+"name": "Daikin Park",
+"type": "stadium",
+"city": "houston",
+"lat": 29.757244,
+"lon": -95.35525,
+"source": "openstreetmap",
+"ref": "Q1193671"
+},
+{
+"id": "osm:way/199349114",
+"name": "Delmar Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.803659,
+"lon": -95.456229,
+"source": "openstreetmap",
+"ref": "Q5254264"
+},
+{
+"id": "osm:way/261098257",
+"name": "Shell Energy Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.752084,
+"lon": -95.352311,
+"source": "openstreetmap",
+"ref": "Q176460"
+},
+{
+"id": "osm:way/328259127",
+"name": "Constellation Field",
+"type": "stadium",
+"city": "houston",
+"lat": 29.622591,
+"lon": -95.646999,
+"source": "openstreetmap",
+"ref": "Q5163924"
+},
+{
+"id": "osm:way/364023367",
+"name": "Schroeder Park",
+"type": "stadium",
+"city": "houston",
+"lat": 29.726853,
+"lon": -95.345477,
+"source": "openstreetmap",
+"ref": "Q5176020"
+},
+{
+"id": "osm:way/364023370",
+"name": "Cougar Softball Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.727182,
+"lon": -95.348965,
+"source": "openstreetmap",
+"ref": "Q5176053"
+},
+{
+"id": "osm:way/374899258",
+"name": "Health & Physical Education Arena",
+"type": "stadium",
+"city": "houston",
+"lat": 29.722894,
+"lon": -95.365576,
+"source": "openstreetmap",
+"ref": "Q14710487"
+},
+{
+"id": "osm:way/374904107",
+"name": "Alexander Durley Sports Complex",
+"type": "stadium",
+"city": "houston",
+"lat": 29.720974,
+"lon": -95.362369,
+"source": "openstreetmap",
+"ref": "Q4718781"
+},
+{
+"id": "osm:way/597510685",
+"name": "M. O. Campbell Educational Center",
+"type": "stadium",
+"city": "houston",
+"lat": 29.932478,
+"lon": -95.359933,
+"source": "openstreetmap",
+"ref": "Q5028012"
+},
+{
+"id": "osm:way/598199391",
+"name": "Pridgeon Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.93575,
+"lon": -95.569991,
+"source": "openstreetmap",
+"ref": "Q19881199"
+},
+{
+"id": "osm:way/607429187",
+"name": "Crenshaw Memorial Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.84941,
+"lon": -95.209564,
+"source": "openstreetmap",
+"ref": "Q5184172"
+},
+{
+"id": "osm:way/620655863",
+"name": "Reckling Park",
+"type": "stadium",
+"city": "houston",
+"lat": 29.713425,
+"lon": -95.403986,
+"source": "openstreetmap",
+"ref": "Q7302544"
+},
+{
+"id": "osm:way/875696688",
+"name": "SaberCats Stadium",
+"type": "stadium",
+"city": "houston",
+"lat": 29.634681,
+"lon": -95.391071,
+"source": "openstreetmap",
+"ref": "Q55604545"
+},
+{
+"id": "osm:node/2375563047",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.891818,
+"lon": -95.585245,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2673367064",
+"name": "Wyndham Houston West Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.787215,
+"lon": -95.643888,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2876669292",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.702769,
+"lon": -95.555154,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4138826051",
+"name": "TownePlace Suites Houston I-10 West/Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783417,
+"lon": -95.650556,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4138885079",
+"name": "The Westin Oaks",
+"type": "hotel",
+"city": "houston",
+"lat": 29.739743,
+"lon": -95.461997,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4140125107",
+"name": "SpringHill Suites Houston Downtown/Convention Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.755692,
+"lon": -95.366971,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4140125108",
+"name": "Residence Inn Houston Downtown/Convention Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.755562,
+"lon": -95.366634,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4140125109",
+"name": "Courtyard Houston Downtown/Convention Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.755433,
+"lon": -95.366896,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5300115221",
+"name": "The Moran CITYCENTRE Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.780191,
+"lon": -95.5614,
+"source": "openstreetmap",
+"ref": "Q111394242"
+},
+{
+"id": "osm:node/5650038228",
+"name": "Americas Best Value Inn & Suites Baytown - San Jacinto Mall",
+"type": "hotel",
+"city": "houston",
+"lat": 29.808998,
+"lon": -94.982065,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9562961592",
+"name": "The Westin Houston Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.709702,
+"lon": -95.401579,
+"source": "openstreetmap",
+"ref": "Q111887889"
+},
+{
+"id": "osm:node/10164873419",
+"name": "Crystal Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 30.0046,
+"lon": -95.256521,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10259164679",
+"name": "Blossom Hotel Houston, Curio Collection by Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.699459,
+"lon": -95.399387,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10538082675",
+"name": "Courtyard",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783619,
+"lon": -95.607508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10735941485",
+"name": "Minute Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.987647,
+"lon": -95.342821,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11043136654",
+"name": "Moxy Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.761134,
+"lon": -95.361804,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11054960140",
+"name": "StayApt Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.544941,
+"lon": -95.131334,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808228382",
+"name": "Scottish Inns & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.858751,
+"lon": -95.334312,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808335666",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.928359,
+"lon": -95.628111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808335668",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.824018,
+"lon": -95.169859,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808387669",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.784158,
+"lon": -95.112765,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808387672",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.560815,
+"lon": -95.039908,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808387673",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.658701,
+"lon": -95.158253,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808387675",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.737699,
+"lon": -95.600355,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11808387678",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.609703,
+"lon": -95.648792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12044682945",
+"name": "Club Quarters Hotel, Houston, Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.75838,
+"lon": -95.362785,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12044717323",
+"name": "Le Meridien Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.756923,
+"lon": -95.362652,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12542829195",
+"name": "Hotel Saint Augustine",
+"type": "hotel",
+"city": "houston",
+"lat": 29.735673,
+"lon": -95.398057,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12681726610",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 30.024013,
+"lon": -95.414426,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13341797301",
+"name": "Scottish Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 30.006715,
+"lon": -95.146603,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13421932798",
+"name": "Americas Best Value Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.808422,
+"lon": -95.300206,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13428053541",
+"name": "Great Wolf Lodge - Webster, TX",
+"type": "hotel",
+"city": "houston",
+"lat": 29.518088,
+"lon": -95.115062,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13458874813",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.000768,
+"lon": -95.427195,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13508582519",
+"name": "DoubleTree by Hilton Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.659016,
+"lon": -95.268545,
+"source": "openstreetmap",
+"ref": "Q137923813"
+},
+{
+"id": "osm:node/13809604868",
+"name": "Best Western Plus Pearland/Houston Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.601517,
+"lon": -95.352111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13897496609",
+"name": "Express Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.998888,
+"lon": -95.243371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13959294001",
+"name": "Red roof inn",
+"type": "hotel",
+"city": "houston",
+"lat": 30.064734,
+"lon": -95.434991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13998556132",
+"name": "Hotel Diamond",
+"type": "hotel",
+"city": "houston",
+"lat": 29.60711,
+"lon": -95.474905,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14130049707",
+"name": "Viva Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.962718,
+"lon": -95.479703,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14324749679",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.93629,
+"lon": -95.24374,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/43666751",
+"name": "Jesse H. Jones Rotary House International",
+"type": "hotel",
+"city": "houston",
+"lat": 29.705751,
+"lon": -95.395959,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/44129964",
+"name": "Marriott Marquis Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.754455,
+"lon": -95.357828,
+"source": "openstreetmap",
+"ref": "Q18152003"
+},
+{
+"id": "osm:way/44504151",
+"name": "Hilton Americas-Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.751531,
+"lon": -95.360642,
+"source": "openstreetmap",
+"ref": "Q111394272"
+},
+{
+"id": "osm:way/44530822",
+"name": "Cambria Hotel Houston Downtown Convention Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.757751,
+"lon": -95.35955,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/44631725",
+"name": "The Westin Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.756728,
+"lon": -95.357862,
+"source": "openstreetmap",
+"ref": "Q111394270"
+},
+{
+"id": "osm:way/45543048",
+"name": "Houston Marriott South at Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.657344,
+"lon": -95.256501,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/45591857",
+"name": "Hyatt Regency Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.756925,
+"lon": -95.369307,
+"source": "openstreetmap",
+"ref": "Q5952894"
+},
+{
+"id": "osm:way/45776254",
+"name": "Hotel ZaZa Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.724249,
+"lon": -95.390094,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/46331386",
+"name": "Best Western Plus Hobby Airport Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.653047,
+"lon": -95.261759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/46331413",
+"name": "Hampton by Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.654246,
+"lon": -95.263649,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/46598314",
+"name": "Fairfield Inn & Suites Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.663769,
+"lon": -95.259814,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/46725726",
+"name": "Clearlake Extended Stay Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.618354,
+"lon": -95.216957,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/48370639",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.78128,
+"lon": -95.556739,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/48381117",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.785692,
+"lon": -95.55772,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/51816099",
+"name": "DoubleTree by Hilton Houston Medical Center Hotel & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.707303,
+"lon": -95.404979,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/51816100",
+"name": "SureStay Plus by Best Western Houston Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.70823,
+"lon": -95.404179,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/54168835",
+"name": "Sam Houston Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.760046,
+"lon": -95.360272,
+"source": "openstreetmap",
+"ref": "Q4713551"
+},
+{
+"id": "osm:way/54367926",
+"name": "AC Hotel by Marriott Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.758454,
+"lon": -95.36332,
+"source": "openstreetmap",
+"ref": "Q104857654"
+},
+{
+"id": "osm:way/54389627",
+"name": "The Whitehall",
+"type": "hotel",
+"city": "houston",
+"lat": 29.753708,
+"lon": -95.373227,
+"source": "openstreetmap",
+"ref": "Q111394264"
+},
+{
+"id": "osm:way/55374749",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.748427,
+"lon": -95.360931,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/55374765",
+"name": "Athens Hotel Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.75207,
+"lon": -95.364624,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/79451520",
+"name": "Four Seasons Hotel Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.754002,
+"lon": -95.362835,
+"source": "openstreetmap",
+"ref": "Q5475509"
+},
+{
+"id": "osm:way/119430790",
+"name": "Wyndham",
+"type": "hotel",
+"city": "houston",
+"lat": 29.678806,
+"lon": -95.413433,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/130178692",
+"name": "Holiday Inn & Suites Houston West - Westway Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.833999,
+"lon": -95.559012,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/130178704",
+"name": "La Quinta Inn & Suites Houston West at Clay Road",
+"type": "hotel",
+"city": "houston",
+"lat": 29.833157,
+"lon": -95.559129,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/130185689",
+"name": "Four Points by Sheraton Houston West",
+"type": "hotel",
+"city": "houston",
+"lat": 29.831272,
+"lon": -95.560569,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/130660566",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.847113,
+"lon": -95.505599,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/143339226",
+"name": "Aloft Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.757511,
+"lon": -95.363567,
+"source": "openstreetmap",
+"ref": "Q58646376"
+},
+{
+"id": "osm:way/156353655",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.844007,
+"lon": -95.499082,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/156353656",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.843254,
+"lon": -95.497509,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/156353660",
+"name": "Crestwood Suites of NW Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.843557,
+"lon": -95.498566,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/170281645",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.742837,
+"lon": -95.456801,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/170281649",
+"name": "Hotel Derek",
+"type": "hotel",
+"city": "houston",
+"lat": 29.741526,
+"lon": -95.456927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/171733247",
+"name": "Extended Stay America - Houston - Galleria - Westheimer",
+"type": "hotel",
+"city": "houston",
+"lat": 29.740572,
+"lon": -95.456273,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/178123368",
+"name": "Extended Stay America Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.548086,
+"lon": -95.097006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/178204937",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.535582,
+"lon": -95.141446,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/212721868",
+"name": "Houston Marriott Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.59668,
+"lon": -95.622458,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/215116076",
+"name": "Baymont",
+"type": "hotel",
+"city": "houston",
+"lat": 29.910569,
+"lon": -95.413604,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/218950885",
+"name": "Comfort Suites near Texas Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.689744,
+"lon": -95.416667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/218950931",
+"name": "SpringHill Suites Houston Medical Center/NRG Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.692992,
+"lon": -95.409024,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/219056348",
+"name": "Holiday Inn Houston - NRG/Medical Center Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.690292,
+"lon": -95.411481,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/224044439",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.868236,
+"lon": -95.546869,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/226937040",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "houston",
+"lat": 29.736497,
+"lon": -95.465314,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/228531862",
+"name": "TownePlace Suites Houston Northwest",
+"type": "hotel",
+"city": "houston",
+"lat": 29.998094,
+"lon": -95.583397,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/230112325",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.998124,
+"lon": -95.578983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/231230601",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.743064,
+"lon": -95.458874,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/231230609",
+"name": "Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.74593,
+"lon": -95.460128,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/231230615",
+"name": "The Royal Sonesta Houston Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.744046,
+"lon": -95.458656,
+"source": "openstreetmap",
+"ref": "Q111394252"
+},
+{
+"id": "osm:way/231394164",
+"name": "Embassy Suites by Hilton Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.753003,
+"lon": -95.361327,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/231775510",
+"name": "Houston Marriott West Loop by The Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.750044,
+"lon": -95.456938,
+"source": "openstreetmap",
+"ref": "Q111394249"
+},
+{
+"id": "osm:way/232524772",
+"name": "Staybridge Suites Houston Stafford - Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.640656,
+"lon": -95.587353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/258017573",
+"name": "The Westin Houston, Memorial City",
+"type": "hotel",
+"city": "houston",
+"lat": 29.782646,
+"lon": -95.544629,
+"source": "openstreetmap",
+"ref": "Q111394243"
+},
+{
+"id": "osm:way/259681009",
+"name": "Holliday Inn Express La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.656806,
+"lon": -95.027905,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/259681017",
+"name": "Days Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.657266,
+"lon": -95.028393,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/260221624",
+"name": "Candlewood Suites La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.650391,
+"lon": -95.032058,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/260221626",
+"name": "Fairway Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.654677,
+"lon": -95.031154,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/260221630",
+"name": "WoodSpring Suites Houston La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.652906,
+"lon": -95.034474,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/260547855",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.654457,
+"lon": -95.027784,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/260789763",
+"name": "Hotel ICON",
+"type": "hotel",
+"city": "houston",
+"lat": 29.762573,
+"lon": -95.360899,
+"source": "openstreetmap",
+"ref": "Q5911585"
+},
+{
+"id": "osm:way/276152446",
+"name": "Holiday Inn Houston Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.93809,
+"lon": -95.330332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277829147",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "houston",
+"lat": 29.730953,
+"lon": -95.432652,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/290730253",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.72774,
+"lon": -95.424377,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/290730258",
+"name": "Courtyard Houston-West University",
+"type": "hotel",
+"city": "houston",
+"lat": 29.728111,
+"lon": -95.42437,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/312888729",
+"name": "Extended Stay America - Houston - Med. Ctr. - NRG Park - Kirby",
+"type": "hotel",
+"city": "houston",
+"lat": 29.691161,
+"lon": -95.411704,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/313000354",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.778309,
+"lon": -95.428185,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/316409349",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.993678,
+"lon": -95.425893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/317925961",
+"name": "Comfort Suites Old Town Spring",
+"type": "hotel",
+"city": "houston",
+"lat": 30.068817,
+"lon": -95.430425,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/318772852",
+"name": "Hilton Houston NASA Clear Lake",
+"type": "hotel",
+"city": "houston",
+"lat": 29.55613,
+"lon": -95.075083,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/324800105",
+"name": "Extended Stay America - Houston - Med. Ctr. - NRG Park - Fannin",
+"type": "hotel",
+"city": "houston",
+"lat": 29.689525,
+"lon": -95.40253,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332551563",
+"name": "Embassy Suites by Hilton Houston Near the Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.736427,
+"lon": -95.466257,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/345661596",
+"name": "Days Inn And Suites Houston IAH Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.909687,
+"lon": -95.413587,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/345687659",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.047294,
+"lon": -95.252072,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/346658564",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.918814,
+"lon": -95.609966,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/368084700",
+"name": "Hyatt Place Houston/Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.602521,
+"lon": -95.624054,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/375296751",
+"name": "Best Western Plus Downtown Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.757428,
+"lon": -95.377393,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/380495305",
+"name": "Staybridge Suites Houston Iah - Beltway 8",
+"type": "hotel",
+"city": "houston",
+"lat": 29.937356,
+"lon": -95.359604,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/380496045",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.936793,
+"lon": -95.329813,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/380496050",
+"name": "Fairfield Inn and Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.936773,
+"lon": -95.328911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/387288641",
+"name": "Holiday Inn Express Hotel & Suites Katy",
+"type": "hotel",
+"city": "houston",
+"lat": 29.786728,
+"lon": -95.737149,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/387384947",
+"name": "Home2 Suites by Hilton Houston/Katy",
+"type": "hotel",
+"city": "houston",
+"lat": 29.78344,
+"lon": -95.737036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/388111037",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.7831,
+"lon": -95.753748,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/388111042",
+"name": "Hampton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783414,
+"lon": -95.754231,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391922793",
+"name": "Wingate by Wyndham",
+"type": "hotel",
+"city": "houston",
+"lat": 29.956325,
+"lon": -95.554578,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391922794",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.953176,
+"lon": -95.554076,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/404421248",
+"name": "Omni Houston Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.761255,
+"lon": -95.459414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/404421914",
+"name": "Omni Houston Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.761254,
+"lon": -95.459558,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/408390340",
+"name": "Best Western Galleria Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.731225,
+"lon": -95.492634,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412454703",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.932335,
+"lon": -95.40972,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413041104",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.818346,
+"lon": -95.465463,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/417781325",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.78625,
+"lon": -95.59236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/418411146",
+"name": "The Lancaster Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.761557,
+"lon": -95.364787,
+"source": "openstreetmap",
+"ref": "Q56426798"
+},
+{
+"id": "osm:way/425509946",
+"name": "Hampton",
+"type": "hotel",
+"city": "houston",
+"lat": 30.014457,
+"lon": -95.26508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425517962",
+"name": "Comfort Suites Kingwood Houston North",
+"type": "hotel",
+"city": "houston",
+"lat": 30.036725,
+"lon": -95.256692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428832735",
+"name": "Country Inn & Suites by Radisson",
+"type": "hotel",
+"city": "houston",
+"lat": 30.01557,
+"lon": -95.264583,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428832736",
+"name": "Fairfield Inn & Suites Houston Humble",
+"type": "hotel",
+"city": "houston",
+"lat": 30.014944,
+"lon": -95.264803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429699825",
+"name": "Wingate by Wyndham Humble/Houston Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.981953,
+"lon": -95.280414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429699826",
+"name": "Best Western;Best Western Houston Bush Intercontinental Airport Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.981821,
+"lon": -95.280839,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429699831",
+"name": "Sleep Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.984144,
+"lon": -95.280904,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429699843",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.984738,
+"lon": -95.296549,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432010082",
+"name": "Courtyard Houston Kingwood",
+"type": "hotel",
+"city": "houston",
+"lat": 30.059139,
+"lon": -95.248584,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439276211",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.850108,
+"lon": -95.510618,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439378714",
+"name": "Wingate by Wyndham Houston Bush Intercontinental Airport IAH",
+"type": "hotel",
+"city": "houston",
+"lat": 29.938023,
+"lon": -95.365868,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439378716",
+"name": "Comfort Suites Houston Iah Airport - Beltway 8",
+"type": "hotel",
+"city": "houston",
+"lat": 29.937695,
+"lon": -95.364553,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439378723",
+"name": "Scottish Inns & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.938287,
+"lon": -95.368785,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439378725",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.937531,
+"lon": -95.362962,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439452776",
+"name": "Candlewood Suites Houston Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.675822,
+"lon": -95.426254,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439555191",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.837411,
+"lon": -95.484738,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442091958",
+"name": "Hilton Garden Inn North Houston Spring",
+"type": "hotel",
+"city": "houston",
+"lat": 30.10511,
+"lon": -95.429701,
+"source": "openstreetmap",
+"ref": "Q111394234"
+},
+{
+"id": "osm:way/458280464",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.626238,
+"lon": -95.597196,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/461766953",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.755865,
+"lon": -95.358557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/464805846",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.724197,
+"lon": -95.466652,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/469950012",
+"name": "Homewood Suites by Hilton Houston Northwest Cy-Fair",
+"type": "hotel",
+"city": "houston",
+"lat": 29.920216,
+"lon": -95.616269,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470334103",
+"name": "Sheraton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.804699,
+"lon": -95.449997,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470334105",
+"name": "Heritage Place Houston Brookhollow",
+"type": "hotel",
+"city": "houston",
+"lat": 29.809306,
+"lon": -95.443789,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/484724001",
+"name": "JW Marriott Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.741123,
+"lon": -95.46653,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/499732636",
+"name": "Hilton Houston North",
+"type": "hotel",
+"city": "houston",
+"lat": 29.946974,
+"lon": -95.406952,
+"source": "openstreetmap",
+"ref": "Q111394235"
+},
+{
+"id": "osm:way/510322088",
+"name": "Hyatt Place Houston / Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.758879,
+"lon": -95.361381,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/510322089",
+"name": "Magnolia Hotel Houston, a Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.759063,
+"lon": -95.361616,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/510322326",
+"name": "JW Marriott Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.758417,
+"lon": -95.364137,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520444018",
+"name": "Comfort Suites Houston West at Clay Road",
+"type": "hotel",
+"city": "houston",
+"lat": 29.832522,
+"lon": -95.566517,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520700968",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.914887,
+"lon": -95.61824,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520700969",
+"name": "Best Western Windsor Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.914655,
+"lon": -95.618629,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520700984",
+"name": "InTown Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.916961,
+"lon": -95.611802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520700988",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "houston",
+"lat": 29.913304,
+"lon": -95.61674,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520876186",
+"name": "InTown Suites Houston West",
+"type": "hotel",
+"city": "houston",
+"lat": 29.851612,
+"lon": -95.646189,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/521391733",
+"name": "Crowne Plaza Suites Houston - Near Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.685156,
+"lon": -95.534249,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/521917368",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.711313,
+"lon": -95.220562,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/532790922",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 30.046571,
+"lon": -95.257666,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/536750715",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.806883,
+"lon": -95.44667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/543173803",
+"name": "InTown Suites Extended Stay",
+"type": "hotel",
+"city": "houston",
+"lat": 29.91272,
+"lon": -95.625943,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/543227035",
+"name": "Hilton Garden Inn Houston NW/Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.96424,
+"lon": -95.548816,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/543227036",
+"name": "Home2 Suites by Hilton Houston Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.965296,
+"lon": -95.548846,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/543227046",
+"name": "Hilton Garden Inn Houston Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.782391,
+"lon": -95.603585,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/543404990",
+"name": "Comfort Suites Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.992683,
+"lon": -95.568922,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/543404996",
+"name": "Hyatt Place Houston Northwest Vintage Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.990196,
+"lon": -95.572217,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/549493042",
+"name": "Comfort Inn & Suites Iah Bush Airport - East",
+"type": "hotel",
+"city": "houston",
+"lat": 29.982351,
+"lon": -95.282774,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/549599409",
+"name": "Days Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 30.000394,
+"lon": -95.274034,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/552717305",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.054363,
+"lon": -95.247915,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/555285893",
+"name": "Downtowner Inns",
+"type": "hotel",
+"city": "houston",
+"lat": 29.741426,
+"lon": -95.366312,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/560592409",
+"name": "SpringHill Suites Houston Northwest",
+"type": "hotel",
+"city": "houston",
+"lat": 29.986614,
+"lon": -95.57233,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/569495088",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783273,
+"lon": -95.582336,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/572504966",
+"name": "Hotel ZaZa",
+"type": "hotel",
+"city": "houston",
+"lat": 29.782682,
+"lon": -95.534246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/581076417",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.559909,
+"lon": -95.319973,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/581364883",
+"name": "Hyatt Regency Houston/Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.738283,
+"lon": -95.467406,
+"source": "openstreetmap",
+"ref": "Q111394253"
+},
+{
+"id": "osm:way/584529922",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.948802,
+"lon": -95.332678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/584529924",
+"name": "Sheraton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.945472,
+"lon": -95.330494,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/586637983",
+"name": "Courtyard Houston Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.696662,
+"lon": -95.413629,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/601761819",
+"name": "Comfort Suites Near Nasa - Clear Lake",
+"type": "hotel",
+"city": "houston",
+"lat": 29.543204,
+"lon": -95.132865,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/605706767",
+"name": "Woodspring Suites Houston 288",
+"type": "hotel",
+"city": "houston",
+"lat": 29.616527,
+"lon": -95.385461,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/607161815",
+"name": "South Loop Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.69689,
+"lon": -95.301461,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/608394267",
+"name": "Residence Inn Houston I-10 West/Park Row",
+"type": "hotel",
+"city": "houston",
+"lat": 29.790002,
+"lon": -95.687828,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/608520261",
+"name": "Four Points by Sheraton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783722,
+"lon": -95.700588,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/608809399",
+"name": "Hampton Inn & Suites Houston I-10 West Park Row",
+"type": "hotel",
+"city": "houston",
+"lat": 29.790166,
+"lon": -95.690401,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/608809402",
+"name": "Courtyard Houston I-10 West/Park Row",
+"type": "hotel",
+"city": "houston",
+"lat": 29.790157,
+"lon": -95.689228,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/608816338",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783159,
+"lon": -95.604933,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/609104801",
+"name": "Hyatt Regency Houston West",
+"type": "hotel",
+"city": "houston",
+"lat": 29.786386,
+"lon": -95.619071,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/609330151",
+"name": "Home2 Suites Houston Stafford",
+"type": "hotel",
+"city": "houston",
+"lat": 29.641199,
+"lon": -95.586434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/621643573",
+"name": "Hyatt Place Houston/Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.738227,
+"lon": -95.468144,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/621643574",
+"name": "Aloft Houston by the Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.738463,
+"lon": -95.470988,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/621643576",
+"name": "DoubleTree by Hilton Hotel & Suites Houston by the Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.739181,
+"lon": -95.468927,
+"source": "openstreetmap",
+"ref": "Q111394251"
+},
+{
+"id": "osm:way/621643579",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.736903,
+"lon": -95.467291,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/622895650",
+"name": "Double Tree by Hilton Hotel Houston Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.946384,
+"lon": -95.332616,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/622895656",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.944892,
+"lon": -95.332605,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/622895658",
+"name": "Spark by Hilton Houston Bush Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.943629,
+"lon": -95.33253,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/624803657",
+"name": "Houston Grand Hotel - River Oaks",
+"type": "hotel",
+"city": "houston",
+"lat": 29.747645,
+"lon": -95.450484,
+"source": "openstreetmap",
+"ref": "Q111394255"
+},
+{
+"id": "osm:way/625574287",
+"name": "Hotel Granduca Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.757623,
+"lon": -95.458352,
+"source": "openstreetmap",
+"ref": "Q111394248"
+},
+{
+"id": "osm:way/626243235",
+"name": "The Post Oak Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.751841,
+"lon": -95.4573,
+"source": "openstreetmap",
+"ref": "Q54871391"
+},
+{
+"id": "osm:way/626724339",
+"name": "Wyndham",
+"type": "hotel",
+"city": "houston",
+"lat": 29.679859,
+"lon": -95.413364,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/627678446",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.558307,
+"lon": -95.359437,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/628941007",
+"name": "The Houstonian Hotel, Club & Spa",
+"type": "hotel",
+"city": "houston",
+"lat": 29.767494,
+"lon": -95.460828,
+"source": "openstreetmap",
+"ref": "Q7740735"
+},
+{
+"id": "osm:way/654757065",
+"name": "Home2 Suites by Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.786932,
+"lon": -95.578668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/666154267",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.555717,
+"lon": -95.117997,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669298717",
+"name": "Quality Suites North",
+"type": "hotel",
+"city": "houston",
+"lat": 30.017596,
+"lon": -95.430353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669298736",
+"name": "Baymont Inn and Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.015295,
+"lon": -95.429771,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669304436",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.023394,
+"lon": -95.43021,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669304437",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.023565,
+"lon": -95.431036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491383",
+"name": "Holiday Inn Express & Suites Houston East - Baytown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.809279,
+"lon": -94.983133,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491386",
+"name": "Staybridge Suites Houston East - Baytown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.811172,
+"lon": -94.981887,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491387",
+"name": "Home2 Suites by Hilton Baytown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.809894,
+"lon": -94.981982,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491390",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.807048,
+"lon": -94.982955,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491395",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.807031,
+"lon": -94.980229,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491397",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.806092,
+"lon": -94.979206,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491409",
+"name": "Days Inn by Wyndham",
+"type": "hotel",
+"city": "houston",
+"lat": 29.805801,
+"lon": -94.983563,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491410",
+"name": "Baymont",
+"type": "hotel",
+"city": "houston",
+"lat": 29.806282,
+"lon": -94.984846,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669491421",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.804088,
+"lon": -94.979767,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/669740253",
+"name": "WoodSpring Suites Houston Baytown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.802678,
+"lon": -94.988136,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/671165909",
+"name": "Ramada Houston Intercontinental Airport East",
+"type": "hotel",
+"city": "houston",
+"lat": 29.984993,
+"lon": -95.300297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/671979728",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.989917,
+"lon": -95.497836,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/671979760",
+"name": "InTown Suites Extended Stay Houston TX",
+"type": "hotel",
+"city": "houston",
+"lat": 29.990985,
+"lon": -95.494019,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/671985479",
+"name": "Comfort Inn & Suites FM1960-Champions",
+"type": "hotel",
+"city": "houston",
+"lat": 29.994625,
+"lon": -95.483263,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685307616",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.999574,
+"lon": -95.195893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/688662162",
+"name": "Drury Inn & Suites Houston Near the Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.751236,
+"lon": -95.454511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/690879997",
+"name": "Oakwood at Archstone Midtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.750449,
+"lon": -95.380566,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/706543829",
+"name": "Quality Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.891845,
+"lon": -95.585187,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/738399352",
+"name": "Days Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.817779,
+"lon": -95.465284,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/746636542",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.784528,
+"lon": -95.110192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/761187202",
+"name": "Sonesta Hotel Houston IAH Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.940175,
+"lon": -95.395693,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/784388846",
+"name": "Extended Stay America - Houston - Katy - I-10",
+"type": "hotel",
+"city": "houston",
+"lat": 29.791521,
+"lon": -95.723193,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/785805783",
+"name": "Hyatt Place Houston Katy",
+"type": "hotel",
+"city": "houston",
+"lat": 29.787988,
+"lon": -95.736134,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/787471747",
+"name": "Days Inn & Suites by Wyndham Katy",
+"type": "hotel",
+"city": "houston",
+"lat": 29.787476,
+"lon": -95.737086,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/788488730",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.550935,
+"lon": -95.698753,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/817891965",
+"name": "La Quinta Inn & Suites Houston 1960",
+"type": "hotel",
+"city": "houston",
+"lat": 30.024262,
+"lon": -95.422927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/818156615",
+"name": "Amerihome Inn & Suites Houston Airport North",
+"type": "hotel",
+"city": "houston",
+"lat": 30.005447,
+"lon": -95.425803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/818157087",
+"name": "Wordspring Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.983283,
+"lon": -95.42068,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/818157091",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.981031,
+"lon": -95.424747,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/818157095",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "houston",
+"lat": 29.9796,
+"lon": -95.424032,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/818960570",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "houston",
+"lat": 29.99946,
+"lon": -95.158049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/823562106",
+"name": "SpringHill Suites Houston NASA/Seabrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.562857,
+"lon": -95.029665,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/830184466",
+"name": "Regency Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.980448,
+"lon": -95.269392,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/837278914",
+"name": "Crown Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.947656,
+"lon": -95.293951,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/837278951",
+"name": "Winchester Inn & Suites Humble/IAH/North Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.947223,
+"lon": -95.294543,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/841010657",
+"name": "Red Lion Hotel Houston Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.937329,
+"lon": -95.39264,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/841011942",
+"name": "Radisson Hotel Houston Intercontinental Airport North",
+"type": "hotel",
+"city": "houston",
+"lat": 29.940382,
+"lon": -95.388543,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/841014628",
+"name": "Residence Inn Houston Intercontinental Airport at Greenspoint",
+"type": "hotel",
+"city": "houston",
+"lat": 29.940159,
+"lon": -95.387653,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/841057675",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.579082,
+"lon": -95.383664,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/843975286",
+"name": "Houston CityPlace Marriott at Springwoods Village",
+"type": "hotel",
+"city": "houston",
+"lat": 30.098084,
+"lon": -95.4406,
+"source": "openstreetmap",
+"ref": "Q111887881"
+},
+{
+"id": "osm:way/844184034",
+"name": "Sleep Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.84506,
+"lon": -95.495518,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/844184036",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.844506,
+"lon": -95.494414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/845933308",
+"name": "Fairfield Inn & Suites Houston Katy",
+"type": "hotel",
+"city": "houston",
+"lat": 29.702009,
+"lon": -95.769263,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/846771330",
+"name": "La Quinta Inn & Suites Houston Southwest",
+"type": "hotel",
+"city": "houston",
+"lat": 29.71407,
+"lon": -95.503716,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/846840638",
+"name": "Courtyard",
+"type": "hotel",
+"city": "houston",
+"lat": 29.736895,
+"lon": -95.467991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/848631108",
+"name": "Houston Marriott North",
+"type": "hotel",
+"city": "houston",
+"lat": 29.942041,
+"lon": -95.404055,
+"source": "openstreetmap",
+"ref": "Q111394238"
+},
+{
+"id": "osm:way/848672227",
+"name": "GreenTree Hotel Houston Hobby",
+"type": "hotel",
+"city": "houston",
+"lat": 29.654644,
+"lon": -95.25456,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/848672228",
+"name": "Courtyard Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.655584,
+"lon": -95.255129,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/848672243",
+"name": "Days Inn and Suites Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.651564,
+"lon": -95.255918,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/848672740",
+"name": "SpringHill Suites Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.654069,
+"lon": -95.254983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849314787",
+"name": "Candlewood Suites I-10 East",
+"type": "hotel",
+"city": "houston",
+"lat": 29.772054,
+"lon": -95.219138,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849315763",
+"name": "La Quinta Inn & Suites Houston - Normandy",
+"type": "hotel",
+"city": "houston",
+"lat": 29.772968,
+"lon": -95.206929,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849316441",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.772428,
+"lon": -95.225401,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849317355",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.770179,
+"lon": -95.228249,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849326575",
+"name": "La Quinta Inn & Suites Houston Channelview",
+"type": "hotel",
+"city": "houston",
+"lat": 29.803561,
+"lon": -95.16234,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849524667",
+"name": "InTown Suites Extended Stay Houston TX - West Oaks",
+"type": "hotel",
+"city": "houston",
+"lat": 29.726361,
+"lon": -95.644986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849794743",
+"name": "Wellesley Inn and Suites Houston Memorial",
+"type": "hotel",
+"city": "houston",
+"lat": 29.782034,
+"lon": -95.475996,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/854875434",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.951241,
+"lon": -95.537662,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/854875475",
+"name": "Residence Inn by Marriott Houston Northwest/Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.954058,
+"lon": -95.535168,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/855164338",
+"name": "Suburban Studios",
+"type": "hotel",
+"city": "houston",
+"lat": 29.963686,
+"lon": -95.41984,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/855165429",
+"name": "Hyatt Place Bush Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.942057,
+"lon": -95.40051,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/855167829",
+"name": "Regency Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.941185,
+"lon": -95.383039,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/857001472",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.921939,
+"lon": -95.415666,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/872058306",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.83691,
+"lon": -95.484237,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/880807929",
+"name": "Tru",
+"type": "hotel",
+"city": "houston",
+"lat": 29.536578,
+"lon": -95.141686,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/896617340",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.704687,
+"lon": -95.385541,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/896618565",
+"name": "InterContinental",
+"type": "hotel",
+"city": "houston",
+"lat": 29.707694,
+"lon": -95.404511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/902114035",
+"name": "Dollar Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.693222,
+"lon": -95.359528,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/908435477",
+"name": "Home2 Suites by Hilton at the Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.730967,
+"lon": -95.46729,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/909713931",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.548455,
+"lon": -95.133676,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/909756321",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.54457,
+"lon": -95.135851,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/909756325",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.545971,
+"lon": -95.134959,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/909756327",
+"name": "Hampton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.546187,
+"lon": -95.134113,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/909756328",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.54655,
+"lon": -95.135655,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/909756329",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.546993,
+"lon": -95.136378,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/909756333",
+"name": "Intown Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.546669,
+"lon": -95.133146,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/916317125",
+"name": "Courtyard Houston NW/290 Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.865301,
+"lon": -95.540721,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922386421",
+"name": "Courtyard Houston Northwest",
+"type": "hotel",
+"city": "houston",
+"lat": 29.997182,
+"lon": -95.583165,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922388558",
+"name": "Drury Inn & Suites Houston Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.623282,
+"lon": -95.601352,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922404294",
+"name": "Best Western Plus Heritage Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.774598,
+"lon": -95.242614,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922415913",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.734226,
+"lon": -95.466187,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922431441",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.655652,
+"lon": -95.263277,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922452023",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.917224,
+"lon": -95.618423,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/922452171",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.917352,
+"lon": -95.617697,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923251516",
+"name": "SpringHill Suites Houston Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.948999,
+"lon": -95.330858,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923252079",
+"name": "SpringHill Suites Houston NASA/Webster",
+"type": "hotel",
+"city": "houston",
+"lat": 29.524325,
+"lon": -95.122361,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923254727",
+"name": "Candlewood Suites Deer Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.699591,
+"lon": -95.100641,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923254900",
+"name": "La Quinta Inn & Suites Deer Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.698858,
+"lon": -95.100107,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923255170",
+"name": "Hampton Inn & Suites Houston/Pasadena",
+"type": "hotel",
+"city": "houston",
+"lat": 29.638209,
+"lon": -95.160353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923258298",
+"name": "The Chifley Houston, Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.742303,
+"lon": -95.458884,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923258960",
+"name": "Hampton Inn Houston-Near The Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.748534,
+"lon": -95.454416,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923260665",
+"name": "La Quinta Inn & Suites Houston Galleria Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.750457,
+"lon": -95.45458,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923274857",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.784159,
+"lon": -95.761409,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923275355",
+"name": "Houston Marriott Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783761,
+"lon": -95.664171,
+"source": "openstreetmap",
+"ref": "Q111887882"
+},
+{
+"id": "osm:way/923276496",
+"name": "Crowne Plaza Houston Galleria Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.78336,
+"lon": -95.464783,
+"source": "openstreetmap",
+"ref": "Q111394246"
+},
+{
+"id": "osm:way/923276956",
+"name": "Crowne Plaza Houston River Oaks",
+"type": "hotel",
+"city": "houston",
+"lat": 29.731456,
+"lon": -95.421434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923279278",
+"name": "Homewood Suites by Hilton Houston Clear Lake NASA",
+"type": "hotel",
+"city": "houston",
+"lat": 29.550466,
+"lon": -95.128289,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923279709",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.731562,
+"lon": -95.414678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923279717",
+"name": "Courtyard Houston Sugar Land/Stafford",
+"type": "hotel",
+"city": "houston",
+"lat": 29.636495,
+"lon": -95.582703,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923280241",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.63304,
+"lon": -95.585594,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923280448",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.693926,
+"lon": -95.555914,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923280925",
+"name": "Days Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.774406,
+"lon": -95.238737,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923283790",
+"name": "La Quinta Inn & Suites Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.65249,
+"lon": -95.261554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923288102",
+"name": "Courtyard by Marriott Houston NASA/Clear Lake",
+"type": "hotel",
+"city": "houston",
+"lat": 29.548224,
+"lon": -95.091812,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923296925",
+"name": "Sonesta ES Suites Houston - NASA Clear Lake",
+"type": "hotel",
+"city": "houston",
+"lat": 29.552246,
+"lon": -95.126225,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923297011",
+"name": "La Quinta",
+"type": "hotel",
+"city": "houston",
+"lat": 29.956993,
+"lon": -95.550892,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923301807",
+"name": "Hampton Inn & Suites Houston North IAH",
+"type": "hotel",
+"city": "houston",
+"lat": 29.94058,
+"lon": -95.38551,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923351476",
+"name": "Best Western Plus Spring Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.06833,
+"lon": -95.431306,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923353760",
+"name": "Days Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 30.022173,
+"lon": -95.422491,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923366280",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.794421,
+"lon": -95.372729,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923367318",
+"name": "InTown Suites Extended Stay Houston TX - Cypress Station",
+"type": "hotel",
+"city": "houston",
+"lat": 30.011383,
+"lon": -95.452436,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923375617",
+"name": "Homewood Suites by Hilton Houston-Willowbrook Mall",
+"type": "hotel",
+"city": "houston",
+"lat": 29.961926,
+"lon": -95.542763,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923376101",
+"name": "Hampton Inn Houston-Willowbrook Mall",
+"type": "hotel",
+"city": "houston",
+"lat": 29.961691,
+"lon": -95.543318,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923379237",
+"name": "Wyndham Garden Houston Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.97012,
+"lon": -95.558358,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923383326",
+"name": "Staybridge Suites Houston Willowbrook - Hwy 249",
+"type": "hotel",
+"city": "houston",
+"lat": 29.97072,
+"lon": -95.558935,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923395626",
+"name": "Fairfield Inn & Suites by Mariott",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783957,
+"lon": -95.650492,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923599724",
+"name": "SpringHill Suites Houston I-10 West/Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.787363,
+"lon": -95.658508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923601175",
+"name": "The Westin Galleria Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.738338,
+"lon": -95.464496,
+"source": "openstreetmap",
+"ref": "Q111394256"
+},
+{
+"id": "osm:way/923601356",
+"name": "Days Inn by Wyndham Houston-Galleria TX",
+"type": "hotel",
+"city": "houston",
+"lat": 29.72976,
+"lon": -95.48378,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923601538",
+"name": "Comfort Suites - Near the Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.73131,
+"lon": -95.491294,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923601654",
+"name": "Great Value Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.717121,
+"lon": -95.496427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923601822",
+"name": "Comfort Inn Southwest Fwy at Westpark",
+"type": "hotel",
+"city": "houston",
+"lat": 29.715163,
+"lon": -95.499559,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923602004",
+"name": "Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.714914,
+"lon": -95.50282,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923611896",
+"name": "Holiday Inn Houston SW - Sugar Land Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.658573,
+"lon": -95.562228,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923613169",
+"name": "Symphony Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.651338,
+"lon": -95.570621,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923613594",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.775679,
+"lon": -95.24368,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923614082",
+"name": "Premier Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.774358,
+"lon": -95.244153,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923614360",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.774905,
+"lon": -95.248291,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923615431",
+"name": "Holiday Inn Express & Suites Houston S - Medical Center Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.68422,
+"lon": -95.423276,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923621663",
+"name": "Hampton Inn & Suites Houston Medical Center NRG Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.69606,
+"lon": -95.402859,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923622057",
+"name": "Sleep 'N Go Hotel Houston Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.698577,
+"lon": -95.400326,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923623018",
+"name": "Extended Stay America - Houston - Braeswood Blvd.",
+"type": "hotel",
+"city": "houston",
+"lat": 29.701961,
+"lon": -95.400434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923624244",
+"name": "Holiday Inn Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.752069,
+"lon": -95.369225,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923626906",
+"name": "Howard Johnson",
+"type": "hotel",
+"city": "houston",
+"lat": 29.652627,
+"lon": -95.261044,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923627494",
+"name": "Four Points by Sheraton Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.664137,
+"lon": -95.260246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923633485",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.777753,
+"lon": -95.122757,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923656217",
+"name": "C. Baldwin, Curio Collection by Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.758023,
+"lon": -95.371432,
+"source": "openstreetmap",
+"ref": "Q111887887"
+},
+{
+"id": "osm:way/923691251",
+"name": "Hampton Inn & Suites North Houston Spring",
+"type": "hotel",
+"city": "houston",
+"lat": 30.104419,
+"lon": -95.430262,
+"source": "openstreetmap",
+"ref": "Q111394233"
+},
+{
+"id": "osm:way/923694215",
+"name": "Microtel Inn & Suites by Wyndham Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.548001,
+"lon": -95.096094,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923697946",
+"name": "Days Inn & Suites by Wyndham Sugarland/Stafford",
+"type": "hotel",
+"city": "houston",
+"lat": 29.634925,
+"lon": -95.583378,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923699763",
+"name": "SpringHill Suites Houston Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.626192,
+"lon": -95.598384,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923701522",
+"name": "Days Inn & Suites by Wyndham NASA Space Center Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.533588,
+"lon": -95.125345,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923716434",
+"name": "Quality Inn & Suites Seabrook- Nasa- Kemah",
+"type": "hotel",
+"city": "houston",
+"lat": 29.560681,
+"lon": -95.036804,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923732837",
+"name": "Monument Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.761182,
+"lon": -95.080557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923791904",
+"name": "Holiday Inn Express & Suites Deer Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.695176,
+"lon": -95.125128,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924027711",
+"name": "Comfort Suites Bush Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.942951,
+"lon": -95.332367,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924031811",
+"name": "Houston Marriott Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.734541,
+"lon": -95.550563,
+"source": "openstreetmap",
+"ref": "Q111394245"
+},
+{
+"id": "osm:way/924032100",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.791475,
+"lon": -94.979255,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924032633",
+"name": "Executive Residency by Best Western",
+"type": "hotel",
+"city": "houston",
+"lat": 29.802193,
+"lon": -94.988642,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924043355",
+"name": "Country Inn & Suites, Houston IAH Airport - JFK Boulevard",
+"type": "hotel",
+"city": "houston",
+"lat": 29.942934,
+"lon": -95.332862,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924045036",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.806563,
+"lon": -94.983509,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924056915",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.807103,
+"lon": -94.981447,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924057820",
+"name": "Hilton Garden Inn Houston-Baytown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.807337,
+"lon": -94.984067,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930224387",
+"name": "Comfort Suites Deer Park Pasadena",
+"type": "hotel",
+"city": "houston",
+"lat": 29.697857,
+"lon": -95.12303,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930226681",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.779836,
+"lon": -95.122955,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930231333",
+"name": "Comfort Suites Humble Houston at Beltway 8",
+"type": "hotel",
+"city": "houston",
+"lat": 29.939233,
+"lon": -95.273845,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930236904",
+"name": "Comfort Suites Pearland - South Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.558784,
+"lon": -95.374069,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930303109",
+"name": "Sonesta Essential La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.652217,
+"lon": -95.058555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930520571",
+"name": "Sleep Inn & Suites Pearland - Houston South",
+"type": "hotel",
+"city": "houston",
+"lat": 29.57819,
+"lon": -95.383976,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930527060",
+"name": "Sleep Inn & Suites Stafford - Sugarland",
+"type": "hotel",
+"city": "houston",
+"lat": 29.632194,
+"lon": -95.58557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930909623",
+"name": "La Quinta Inn & Suites Pasadena North",
+"type": "hotel",
+"city": "houston",
+"lat": 29.713695,
+"lon": -95.183223,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930915017",
+"name": "Hotel Blue",
+"type": "hotel",
+"city": "houston",
+"lat": 30.075097,
+"lon": -95.500658,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933309834",
+"name": "Comfort Inn & Suites Sw Houston Sugarland",
+"type": "hotel",
+"city": "houston",
+"lat": 29.659974,
+"lon": -95.560376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933315281",
+"name": "Comfort Suites Northwest Houston at Beltway 8",
+"type": "hotel",
+"city": "houston",
+"lat": 29.928088,
+"lon": -95.546016,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933315575",
+"name": "Comfort Suites Westchase Houston Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.733805,
+"lon": -95.572539,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933319889",
+"name": "Hotel Ylem",
+"type": "hotel",
+"city": "houston",
+"lat": 29.693673,
+"lon": -95.415763,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933320501",
+"name": "Mainstay Suites Texas Medical Center/Reliant Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.699873,
+"lon": -95.378301,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933322557",
+"name": "Quality Inn & Suites West Chase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.733744,
+"lon": -95.559405,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933328667",
+"name": "Sleep Inn & Suites Near Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.719383,
+"lon": -95.572002,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933329786",
+"name": "Howard Johnson by Wyndham Houston Downtown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.778231,
+"lon": -95.407656,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933331832",
+"name": "Days Inn & Suites by Wyndham Downtown/University of Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.710812,
+"lon": -95.310807,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933338571",
+"name": "Baymont Houston/Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.733023,
+"lon": -95.559319,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933341365",
+"name": "La Quinta Inn & Suites Houston NW Beltway8/WestRD",
+"type": "hotel",
+"city": "houston",
+"lat": 29.904146,
+"lon": -95.550792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933345319",
+"name": "La Quinta Inn & Suites Houston - Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.717358,
+"lon": -95.55854,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933354872",
+"name": "Days Inn & Suites by Wyndham Houston NW Cypress",
+"type": "hotel",
+"city": "houston",
+"lat": 29.929024,
+"lon": -95.627892,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/934648070",
+"name": "Place Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.841449,
+"lon": -95.324823,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935761562",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "houston",
+"lat": 29.968224,
+"lon": -95.538116,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935762991",
+"name": "Hyatt House Houston/Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783704,
+"lon": -95.654316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935763895",
+"name": "Extended Stay America - Houston - Stafford",
+"type": "hotel",
+"city": "houston",
+"lat": 29.64314,
+"lon": -95.580062,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/936919492",
+"name": "Best Western Plus Northwest Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.823229,
+"lon": -95.474909,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/938549528",
+"name": "Frontier Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.656023,
+"lon": -95.565002,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/952096172",
+"name": "Holiday Inn Express Galleria Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.742842,
+"lon": -95.45637,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/954624216",
+"name": "Hilton Garden Inn Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.606017,
+"lon": -95.643104,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/955190208",
+"name": "Staybridge Suites IAH Airport East",
+"type": "hotel",
+"city": "houston",
+"lat": 29.984067,
+"lon": -95.278829,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/955265679",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.902148,
+"lon": -95.544128,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/966257369",
+"name": "DoubleTree by Hilton",
+"type": "hotel",
+"city": "houston",
+"lat": 29.842276,
+"lon": -95.495912,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/971382705",
+"name": "SureStay Plus by Best Western Humble",
+"type": "hotel",
+"city": "houston",
+"lat": 29.946595,
+"lon": -95.294089,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/977089561",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 30.081684,
+"lon": -95.442898,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/978624019",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.999226,
+"lon": -95.188438,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/978913790",
+"name": "Residence Inn by Marriott Houston Pasadena",
+"type": "hotel",
+"city": "houston",
+"lat": 29.638551,
+"lon": -95.159927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/985795048",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.736148,
+"lon": -95.576534,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1018156345",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.593914,
+"lon": -95.384973,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1018158667",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.594244,
+"lon": -95.384951,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1022704393",
+"name": "Courtyard by Marriott Houston Heights/I-10",
+"type": "hotel",
+"city": "houston",
+"lat": 29.777516,
+"lon": -95.392492,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1023017835",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.813834,
+"lon": -95.165939,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1023440231",
+"name": "Courtyard",
+"type": "hotel",
+"city": "houston",
+"lat": 29.552223,
+"lon": -95.392445,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042242969",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.715532,
+"lon": -95.558986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042247924",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.722428,
+"lon": -95.558799,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042248383",
+"name": "Courtyard Houston Springwoods Village",
+"type": "hotel",
+"city": "houston",
+"lat": 30.093683,
+"lon": -95.44897,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042248870",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.767292,
+"lon": -95.625044,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042260978",
+"name": "Courtyard",
+"type": "hotel",
+"city": "houston",
+"lat": 29.920934,
+"lon": -95.203395,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042332159",
+"name": "Fairfield Inn & Suites Houston Northwest/Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.931733,
+"lon": -95.545875,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042332940",
+"name": "Four Points by Sheraton Houston Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.937849,
+"lon": -95.363803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042333954",
+"name": "Residence Inn Houston Medical Center/NRG",
+"type": "hotel",
+"city": "houston",
+"lat": 29.694146,
+"lon": -95.41354,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042346899",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.922683,
+"lon": -95.620685,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042550114",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.77545,
+"lon": -95.242732,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042551294",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.735466,
+"lon": -95.544185,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042551677",
+"name": "Courtyard Houston Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.94896,
+"lon": -95.330034,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042551718",
+"name": "Residence Inn Houston Northwest/Cypress",
+"type": "hotel",
+"city": "houston",
+"lat": 29.925484,
+"lon": -95.627807,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042552697",
+"name": "Residence Inn Houston Sugar Land/Stafford",
+"type": "hotel",
+"city": "houston",
+"lat": 29.635543,
+"lon": -95.582436,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042561320",
+"name": "Fairfield Inn & Suites Houston Missouri City",
+"type": "hotel",
+"city": "houston",
+"lat": 29.569128,
+"lon": -95.563117,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042567500",
+"name": "Residence Inn Houston West/Beltway 8 at Clay Road",
+"type": "hotel",
+"city": "houston",
+"lat": 29.831457,
+"lon": -95.551091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042567993",
+"name": "Residence Inn Houston Springwoods Village",
+"type": "hotel",
+"city": "houston",
+"lat": 30.094601,
+"lon": -95.449195,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042568320",
+"name": "Courtyard Houston I-10 West/Memorial",
+"type": "hotel",
+"city": "houston",
+"lat": 29.786051,
+"lon": -95.526114,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042569285",
+"name": "Courtyard Houston Northwest/Cypress",
+"type": "hotel",
+"city": "houston",
+"lat": 29.953528,
+"lon": -95.668946,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042572803",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.739223,
+"lon": -95.559151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1042574986",
+"name": "TownePlace Suites Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.659227,
+"lon": -95.254673,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1052340479",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.707316,
+"lon": -95.555478,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1054884841",
+"name": "Homewood Suites North Houston/Spring",
+"type": "hotel",
+"city": "houston",
+"lat": 30.110563,
+"lon": -95.435095,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1065310460",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.641969,
+"lon": -95.581051,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1065402069",
+"name": "Fairfield Inn & Suites by Marriott Houston Pasadena",
+"type": "hotel",
+"city": "houston",
+"lat": 29.655266,
+"lon": -95.158001,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1065986873",
+"name": "OYO",
+"type": "hotel",
+"city": "houston",
+"lat": 29.673267,
+"lon": -95.546653,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1066782566",
+"name": "Baymont Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.630353,
+"lon": -95.233925,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1070332272",
+"name": "La Quinta Inn & Suites Houston Stafford Sugarland",
+"type": "hotel",
+"city": "houston",
+"lat": 29.63444,
+"lon": -95.584087,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1070332276",
+"name": "Hampton Inn Houston/Stafford",
+"type": "hotel",
+"city": "houston",
+"lat": 29.63426,
+"lon": -95.584626,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1072554234",
+"name": "Best Western Premier Ashton Suites-Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.951467,
+"lon": -95.538858,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1072555346",
+"name": "Days Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.928716,
+"lon": -95.543084,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1073734112",
+"name": "Staybridge Suites Houston - Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.688508,
+"lon": -95.4197,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1078029756",
+"name": "WoodSpring Suites Houston Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.714229,
+"lon": -95.556027,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1080541734",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.661489,
+"lon": -95.401049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1082742130",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 30.023333,
+"lon": -95.431868,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1084952118",
+"name": "Courtyard by Marriott Houston Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.735302,
+"lon": -95.545415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1084955184",
+"name": "Extended Stay America - Houston - Westchase - Westheimer",
+"type": "hotel",
+"city": "houston",
+"lat": 29.738757,
+"lon": -95.5591,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1088962085",
+"name": "DoubleTree by Hilton Houston Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.721252,
+"lon": -95.559179,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1090220048",
+"name": "Regency Inn And Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.732751,
+"lon": -95.251679,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1097136008",
+"name": "HomeTowne Studios",
+"type": "hotel",
+"city": "houston",
+"lat": 29.743529,
+"lon": -95.646368,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1097136010",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.742704,
+"lon": -95.646014,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1098118512",
+"name": "Americas Best Value Inn Baytown",
+"type": "hotel",
+"city": "houston",
+"lat": 29.765649,
+"lon": -94.978047,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1112541346",
+"name": "Country Inn & Suites Westchase-Westheimer",
+"type": "hotel",
+"city": "houston",
+"lat": 29.73812,
+"lon": -95.575812,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1117757647",
+"name": "Home2 Suites by Hilton Houston Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.730578,
+"lon": -95.570778,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1117954766",
+"name": "Homewood Suites By Hilton Houston Memorial",
+"type": "hotel",
+"city": "houston",
+"lat": 29.78655,
+"lon": -95.526603,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1122664919",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.996224,
+"lon": -95.173625,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1125305184",
+"name": "Captain Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.559245,
+"lon": -95.038274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1128123020",
+"name": "Best Western Pearland Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.574704,
+"lon": -95.284809,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1182809147",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.768674,
+"lon": -95.625085,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1214447869",
+"name": "Sleep Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.882872,
+"lon": -95.068495,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1221219217",
+"name": "La Quinta Inn & Suites Houston Spring South",
+"type": "hotel",
+"city": "houston",
+"lat": 30.07229,
+"lon": -95.4372,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222496173",
+"name": "Home2 Suites by Hilton La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.649891,
+"lon": -95.03316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222496604",
+"name": "Hampton Inn & Suites La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.648734,
+"lon": -95.031885,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222497050",
+"name": "Baymont by Wyndham Houston La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.651606,
+"lon": -95.028942,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222500147",
+"name": "Hilton Garden Inn Houston/Bush Intercontinental Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.941922,
+"lon": -95.330568,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222510451",
+"name": "Courtyard Houston Sugar Land/Lake Pointe",
+"type": "hotel",
+"city": "houston",
+"lat": 29.603239,
+"lon": -95.624105,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222512561",
+"name": "Holiday Inn Express & Suites Houston SW - Galleria Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.713277,
+"lon": -95.506315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222513454",
+"name": "Best Western Sugarland Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.567088,
+"lon": -95.683171,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222513890",
+"name": "Hampton Inn & Suites Missouri City, TX",
+"type": "hotel",
+"city": "houston",
+"lat": 29.57847,
+"lon": -95.577428,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222514272",
+"name": "Holiday Inn Express & Suites Sugar Land SE - Missouri City, an IHG Hote",
+"type": "hotel",
+"city": "houston",
+"lat": 29.577747,
+"lon": -95.576093,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1222514753",
+"name": "SummerHill inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.570885,
+"lon": -95.56728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228282638",
+"name": "Hampton Inn Houston Deer Park Ship Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.69774,
+"lon": -95.124886,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228282754",
+"name": "SureStay by Best Western Deer Park",
+"type": "hotel",
+"city": "houston",
+"lat": 29.69859,
+"lon": -95.123045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228283087",
+"name": "Garden Suites Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.666189,
+"lon": -95.028088,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228386343",
+"name": "Holiday Inn Express & Suites Houston E - Pasadena",
+"type": "hotel",
+"city": "houston",
+"lat": 29.657354,
+"lon": -95.157774,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228387052",
+"name": "Home2 Suites by Hilton Houston Pasadena",
+"type": "hotel",
+"city": "houston",
+"lat": 29.632776,
+"lon": -95.170515,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228407106",
+"name": "Best Western Plus Pasadena Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.711397,
+"lon": -95.221473,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228414411",
+"name": "Home2 Suites by Hilton Houston IAH Airport Beltway 8",
+"type": "hotel",
+"city": "houston",
+"lat": 29.940269,
+"lon": -95.386757,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228418561",
+"name": "Staybridge Suites Houston West/Energy Corridor",
+"type": "hotel",
+"city": "houston",
+"lat": 29.766522,
+"lon": -95.623577,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228420368",
+"name": "Red Roof Inn Houston - Westchase",
+"type": "hotel",
+"city": "houston",
+"lat": 29.732256,
+"lon": -95.559067,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228433027",
+"name": "Holiday Inn Express & Suites Houston NW Beltway 8-West Road",
+"type": "hotel",
+"city": "houston",
+"lat": 29.903827,
+"lon": -95.547377,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228433310",
+"name": "Homewood Suites by Hilton Houston Stafford Sugar Land",
+"type": "hotel",
+"city": "houston",
+"lat": 29.636422,
+"lon": -95.581661,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228461850",
+"name": "Sonesta ES Suites Houston Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.735859,
+"lon": -95.466112,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228465810",
+"name": "Holiday Inn Express & Suites Houston - Memorial Park Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.78336,
+"lon": -95.467127,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228471290",
+"name": "Maxim III Motel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.613754,
+"lon": -95.449114,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228471970",
+"name": "Candlewood Suites Pearland",
+"type": "hotel",
+"city": "houston",
+"lat": 29.560404,
+"lon": -95.358623,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228472428",
+"name": "Hilton Garden Inn Houston-Pearland",
+"type": "hotel",
+"city": "houston",
+"lat": 29.578228,
+"lon": -95.40611,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1228477885",
+"name": "Homewood Suites by Hilton Houston NW at Beltway 8",
+"type": "hotel",
+"city": "houston",
+"lat": 29.925163,
+"lon": -95.55636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1230292758",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.935794,
+"lon": -95.482188,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1237974011",
+"name": "Fairfield Inn & Suites Houston Memorial City Area",
+"type": "hotel",
+"city": "houston",
+"lat": 29.785866,
+"lon": -95.57706,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1243147159",
+"name": "Ramada Houston Intercontinental Airport South",
+"type": "hotel",
+"city": "houston",
+"lat": 29.940797,
+"lon": -95.330247,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1243147161",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.942595,
+"lon": -95.330532,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1243360479",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.975666,
+"lon": -95.5658,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1244831686",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.590781,
+"lon": -95.027214,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1245155337",
+"name": "Days Inn & Suites By Wyndham Pasadena",
+"type": "hotel",
+"city": "houston",
+"lat": 29.665509,
+"lon": -95.203581,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1267543996",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "houston",
+"lat": 29.6966,
+"lon": -95.400697,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1276525832",
+"name": "La Colombe d'Or",
+"type": "hotel",
+"city": "houston",
+"lat": 29.741649,
+"lon": -95.391691,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1294881177",
+"name": "Haven Inn & Suites Houston/Willowbrook",
+"type": "hotel",
+"city": "houston",
+"lat": 29.953265,
+"lon": -95.539841,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1300364807",
+"name": "Big State Motel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.709975,
+"lon": -95.321611,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1303588459",
+"name": "Hyatt Regency",
+"type": "hotel",
+"city": "houston",
+"lat": 29.709178,
+"lon": -94.995165,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1304106346",
+"name": "Days Inn & Suites by Wyndham La Porte",
+"type": "hotel",
+"city": "houston",
+"lat": 29.680188,
+"lon": -95.045653,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1312944566",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.937176,
+"lon": -95.358592,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1328655037",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.679394,
+"lon": -95.414554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1356774126",
+"name": "The Residency Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.641619,
+"lon": -95.652369,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1378027729",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "houston",
+"lat": 29.562157,
+"lon": -95.036878,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1381234969",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.653225,
+"lon": -95.264296,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1460878825",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.783949,
+"lon": -95.667853,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1463221198",
+"name": "Americas Best Value Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.808642,
+"lon": -95.300023,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1484198432",
+"name": "Sara's Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.788435,
+"lon": -95.398105,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1510729802",
+"name": "Travelodge by Wyndham Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.652372,
+"lon": -95.260479,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1546389577",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "houston",
+"lat": 29.563001,
+"lon": -95.69247,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/338892",
+"name": "DoubleTree Houston Hobby Airport",
+"type": "hotel",
+"city": "houston",
+"lat": 29.659122,
+"lon": -95.268464,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/4645036",
+"name": "The Laura Hotel",
+"type": "hotel",
+"city": "houston",
+"lat": 29.7543,
+"lon": -95.365293,
+"source": "openstreetmap",
+"ref": "Q111415759"
+},
+{
+"id": "osm:relation/5411077",
+"name": "Conrad N. Hilton College of Global Hospitality Leadership",
+"type": "hotel",
+"city": "houston",
+"lat": 29.719029,
+"lon": -95.341315,
+"source": "openstreetmap",
+"ref": "Q5764526"
+},
+{
+"id": "osm:relation/6158778",
+"name": "Hilton Houston Plaza/Medical Center",
+"type": "hotel",
+"city": "houston",
+"lat": 29.709736,
+"lon": -95.403411,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6692565",
+"name": "Marriott",
+"type": "hotel",
+"city": "houston",
+"lat": 29.986244,
+"lon": -95.342185,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8754516",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.74192,
+"lon": -95.46477,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/10621877",
+"name": "Woodland Inn",
+"type": "hotel",
+"city": "houston",
+"lat": 29.941971,
+"lon": -95.29632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14587221",
+"name": "Comfort Suites Hobby Airport Houston",
+"type": "hotel",
+"city": "houston",
+"lat": 29.651379,
+"lon": -95.255375,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/17179075",
+"name": "Studio 6",
+"type": "hotel",
+"city": "houston",
+"lat": 29.632177,
+"lon": -95.586849,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18217490",
+"name": "Wingate",
+"type": "hotel",
+"city": "houston",
+"lat": 29.680814,
+"lon": -95.413406,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18306154",
+"name": "Hyatt House Houston/Galleria",
+"type": "hotel",
+"city": "houston",
+"lat": 29.729276,
+"lon": -95.467524,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+29.8156122,
+-95.6736691
+],
+[
+29.6470249,
+-95.2862211
+],
+[
+29.5187146,
+-95.2424974
+],
+[
+29.6537706,
+-95.2772714
+],
+[
+29.9851908,
+-95.3340689
+],
+[
+29.9869069,
+-95.3394444
+],
+[
+29.6271193,
+-95.652844
+],
+[
+29.9866877,
+-95.3505311
+],
+[
+29.9871035,
+-95.3453805
+],
+[
+30.0639805,
+-95.5610127
+],
+[
+30.0704099,
+-95.5515943
+],
+[
+29.9890195,
+-95.3386016
+],
+[
+29.9856325,
+-95.3436694
+],
+[
+29.9877695,
+-95.3340084
+],
+[
+29.9870837,
+-95.3506543
+]
+]
+}

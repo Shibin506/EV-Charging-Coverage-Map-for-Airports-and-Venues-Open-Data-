@@ -1,0 +1,3319 @@
+{
+"city": "philadelphia",
+"venues": [
+{
+"id": "osm:node/2015427812",
+"name": "Tomlinson-Fillippo Field at Farrell Stadium",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.936995,
+"lon": -75.601161,
+"source": "openstreetmap",
+"ref": "Q6217658"
+},
+{
+"id": "osm:way/25312366",
+"name": "Xfinity Mobile Arena",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.901101,
+"lon": -75.171874,
+"source": "openstreetmap",
+"ref": "Q818735"
+},
+{
+"id": "osm:way/27925494",
+"name": "Villanova Stadium",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 40.032972,
+"lon": -75.33671,
+"source": "openstreetmap",
+"ref": "Q7930882"
+},
+{
+"id": "osm:way/32891768",
+"name": "Lincoln Financial Field",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.900836,
+"lon": -75.167465,
+"source": "openstreetmap",
+"ref": "Q1052370"
+},
+{
+"id": "osm:way/51062785",
+"name": "Class of 1923 Arena",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.951735,
+"lon": -75.18703,
+"source": "openstreetmap",
+"ref": "Q5128025"
+},
+{
+"id": "osm:way/158031721",
+"name": "Subaru Park",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.83281,
+"lon": -75.378475,
+"source": "openstreetmap",
+"ref": "Q1637843"
+},
+{
+"id": "osm:way/255489463",
+"name": "Citizens Bank Park",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.905883,
+"lon": -75.166442,
+"source": "openstreetmap",
+"ref": "Q912770"
+},
+{
+"id": "osm:way/665447049",
+"name": "Franklin Field",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.950072,
+"lon": -75.189975,
+"source": "openstreetmap",
+"ref": "Q5491503"
+},
+{
+"id": "osm:way/832612576",
+"name": "Abessinio Stadium",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.761014,
+"lon": -75.553009,
+"source": "openstreetmap",
+"ref": "Q39049799"
+},
+{
+"id": "osm:way/1340409771",
+"name": "Meiklejohn Stadium",
+"type": "stadium",
+"city": "philadelphia",
+"lat": 39.943753,
+"lon": -75.193833,
+"source": "openstreetmap",
+"ref": "Q6810068"
+},
+{
+"id": "osm:node/360500844",
+"name": "Hilton Inn at Penn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.953515,
+"lon": -75.19582,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/367976140",
+"name": "Crum Lodge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.900559,
+"lon": -75.356371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/367976167",
+"name": "Sorrelhorse Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.147887,
+"lon": -75.058504,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/964080318",
+"name": "Wayne Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.04434,
+"lon": -75.386346,
+"source": "openstreetmap",
+"ref": "Q7976343"
+},
+{
+"id": "osm:node/966094582",
+"name": "Residence Inn Philadelphia Valley Forge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.067103,
+"lon": -75.451724,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1080700601",
+"name": "Crowne Plaza Hotel Philadelphia - King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.09108,
+"lon": -75.388776,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1602431059",
+"name": "Sonesta ES Suites Malvern",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.045793,
+"lon": -75.524932,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2000328095",
+"name": "Conwell Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.98169,
+"lon": -75.156081,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2423054996",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.167595,
+"lon": -75.142119,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2602379245",
+"name": "HOTEL DU PONT",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.746607,
+"lon": -75.547934,
+"source": "openstreetmap",
+"ref": "Q111649213"
+},
+{
+"id": "osm:node/3775151108",
+"name": "Club Quarters Hotel Rittenhouse Square, Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.951337,
+"lon": -75.168514,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4150841872",
+"name": "Sleep Inn Center City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.95438,
+"lon": -75.157107,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4150959946",
+"name": "The Inn At The Union League",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.950082,
+"lon": -75.164475,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4151014248",
+"name": "Hyatt House Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.916172,
+"lon": -74.948041,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4269610389",
+"name": "The Radnor Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.041055,
+"lon": -75.366177,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4436638558",
+"name": "AKA Washington Square",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.94907,
+"lon": -75.155178,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4601394407",
+"name": "SureStay Plus by Best Western Brandywine Valley",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.786556,
+"lon": -75.544745,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5234390424",
+"name": "Conference Center at Valley Forge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.109101,
+"lon": -75.47667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5711596020",
+"name": "Best Western Plus Philadelphia Airport South at Widener University",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.859933,
+"lon": -75.360046,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5836371081",
+"name": "Alexander Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.946271,
+"lon": -75.161036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7306909046",
+"name": "Hawthorn Suites by Wyndham Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.888308,
+"lon": -75.231099,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7428100311",
+"name": "ROOST East Market",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.951479,
+"lon": -75.159627,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7450315071",
+"name": "Four Seasons Hotel Philadelphia at Comcast Center",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.955095,
+"lon": -75.170895,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8410338677",
+"name": "Canopy by Hilton Philadelphia Center City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.951117,
+"lon": -75.159787,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8514591754",
+"name": "Airport Waterfront Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.860046,
+"lon": -75.302202,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8848392217",
+"name": "Motto by Hilton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.952495,
+"lon": -75.171584,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8947009506",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.192359,
+"lon": -75.154093,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9423177487",
+"name": "Wm. Mulherin's Sons Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.971688,
+"lon": -75.134911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10989379982",
+"name": "Comfort Inn Horsham - Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.176883,
+"lon": -75.128899,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10989379983",
+"name": "MainStay Suites Horsham - Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.176372,
+"lon": -75.128878,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11663418658",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.062026,
+"lon": -75.467707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11663473123",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.909049,
+"lon": -74.980584,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12070321828",
+"name": "Aloft Philadelphia Downtown",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.954617,
+"lon": -75.162861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12706314909",
+"name": "Sonder Ovation",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.94266,
+"lon": -75.165455,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12990262763",
+"name": "AC Hotel Newtown Square",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.988405,
+"lon": -75.407332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13271486717",
+"name": "Hotel Fiesole",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.224115,
+"lon": -75.401163,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14069551666",
+"name": "Tru",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.039864,
+"lon": -74.822954,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14335124092",
+"name": "Howard Johnson Express Inn Bellmawr/Philadelphia Area",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.862301,
+"lon": -75.07664,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14335124093",
+"name": "Travelodge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.862192,
+"lon": -75.076589,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/26282887",
+"name": "Crowne Plaza Philadelphia - King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.090759,
+"lon": -75.38869,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28654824",
+"name": "Fairfield Inn Deptford",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.833986,
+"lon": -75.089391,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28689220",
+"name": "Residence Inn Deptford",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.834706,
+"lon": -75.089439,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28689565",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.864341,
+"lon": -75.078159,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30105607",
+"name": "DoubleTree by Hilton Cherry Hill",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.92632,
+"lon": -75.053476,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30166603",
+"name": "Holiday Inn Express & Suites Burlington - Mount Holly",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.032423,
+"lon": -74.817803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30168630",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.967311,
+"lon": -74.901552,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30176140",
+"name": "Clarion Hotel & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.928177,
+"lon": -74.954111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30176149",
+"name": "Staybridge Suites Philadelphia-Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.925759,
+"lon": -74.95722,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30287314",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.928737,
+"lon": -74.961232,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30287332",
+"name": "Courtyard Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.929691,
+"lon": -74.960557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30287345",
+"name": "The Hotel ML",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.933633,
+"lon": -74.962408,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30287350",
+"name": "The Westin Mount Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.932768,
+"lon": -74.960187,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30287589",
+"name": "Homewood Suites by Hilton Philadelphia/Mt.Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.940342,
+"lon": -74.95591,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/39184492",
+"name": "the Alloy King of Prussia - a DoubleTree by Hilton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.091334,
+"lon": -75.369366,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/39185802",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.094375,
+"lon": -75.397463,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/39185825",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.095235,
+"lon": -75.400683,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42706102",
+"name": "Courtyard by Marriott Philadelphia City Avenue",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.006994,
+"lon": -75.21069,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42784724",
+"name": "Loews Philadelphia Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.951414,
+"lon": -75.160326,
+"source": "openstreetmap",
+"ref": "Q1548457"
+},
+{
+"id": "osm:way/42913275",
+"name": "Homewood Suites by Hilton Wilmington - Brandywine Valley",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.818655,
+"lon": -75.551947,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42913283",
+"name": "Courtyard Wilmington Brandywine",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.817874,
+"lon": -75.550843,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42913287",
+"name": "Holiday Inn Express Wilmington North - Brandywine",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.817569,
+"lon": -75.549902,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/47089137",
+"name": "Holiday Inn Express & Suites King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.086479,
+"lon": -75.398639,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/50171183",
+"name": "Philadelphia Marriott Downtown",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.952521,
+"lon": -75.160623,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/55634743",
+"name": "Sheraton Bucks County Langhorne",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.183999,
+"lon": -74.869197,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/61652879",
+"name": "Sheraton Suites Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.89045,
+"lon": -75.23155,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/61652932",
+"name": "Four Points by Sheraton Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.891617,
+"lon": -75.232824,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/61652991",
+"name": "DoubleTree by Hilton Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.888863,
+"lon": -75.232192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/63514237",
+"name": "Hampton Inn Philadelphia/Willow Grove",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.159445,
+"lon": -75.124402,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/66210314",
+"name": "Hilton Garden Inn Philadelphia/Fort Washington",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.132421,
+"lon": -75.204676,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/75820217",
+"name": "General Warren Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.042789,
+"lon": -75.524489,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/91910969",
+"name": "Fairfield Inn Philadelphia Valley Forge/King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.090975,
+"lon": -75.389782,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/98258240",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.907425,
+"lon": -74.981411,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/101057382",
+"name": "Philadelphia Airport Marriott",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.877877,
+"lon": -75.244546,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/134499801",
+"name": "DoubleTree by Hilton Hotel Wilmington",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.819627,
+"lon": -75.546546,
+"source": "openstreetmap",
+"ref": "Q111394799"
+},
+{
+"id": "osm:way/144848965",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.057382,
+"lon": -75.530167,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144903398",
+"name": "Desmond Hotel Malvern, a DoubleTree by Hilton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.055755,
+"lon": -75.526708,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144956765",
+"name": "Extended Stay America - Philadelphia - Malvern - Swedesford Rd",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.05239,
+"lon": -75.525692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/145879923",
+"name": "Holiday Inn Express Frazer-Malvern",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.044555,
+"lon": -75.52274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147318001",
+"name": "Philadelphia Marriott Old City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.946173,
+"lon": -75.143624,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/183374061",
+"name": "Embassy Suites by Hilton Philadelphia - Center City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.956288,
+"lon": -75.168906,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/183374064",
+"name": "The Windsor Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.955668,
+"lon": -75.168235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/198653091",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.949368,
+"lon": -75.162587,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/207662916",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.883471,
+"lon": -75.541235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/207665305",
+"name": "Comfort Inn & Suites Glen Mills - West Chester",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.880283,
+"lon": -75.544854,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220644694",
+"name": "Marriott Philadelphia West",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.068791,
+"lon": -75.30974,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220644847",
+"name": "Residence Inn Philadelphia Conshohocken",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.070887,
+"lon": -75.305279,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220967983",
+"name": "Hampton Inn Philadelphia/Plymouth Meeting",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.10115,
+"lon": -75.292111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/238184140",
+"name": "Courtyard - Rowan University",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.706505,
+"lon": -75.113538,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/241060903",
+"name": "Delta Hotel Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.873071,
+"lon": -75.274793,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/244301168",
+"name": "Hyatt House Philadelphia / King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.092737,
+"lon": -75.392989,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/252221804",
+"name": "Sheraton Philadelphia Downtown Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.957252,
+"lon": -75.166975,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/252221805",
+"name": "The Logan Philadelphia, Curio Collection by Hilton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.956688,
+"lon": -75.170125,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/254199458",
+"name": "Holiday Inn Express & Suites Ft. Washington - Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.134774,
+"lon": -75.208389,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/254500979",
+"name": "Best Western Fort Washington Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.135344,
+"lon": -75.199462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/255976993",
+"name": "Holiday Inn Express & Suites Warminster - Horsham",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.195185,
+"lon": -75.078247,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/263816310",
+"name": "Holiday Inn Express Philadelphia E - Penns Landing",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.95268,
+"lon": -75.140512,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/264353350",
+"name": "Sheraton Philadelphia University City Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.955008,
+"lon": -75.193962,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/272262910",
+"name": "Best Western Philadelphia South - West Deptford Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.837936,
+"lon": -75.193851,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277795149",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.914032,
+"lon": -75.425184,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284939546",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.939899,
+"lon": -75.589085,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284939559",
+"name": "Microtel Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.943339,
+"lon": -75.586241,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284941879",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.904874,
+"lon": -75.567726,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284958387",
+"name": "Staybridge Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.887237,
+"lon": -75.533082,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/293408819",
+"name": "Home2 Suites by Hilton King of Prussia Valley Forge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.09046,
+"lon": -75.380547,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/293408820",
+"name": "Hampton Inn Philadelphia/King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.090107,
+"lon": -75.379455,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/297920656",
+"name": "Hilton Philadelphia at Penn's Landing",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.945462,
+"lon": -75.14135,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/309289080",
+"name": "Residence Inn Philadelphia Center City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.952612,
+"lon": -75.162258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/309294830",
+"name": "The Notary Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.953015,
+"lon": -75.161804,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/315204866",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.254519,
+"lon": -75.248528,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/321117539",
+"name": "Hyatt House Philadelphia/Plymouth Meeting",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.138196,
+"lon": -75.304274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/326860815",
+"name": "Courtyard Philadelphia Valley Forge/King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.081776,
+"lon": -75.410276,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332786633",
+"name": "Renaissance Philadelphia Downtown Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.949051,
+"lon": -75.147884,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332801461",
+"name": "Sonesta Philadelphia Rittenhouse Square",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.952834,
+"lon": -75.170303,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332801471",
+"name": "Westin Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.951943,
+"lon": -75.168425,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/333204594",
+"name": "The Ritz-Carlton, Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.951279,
+"lon": -75.164307,
+"source": "openstreetmap",
+"ref": "Q3433364"
+},
+{
+"id": "osm:way/333316089",
+"name": "AKA Rittenhouse Square",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.950373,
+"lon": -75.17044,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/333316137",
+"name": "DoubleTree by Hilton Hotel Philadelphia Center City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.947911,
+"lon": -75.16414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/333316167",
+"name": "W Hotel & Element by Westin Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.951225,
+"lon": -75.165008,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/333434774",
+"name": "Sofitel Philadelphia Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.950937,
+"lon": -75.169562,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/333831465",
+"name": "Courtyard by Marriott Philadelphia Downtown",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.954952,
+"lon": -75.164157,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/333831787",
+"name": "Home2 Suites by Hilton Philadelphia - Convention Center, PA",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.953678,
+"lon": -75.159918,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334179777",
+"name": "The Rittenhouse Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.949871,
+"lon": -75.173399,
+"source": "openstreetmap",
+"ref": "Q18157332"
+},
+{
+"id": "osm:way/334239439",
+"name": "Latham Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.950168,
+"lon": -75.168893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334239470",
+"name": "The Bellevue Hotel - The Unbound Collection by Hyatt",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.949088,
+"lon": -75.164865,
+"source": "openstreetmap",
+"ref": "Q7716429"
+},
+{
+"id": "osm:way/334239488",
+"name": "Cambria Hotel Philadelphia Downtown - Center City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.948524,
+"lon": -75.164011,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334438137",
+"name": "Radisson Blu Warwick Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.949148,
+"lon": -75.169723,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334438172",
+"name": "Hilton Garden Inn Philadelphia Center City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.953261,
+"lon": -75.158121,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334598353",
+"name": "Hotel Palomar Philadelphia - a Kimpton Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.950826,
+"lon": -75.168643,
+"source": "openstreetmap",
+"ref": "Q111394820"
+},
+{
+"id": "osm:way/334629224",
+"name": "Normandy Farm",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.18119,
+"lon": -75.278285,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334665984",
+"name": "Wyndham Philadelphia Historic District",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.952046,
+"lon": -75.147335,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/335703477",
+"name": "Best Western Plus Independence Park Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.948838,
+"lon": -75.145582,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/336018364",
+"name": "Four Points by Sheraton Philadelphia City Center",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.956007,
+"lon": -75.159184,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/336018366",
+"name": "Hampton Inn Philadelphia Center City - Convention Center",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.956283,
+"lon": -75.160831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/338020267",
+"name": "Days Inn Philadelphia Convention Center - Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.956135,
+"lon": -75.160202,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/338900969",
+"name": "Morris House Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.947371,
+"lon": -75.154194,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/339118519",
+"name": "Penn's View Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.950249,
+"lon": -75.142305,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/342277773",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.946894,
+"lon": -75.162409,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/345167224",
+"name": "Clarion Suites Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.95515,
+"lon": -75.15649,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/346886795",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.958001,
+"lon": -75.159479,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/350243504",
+"name": "aloft Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.891023,
+"lon": -75.233759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/351535795",
+"name": "Hampton Inn & Suites Valley Forge/Oaks",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.132627,
+"lon": -75.450183,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/363537366",
+"name": "Courtyard Philadelphia Langhorne",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.19065,
+"lon": -74.862951,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/363537369",
+"name": "Residence Inn Philadelphia Langhorne",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.191051,
+"lon": -74.860817,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/366046411",
+"name": "Homewood Suites Valley Forge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.127627,
+"lon": -75.407347,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/367807696",
+"name": "Courtyard Philadelphia South at The Navy Yard",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.895452,
+"lon": -75.171933,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/368071345",
+"name": "Residence Inn Montgomeryville",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.210345,
+"lon": -75.226833,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/370269069",
+"name": "La Quinta Inn & Suites Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.867723,
+"lon": -75.307434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/370269072",
+"name": "Clarion Hotel Philadelphia International Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.866178,
+"lon": -75.311667,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/370269073",
+"name": "Quality Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.867772,
+"lon": -75.303811,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/373437521",
+"name": "Staybridge Suites Philadelphia-Montgomeryville",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.235513,
+"lon": -75.237422,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/374570045",
+"name": "SpringHill Suites Philadelphia Plymouth Meeting",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.11347,
+"lon": -75.287657,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/374570058",
+"name": "Extended Stay America - Philadelphia - Plymouth Meeting",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.112679,
+"lon": -75.286525,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/380068202",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.114799,
+"lon": -74.96056,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/380147793",
+"name": "DoubleTree Suites by Hilton Hotel Philadelphia West",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.120279,
+"lon": -75.282362,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/380147797",
+"name": "Courtyard Philadelphia Plymouth Meeting",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.122016,
+"lon": -75.283523,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/383614146",
+"name": "Doylestown Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.309603,
+"lon": -75.130907,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391386569",
+"name": "Hilton Garden Inn - Valley Forge/Oaks",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.13015,
+"lon": -75.450739,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/392299866",
+"name": "Riviera Motor Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.981556,
+"lon": -75.015024,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/401224527",
+"name": "Holiday Inn Philadelphia - Cherry Hill",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.921177,
+"lon": -75.041412,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406922478",
+"name": "Red Carpet Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.690376,
+"lon": -74.994674,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412450857",
+"name": "Sleep Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.12372,
+"lon": -74.96199,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412450858",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.125846,
+"lon": -74.9622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412798154",
+"name": "Hampton Inn & Suites Philadelphia/Bensalem",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.127481,
+"lon": -74.965931,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412798155",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.125501,
+"lon": -74.964692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412802150",
+"name": "Neshaminy Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.12132,
+"lon": -74.976439,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412802151",
+"name": "Radisson Hotel Philadelphia Northeast",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.1232,
+"lon": -74.978024,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412802171",
+"name": "Comfort Inn Feasterville - Trevose",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.126591,
+"lon": -74.970148,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413362993",
+"name": "Hampton Inn & Suites Newtown",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.232904,
+"lon": -74.883728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/415161591",
+"name": "Hammock Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.12216,
+"lon": -74.842905,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427836381",
+"name": "Homewood Suites by Hilton Newtown - Langhorne, PA",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.224939,
+"lon": -74.913432,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429432085",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.850656,
+"lon": -74.921039,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432434534",
+"name": "Crowne Plaza Wilmington North",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.815248,
+"lon": -75.457042,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440262557",
+"name": "Holiday Inn Express - Voorhees",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.846139,
+"lon": -74.987859,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/441027413",
+"name": "The Inn at Swarthmore",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.901607,
+"lon": -75.351414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/446611852",
+"name": "Hotel Warner",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.960988,
+"lon": -75.60619,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/446786093",
+"name": "Aloft Mount Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.931274,
+"lon": -74.958686,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/446986227",
+"name": "SpringHill Suites Philadelphia Langhorne",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.187499,
+"lon": -74.870674,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/455880921",
+"name": "Courtyard Wilmington Downtown",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.74803,
+"lon": -75.549694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/456125665",
+"name": "Wingate by Wyndham",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.844664,
+"lon": -74.978905,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/463013899",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.190025,
+"lon": -74.867319,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/463013900",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.191302,
+"lon": -74.866636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/465141759",
+"name": "Days Inn by Wyndham Wilmington/Newark",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.827879,
+"lon": -75.543383,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/488236289",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.912531,
+"lon": -75.183936,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/507172005",
+"name": "Hampton Inn Doylestown",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.26383,
+"lon": -75.132438,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/507172022",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.265078,
+"lon": -75.13416,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520897849",
+"name": "Courtyard Montgomeryville",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.232645,
+"lon": -75.241418,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/521307326",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.910884,
+"lon": -74.986347,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/521340884",
+"name": "Hampton Inn & Suites Philadelphia Montgomeryville",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.235356,
+"lon": -75.236384,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/526930491",
+"name": "Joseph Ambler Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.238526,
+"lon": -75.227278,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/531150703",
+"name": "Spring Hill Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.964663,
+"lon": -74.918655,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/554607094",
+"name": "Hampton Inn & Suites Warrington Horsham",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.21656,
+"lon": -75.137762,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/563747062",
+"name": "Ace Motel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.184372,
+"lon": -74.854495,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/564391859",
+"name": "Hyatt Centric Center City Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.94923,
+"lon": -75.168719,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/573405074",
+"name": "Courtyard",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.246216,
+"lon": -75.340534,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/583596849",
+"name": "Inn of the Dove",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.93262,
+"lon": -75.05484,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/584026430",
+"name": "Hampton Inn Philadelphia/Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.916491,
+"lon": -74.94615,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/585527114",
+"name": "Days Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.935457,
+"lon": -75.050059,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/585527129",
+"name": "Feather Nest Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.935361,
+"lon": -75.052799,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/585527135",
+"name": "Express Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.935159,
+"lon": -75.051841,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/585714246",
+"name": "Days Inn by Wyndham Runnemede Philadelphia Area",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.857892,
+"lon": -75.072329,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/585714249",
+"name": "La Quinta Inn & Suites Runnemede",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.858143,
+"lon": -75.071357,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/592399939",
+"name": "Extended Stay America - Philadelphia - Airport - Tinicum Blvd.",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.883844,
+"lon": -75.248224,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/592399942",
+"name": "Fairfield Inn Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.886838,
+"lon": -75.247607,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/592399944",
+"name": "Extended Stay America - Philadelphia - Airport - Bartram Ave.",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.886257,
+"lon": -75.248045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/592399948",
+"name": "Hampton Inn Philadelphia-International Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.888283,
+"lon": -75.246287,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/592399949",
+"name": "Microtel Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.888932,
+"lon": -75.245746,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/592399956",
+"name": "Sonesta Select Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.885184,
+"lon": -75.248893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/592399959",
+"name": "Embassy Suites by Hilton Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.883957,
+"lon": -75.249729,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/594282307",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.96734,
+"lon": -74.897637,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/596743076",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.748355,
+"lon": -75.545629,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/600493799",
+"name": "Comfort Inn Philadelphia International Airport West",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.858144,
+"lon": -75.360969,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/615301983",
+"name": "Hilton Philadelphia City Avenue",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.00443,
+"lon": -75.218271,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/641684677",
+"name": "Holiday Inn Express Philadelphia NE - Bensalem",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.070873,
+"lon": -74.964017,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/641692527",
+"name": "Four Points by Sheraton Philadelphia Northeast",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.078773,
+"lon": -75.029043,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/656800000",
+"name": "Extended Stay America - Philadelphia - Mt. Laurel - Crawford Place",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.916268,
+"lon": -74.946873,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/658280131",
+"name": "La Quinta Inn & Suites Mt. Laurel - Philadelphia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.926376,
+"lon": -74.956524,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/664548107",
+"name": "Extended Stay America - Philadelphia - Mt. Laurel - Pacilli Place",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.916802,
+"lon": -74.948427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/664548112",
+"name": "Hyatt Place Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.915364,
+"lon": -74.945698,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/664548113",
+"name": "Holiday Inn Express & Suites Philadelphia - Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.915149,
+"lon": -74.947795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/664548114",
+"name": "Sonesta Simply Suites Philadelphia Mount Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.915228,
+"lon": -74.949074,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/664548116",
+"name": "Hilton Garden Inn Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.9192,
+"lon": -74.949401,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/680977976",
+"name": "Best Western Plus Philadelphia-Pennsauken Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.933605,
+"lon": -75.077489,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/682989858",
+"name": "Hampton Inn Great Valley",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.03465,
+"lon": -75.579575,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/686771091",
+"name": "Hilton Garden Inn Newtown Square Radnor",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.987827,
+"lon": -75.405325,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/696732601",
+"name": "SpringHill Suites Philadelphia Airport/Ridley Park",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.86655,
+"lon": -75.315912,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/700922046",
+"name": "Microtel Inn & Suites by Wyndham Philadelphia Airport Ridley Park",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.869469,
+"lon": -75.318645,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/703377594",
+"name": "Courtyard",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.056191,
+"lon": -75.52954,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/705841382",
+"name": "The Inn at Villanova University",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.050694,
+"lon": -75.348953,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/739161262",
+"name": "Residence Inn Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.895793,
+"lon": -75.236293,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/741683510",
+"name": "Howard Johnson Express Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.81339,
+"lon": -75.069538,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/750211649",
+"name": "Homewood Suites University City",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.954914,
+"lon": -75.205561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/756111489",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.004073,
+"lon": -75.217731,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/760454625",
+"name": "Fairfield Inn & Suites Philadelphia Horsham",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.160674,
+"lon": -75.132788,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/760454628",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.161598,
+"lon": -75.131575,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/760454629",
+"name": "SpringHill Suites Philadelphia Willow Grove",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.161428,
+"lon": -75.131535,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/760454663",
+"name": "Sonesta Simply Suites Philadelphia Willow Grove",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.167158,
+"lon": -75.150186,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/760454679",
+"name": "Extended Stay America - Philadelphia - Horsham - Welsh Rd.",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.160086,
+"lon": -75.143048,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/760454733",
+"name": "Extended Stay America - Philadelphia - Horsham - Dresher Rd.",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.172388,
+"lon": -75.140068,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/776806414",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.762424,
+"lon": -75.046839,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/781601985",
+"name": "Woodstown Tavern and Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.651969,
+"lon": -75.3277,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/787324227",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.950187,
+"lon": -75.13019,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/788088841",
+"name": "Brandywine River Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.873466,
+"lon": -75.590134,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/802713811",
+"name": "SpringHill Suites Philadelphia Valley Forge/King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.104706,
+"lon": -75.410525,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/814451596",
+"name": "Embassy Suites by Hilton Philadelphia Valley Forge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.066705,
+"lon": -75.460807,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/819169047",
+"name": "Relax Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.941387,
+"lon": -74.991322,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/835554885",
+"name": "Element Valley Forge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.08986,
+"lon": -75.408579,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849324927",
+"name": "Tru By Hilton Audubon Valley Forge",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.126671,
+"lon": -75.407814,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849324932",
+"name": "Home2 Suites by Hilton Ridley Park Philadelphia Airport South",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.869873,
+"lon": -75.319346,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849324946",
+"name": "Home2 Suites by Hilton Warminster Horsham",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.195963,
+"lon": -75.07847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/849326135",
+"name": "Home2 Suites by Hilton Glen Mills Chadds Ford",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.879157,
+"lon": -75.54194,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/856459195",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.758772,
+"lon": -75.363084,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/856459196",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.759416,
+"lon": -75.361882,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/856533193",
+"name": "TownePlace Suites Swedesboro Logan Township",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.759483,
+"lon": -75.361132,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/865499285",
+"name": "Hampton Inn & Suites Philadelphia/Media",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.91395,
+"lon": -75.379122,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/888479942",
+"name": "Courtyard Deptford",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.8277,
+"lon": -75.087462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/888479943",
+"name": "Hampton Inn & Suites Deptford",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.828258,
+"lon": -75.08793,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/905642618",
+"name": "Philadelphia Live! Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.909903,
+"lon": -75.164253,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956795646",
+"name": "Best Western",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.02913,
+"lon": -74.817114,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956795647",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.029749,
+"lon": -74.816424,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956795649",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.02764,
+"lon": -74.814467,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/977459474",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.015869,
+"lon": -75.213982,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/988373494",
+"name": "Residence Inn King of Prussia",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.084015,
+"lon": -75.388727,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/988375045",
+"name": "Courtyard",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.159456,
+"lon": -75.473236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/988655771",
+"name": "Sheraton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.033947,
+"lon": -75.581987,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/989796582",
+"name": "Holiday Inn Express Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.860199,
+"lon": -75.301878,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/997806242",
+"name": "Best Western Plus Concordville Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.884719,
+"lon": -75.524208,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1037203396",
+"name": "Courtyard Philadelphia Bensalem",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.115264,
+"lon": -74.962297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1037203404",
+"name": "Inn at Fox Chase",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.119601,
+"lon": -74.958054,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1037203408",
+"name": "Candlewood Suites Bensalem - Philadelphia Area Bensalem - Philadelphia Area",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.12754,
+"lon": -74.968776,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058756464",
+"name": "Courtyard Burlington Mount Holly/Westampton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.033107,
+"lon": -74.8166,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058890556",
+"name": "Days Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.919755,
+"lon": -75.328315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058893529",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.074303,
+"lon": -75.53758,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058906178",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.158916,
+"lon": -75.472599,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058910244",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.973816,
+"lon": -75.342285,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1061423318",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.878274,
+"lon": -75.516776,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1070266946",
+"name": "Lincoln Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.120225,
+"lon": -74.978471,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1070487698",
+"name": "The Temperance House",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.229025,
+"lon": -74.936563,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1092321223",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.682255,
+"lon": -75.469927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1092586718",
+"name": "The Plum Tree Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.669843,
+"lon": -74.973132,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1092589525",
+"name": "Red Roof Inn & Suites Mount Holly - McGuire AFB",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.027299,
+"lon": -74.818853,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1092630362",
+"name": "The Lily Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.080141,
+"lon": -74.859528,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109172403",
+"name": "Holiday Inn Express & Suites Williamstown - Glassboro",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.702322,
+"lon": -75.006688,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109194797",
+"name": "Bellmawr Motor Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.863006,
+"lon": -75.078415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1109203768",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.990079,
+"lon": -75.004785,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1115633991",
+"name": "Whitebriar",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.054013,
+"lon": -74.910284,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1117630258",
+"name": "La Quinta Inn & Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.968104,
+"lon": -74.893203,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1141797056",
+"name": "WoodSpring Suites Philadelphia Northeast",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.084592,
+"lon": -74.969891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1179829035",
+"name": "Hotel West & Main Conshohocken Philadelphia, Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.073321,
+"lon": -75.307248,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1187885470",
+"name": "Royal Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.863428,
+"lon": -75.076583,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1209618665",
+"name": "Courtyard",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.925939,
+"lon": -75.351876,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227755566",
+"name": "Candlewood Suites - Philadelphia - Airport Area",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.848192,
+"lon": -75.357617,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1327079220",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.159514,
+"lon": -75.141735,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1344436575",
+"name": "Homewood Suites by Hilton Philadelphia Plymouth Meeting",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.109364,
+"lon": -75.292393,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1344436576",
+"name": "Extended Stay America - Philadelphia - Plymouth Meeting - West",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.107717,
+"lon": -75.29432,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1363034664",
+"name": "Holiday Inn Hotel & Suites Philadelphia West at Drexel Hill",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.944901,
+"lon": -75.314111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/68826",
+"name": "DoubleTree Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.936437,
+"lon": -74.958789,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/1963107",
+"name": "Homewood Suites by Hilton",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.05268,
+"lon": -75.524786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/4676513",
+"name": "Hotel Monaco Philadelphia, a Kimpton Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.949323,
+"lon": -75.148842,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/4679411",
+"name": "The Inn at the League",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.95006,
+"lon": -75.165259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6172683",
+"name": "Hawthorn Suites",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.888484,
+"lon": -75.230821,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6172728",
+"name": "TownePlace Suites Mt. Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.928172,
+"lon": -74.959789,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6172729",
+"name": "Red Roof Inn Mount Laurel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.930283,
+"lon": -74.962294,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6321669",
+"name": "Courtyard",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.165923,
+"lon": -75.12611,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7075597",
+"name": "Courtyard",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.046237,
+"lon": -75.411561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9683102",
+"name": "Red Roof PLUS+ Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.86802,
+"lon": -75.306163,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9683123",
+"name": "Sheraton Valley Forge Hotel",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.089752,
+"lon": -75.409841,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14060724",
+"name": "Travelodge Essington / Philadelphia Airport",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 39.868873,
+"lon": -75.304314,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14651176",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "philadelphia",
+"lat": 40.130215,
+"lon": -74.969733,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+39.8794023,
+-75.2393954
+],
+[
+39.8752173,
+-75.2412119
+],
+[
+39.876076,
+-75.2390341
+],
+[
+39.8756207,
+-75.247878
+],
+[
+39.87613,
+-75.2484806
+],
+[
+39.881127,
+-75.237612
+],
+[
+39.8801549,
+-75.240367
+],
+[
+39.8733183,
+-75.2518917
+],
+[
+39.8754459,
+-75.2494734
+],
+[
+39.8761172,
+-75.2432084
+],
+[
+39.874647,
+-75.2439522
+],
+[
+39.8741189,
+-75.2471309
+],
+[
+40.2769926,
+-74.8180019
+],
+[
+39.8763907,
+-75.2470832
+],
+[
+39.8779813,
+-75.2377348
+],
+[
+39.8778642,
+-75.2400316
+],
+[
+39.8758501,
+-75.2469868
+],
+[
+39.8781721,
+-75.2406046
+],
+[
+39.8769411,
+-75.2422825
+],
+[
+39.6675889,
+-74.7559466
+],
+[
+39.6749846,
+-75.5978987
+],
+[
+39.7065568,
+-75.0326868
+],
+[
+39.8747242,
+-75.2493937
+],
+[
+39.8760177,
+-75.2479121
+],
+[
+40.0754775,
+-75.0096917
+],
+[
+40.1348853,
+-75.2652836
+],
+[
+39.8784647,
+-75.2413911
+],
+[
+39.8804245,
+-75.2396759
+],
+[
+40.2774821,
+-74.8176828
+],
+[
+39.9897038,
+-75.5790846
+],
+[
+39.8752961,
+-75.2468033
+],
+[
+39.8768324,
+-75.2442606
+],
+[
+39.8770151,
+-75.2436797
+]
+]
+}

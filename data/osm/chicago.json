@@ -1,0 +1,4659 @@
+{
+"city": "chicago",
+"venues": [
+{
+"id": "osm:way/24587933",
+"name": "Soldier Field",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.86247,
+"lon": -87.616724,
+"source": "openstreetmap",
+"ref": "Q1132413"
+},
+{
+"id": "osm:way/33837716",
+"name": "Allstate Arena",
+"type": "stadium",
+"city": "chicago",
+"lat": 42.005277,
+"lon": -87.887772,
+"source": "openstreetmap",
+"ref": "Q1336027"
+},
+{
+"id": "osm:way/42708318",
+"name": "McGaw Memorial Hall",
+"type": "stadium",
+"city": "chicago",
+"lat": 42.066968,
+"lon": -87.692442,
+"source": "openstreetmap",
+"ref": "Q7981834"
+},
+{
+"id": "osm:way/69135226",
+"name": "SeatGeek Stadium",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.764814,
+"lon": -87.806137,
+"source": "openstreetmap",
+"ref": "Q999781"
+},
+{
+"id": "osm:way/202884029",
+"name": "U.S. Steel Yard",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.602942,
+"lon": -87.332397,
+"source": "openstreetmap",
+"ref": "Q7863425"
+},
+{
+"id": "osm:way/205221992",
+"name": "Credit Union 1 Arena",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.874835,
+"lon": -87.656162,
+"source": "openstreetmap",
+"ref": "Q3547208"
+},
+{
+"id": "osm:way/205221993",
+"name": "United Center",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.880679,
+"lon": -87.674183,
+"source": "openstreetmap",
+"ref": "Q639975"
+},
+{
+"id": "osm:way/210395827",
+"name": "Joseph J. Gentile Center",
+"type": "stadium",
+"city": "chicago",
+"lat": 42.000553,
+"lon": -87.659083,
+"source": "openstreetmap",
+"ref": "Q6284225"
+},
+{
+"id": "osm:way/233925183",
+"name": "Ozinga Field",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.637458,
+"lon": -87.731235,
+"source": "openstreetmap",
+"ref": "Q7598178"
+},
+{
+"id": "osm:way/381265570",
+"name": "Wintrust Arena",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.85366,
+"lon": -87.621376,
+"source": "openstreetmap",
+"ref": "Q16991688"
+},
+{
+"id": "osm:way/446047953",
+"name": "Cicero Stadium",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.854294,
+"lon": -87.753819,
+"source": "openstreetmap",
+"ref": "Q132181217"
+},
+{
+"id": "osm:way/569735852",
+"name": "Impact Field",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.978066,
+"lon": -87.871057,
+"source": "openstreetmap",
+"ref": "Q43080782"
+},
+{
+"id": "osm:way/998585955",
+"name": "Knute Rockne Field",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.866836,
+"lon": -87.76328,
+"source": "openstreetmap",
+"ref": "Q139072307"
+},
+{
+"id": "osm:way/1285780677",
+"name": "Rate Field",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.829674,
+"lon": -87.633793,
+"source": "openstreetmap",
+"ref": "Q633613"
+},
+{
+"id": "osm:way/1303357517",
+"name": "Hawthorne Race Course",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.826527,
+"lon": -87.74857,
+"source": "openstreetmap",
+"ref": "Q5685645"
+},
+{
+"id": "osm:relation/17379974",
+"name": "Wrigley Field",
+"type": "stadium",
+"city": "chicago",
+"lat": 41.948167,
+"lon": -87.655557,
+"source": "openstreetmap",
+"ref": "Q1052807"
+},
+{
+"id": "osm:relation/20750438",
+"name": "Ryan Field",
+"type": "stadium",
+"city": "chicago",
+"lat": 42.065419,
+"lon": -87.692283,
+"source": "openstreetmap",
+"ref": "Q3453774"
+},
+{
+"id": "osm:node/424212348",
+"name": "City Suites Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.939769,
+"lon": -87.65288,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/903250106",
+"name": "Majestic Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.947522,
+"lon": -87.644236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1618326381",
+"name": "Club Quarters Central Loop Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.879318,
+"lon": -87.631192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1665788092",
+"name": "The Ritz-Carlton Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.897823,
+"lon": -87.622283,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1666768375",
+"name": "The Royal Sonesta Chicago River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891149,
+"lon": -87.627802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2219227941",
+"name": "Holiday Inn Chicago Mart Plaza",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.888136,
+"lon": -87.637847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2721192348",
+"name": "Courtyard Chicago Downtown/River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.890285,
+"lon": -87.627655,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3572698797",
+"name": "The Langham, Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.888424,
+"lon": -87.627512,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3902668100",
+"name": "Biggest Loser Resort Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.951268,
+"lon": -88.097137,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132511974",
+"name": "Baumhart Lodging at Loyola University Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.897688,
+"lon": -87.627104,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132511975",
+"name": "State and Grand by BridgeStreet",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891005,
+"lon": -87.627753,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132824777",
+"name": "Residence Inn Chicago Downtown/River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.889522,
+"lon": -87.629827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132824778",
+"name": "SpringHill Suites Chicago Downtown/River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.889664,
+"lon": -87.629806,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132824779",
+"name": "Hyatt Place Chicago / River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891187,
+"lon": -87.630917,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132824780",
+"name": "Aloft Chicago City Center",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891466,
+"lon": -87.630823,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132824781",
+"name": "Grand Plaza",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891909,
+"lon": -87.628486,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4132824782",
+"name": "Manilow Suites at The Grand Plaza",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892094,
+"lon": -87.629296,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4222455289",
+"name": "The River Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887658,
+"lon": -87.625559,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4391481386",
+"name": "Ameristar Casino Hotel East Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.652361,
+"lon": -87.435283,
+"source": "openstreetmap",
+"ref": "Q4745796"
+},
+{
+"id": "osm:node/4588287676",
+"name": "The Buckingham Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.87584,
+"lon": -87.632679,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4850707744",
+"name": "Hotel EMC2",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893564,
+"lon": -87.621632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5042202462",
+"name": "Hampton Inn and Suites- Mount Prospect",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.083683,
+"lon": -87.933294,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5616052668",
+"name": "Hampton Inn Chicago West Loop Fulton Market Area",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.883629,
+"lon": -87.643003,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6127045258",
+"name": "Carlton Inn Midway",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.803919,
+"lon": -87.722074,
+"source": "openstreetmap",
+"ref": "Q28219817"
+},
+{
+"id": "osm:node/6154659397",
+"name": "East of the Ryan",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.751524,
+"lon": -87.602044,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7215216538",
+"name": "Inn at Water's Edge",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.843548,
+"lon": -88.068746,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7874601393",
+"name": "Park Hyatt Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.897235,
+"lon": -87.625267,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7874601398",
+"name": "Hampton Inn & Suites Chicago Downtown/Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.895252,
+"lon": -87.622981,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7874601399",
+"name": "Homewood Suites by Hilton Chicago Downtown/Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.895246,
+"lon": -87.623324,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9025067829",
+"name": "Homewood Suites West Loop Fulton Market Area",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.883768,
+"lon": -87.64301,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9025081822",
+"name": "Canopy by Hilton Chicago Central Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.878445,
+"lon": -87.635063,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9025558070",
+"name": "Homewood Suites by Hilton - Chicago Downtown South Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.869179,
+"lon": -87.625308,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9033428106",
+"name": "Hilton Garden Inn Chicago Downtown South Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.869175,
+"lon": -87.625533,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9289177051",
+"name": "Residence Inn Chicago Deerfield",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.156931,
+"lon": -87.840986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9419709851",
+"name": "The Gwen",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.89128,
+"lon": -87.625188,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10659917515",
+"name": "The LaSalle Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.879084,
+"lon": -87.632488,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10659917516",
+"name": "JW Marriott Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.879266,
+"lon": -87.633028,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11782507605",
+"name": "Ewing Annex Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.876263,
+"lon": -87.63091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11949220390",
+"name": "Sonder Greektown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.877401,
+"lon": -87.647511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12332594211",
+"name": "Cambria Hotel Chicago Loop - Theatre District",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.884641,
+"lon": -87.629045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12563653531",
+"name": "DoubleTree Hotel Chicago - Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892812,
+"lon": -87.619958,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12563653532",
+"name": "Hilton Grand Vacations Club Chicago Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892813,
+"lon": -87.619812,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12776738450",
+"name": "The Publishing House Bed & Breakfast",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.883156,
+"lon": -87.655787,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13274989504",
+"name": "The Hotel At Midtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.925764,
+"lon": -87.679569,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13564925669",
+"name": "Tivoli Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.795861,
+"lon": -88.008894,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13902697774",
+"name": "SpringHill Suites Lincolnwood",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.01301,
+"lon": -87.74217,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13902697775",
+"name": "Residence Inn Lincolnwood",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.013143,
+"lon": -87.741973,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14332346261",
+"name": "Fairfield Inn & Suites Chicago Downtown/River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891033,
+"lon": -87.63045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14485642016",
+"name": "Found",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.89281,
+"lon": -87.633916,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/24861094",
+"name": "Holiday Inn & Suites Chicago North Shore (Skokie)",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.012757,
+"lon": -87.760373,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/25885878",
+"name": "Travelodge Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.874244,
+"lon": -87.625504,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/27029245",
+"name": "Red Roof Inn Morton Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.052804,
+"lon": -87.799999,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42288340",
+"name": "Sonesta Chicago O'Hare Airport Rosemont",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.99701,
+"lon": -87.882153,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42292297",
+"name": "Wyndham Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.010345,
+"lon": -87.887349,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42304882",
+"name": "The Westin O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.988867,
+"lon": -87.861354,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42706486",
+"name": "Hilton Orrington/Evanston",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.048972,
+"lon": -87.680727,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/59012231",
+"name": "Chicago Marriott Suites Deerfield",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.162585,
+"lon": -87.877571,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/60007763",
+"name": "Le Méridien Chicago - Oakbrook Center",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.850256,
+"lon": -87.948969,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/60693484",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.846966,
+"lon": -87.966684,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/60710718",
+"name": "Chicago Marriott Oak Brook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.845866,
+"lon": -87.952798,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/64594680",
+"name": "Trump International Hotel & Tower Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.888873,
+"lon": -87.626457,
+"source": "openstreetmap",
+"ref": "Q546221"
+},
+{
+"id": "osm:way/65581377",
+"name": "SpringHill Suites Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.985143,
+"lon": -87.829868,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/73651473",
+"name": "Sonder Plymouth",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.876339,
+"lon": -87.628986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/73685403",
+"name": "The Standard Club",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.877681,
+"lon": -87.629018,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/73717433",
+"name": "Union League Club",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.877871,
+"lon": -87.630023,
+"source": "openstreetmap",
+"ref": "Q7885811"
+},
+{
+"id": "osm:way/73751803",
+"name": "Hilton Garden Inn Chicago Central Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.878431,
+"lon": -87.634891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/74451017",
+"name": "THE MIDLAND HOTEL, Chicago, a Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.879753,
+"lon": -87.633144,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/83317772",
+"name": "Quality Inn O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.947605,
+"lon": -87.884874,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/83324159",
+"name": "Quality Inn O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.946827,
+"lon": -87.884946,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/85382982",
+"name": "Best Western Plus Chicago O'Hare South",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.933206,
+"lon": -87.884382,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/94668339",
+"name": "DoubleTree Arlington Heights",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.043989,
+"lon": -87.985696,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/94668340",
+"name": "Red Roof Inn Chicago - O'Hare Airport/Arlington Heights",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.045322,
+"lon": -87.983735,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/95486966",
+"name": "Swissotel Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887361,
+"lon": -87.619528,
+"source": "openstreetmap",
+"ref": "Q21609099"
+},
+{
+"id": "osm:way/106302103",
+"name": "Howard Johnson Elk Grove Village Hotel & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.020572,
+"lon": -87.957222,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/106412250",
+"name": "Holiday Inn Express Chicago NW - Arlington Heights",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.046929,
+"lon": -87.981986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111524897",
+"name": "Comfort Inn & Suites Arlington Heights - Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.046752,
+"lon": -87.983431,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111524915",
+"name": "Suburban Studios Arlington Heights - Elk Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.046296,
+"lon": -87.983441,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/112334056",
+"name": "Holiday Inn Express & Suites Prospect Heights",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.106167,
+"lon": -87.889128,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/114689741",
+"name": "Best Western O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.999174,
+"lon": -87.886077,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/115541493",
+"name": "Hyatt Place Chicago/O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.00256,
+"lon": -87.885504,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/124865461",
+"name": "Staypineapple, An Iconic Hotel, The Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.883042,
+"lon": -87.628233,
+"source": "openstreetmap",
+"ref": "Q786387"
+},
+{
+"id": "osm:way/126982632",
+"name": "University Club of Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.881005,
+"lon": -87.624969,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/128570950",
+"name": "Best Western Des Plaines",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.030636,
+"lon": -87.893642,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/130359021",
+"name": "Hyatt Lisle",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.806924,
+"lon": -88.078786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/143773461",
+"name": "The Drake Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.900421,
+"lon": -87.623419,
+"source": "openstreetmap",
+"ref": "Q5305603"
+},
+{
+"id": "osm:way/144015975",
+"name": "The Whitehall Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.898961,
+"lon": -87.625737,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144015980",
+"name": "Selina Hotel Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.898576,
+"lon": -87.625615,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144016002",
+"name": "Sofitel Chicago Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.898683,
+"lon": -87.627317,
+"source": "openstreetmap",
+"ref": "Q7553765"
+},
+{
+"id": "osm:way/144018856",
+"name": "Hilton Chicago/Magnificent Mile Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899652,
+"lon": -87.622173,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144018863",
+"name": "Millennium Knickerbocker Hotel Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899789,
+"lon": -87.622727,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144020993",
+"name": "The Walton Residence",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.900235,
+"lon": -87.625187,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144124765",
+"name": "The Talbott Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899394,
+"lon": -87.627484,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144151965",
+"name": "Raffaello Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899005,
+"lon": -87.621604,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144151976",
+"name": "Sonesta ES Chicago Downtown Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899801,
+"lon": -87.621392,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144697853",
+"name": "Fairmont Hotel Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886094,
+"lon": -87.621153,
+"source": "openstreetmap",
+"ref": "Q27970771"
+},
+{
+"id": "osm:way/144827583",
+"name": "Holiday Inn Chicago North-Evanston",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.044417,
+"lon": -87.681519,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144827682",
+"name": "Graduate by Hilton Evanston",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.046481,
+"lon": -87.677047,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144846552",
+"name": "Renaissance Chicago Downtown Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886296,
+"lon": -87.628489,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/144846553",
+"name": "The Wit Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886061,
+"lon": -87.627622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147077307",
+"name": "Congress Plaza Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.875075,
+"lon": -87.624836,
+"source": "openstreetmap",
+"ref": "Q5160816"
+},
+{
+"id": "osm:way/147077312",
+"name": "The Blackstone, Autograph Collection",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.873357,
+"lon": -87.624791,
+"source": "openstreetmap",
+"ref": "Q2905596"
+},
+{
+"id": "osm:way/147095673",
+"name": "La Quinta Inn & Suites by Wyndham Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.881574,
+"lon": -87.634992,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147096407",
+"name": "Residence Inn Chicago Downtown/Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.881686,
+"lon": -87.631951,
+"source": "openstreetmap",
+"ref": "Q7339772"
+},
+{
+"id": "osm:way/147217807",
+"name": "Best Western Grant Park Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.869103,
+"lon": -87.62469,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147397545",
+"name": "Sports Illustrated",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886064,
+"lon": -87.626029,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147397556",
+"name": "Hyatt Place Chicago/Downtown - The Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.88273,
+"lon": -87.635656,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147399561",
+"name": "The Royal Sonesta Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887386,
+"lon": -87.625674,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147399564",
+"name": "Club Quarters Hotel, Wacker at Michigan",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887616,
+"lon": -87.625442,
+"source": "openstreetmap",
+"ref": "Q3117510"
+},
+{
+"id": "osm:way/147399570",
+"name": "Hampton Inn Chicago Downtown/North Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887046,
+"lon": -87.625446,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147476152",
+"name": "Chicago Athletic Association Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.88167,
+"lon": -87.624981,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147486325",
+"name": "Hyatt Centric The Loop Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.880911,
+"lon": -87.631172,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/147486327",
+"name": "The Kimpton Gray Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.88089,
+"lon": -87.631763,
+"source": "openstreetmap",
+"ref": "Q7013714"
+},
+{
+"id": "osm:way/147489619",
+"name": "The Palmer House Hilton",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.880335,
+"lon": -87.626952,
+"source": "openstreetmap",
+"ref": "Q7755965"
+},
+{
+"id": "osm:way/148164105",
+"name": "Silversmith Hotel Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.881652,
+"lon": -87.626655,
+"source": "openstreetmap",
+"ref": "Q7516777"
+},
+{
+"id": "osm:way/148517224",
+"name": "Wyndham Blake Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.875174,
+"lon": -87.629496,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/148544831",
+"name": "Pendry Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886526,
+"lon": -87.625008,
+"source": "openstreetmap",
+"ref": "Q1925179"
+},
+{
+"id": "osm:way/148544835",
+"name": "L7 Chicago by Lotte",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886532,
+"lon": -87.626008,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/148554645",
+"name": "The Westin Michigan Avenue Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899488,
+"lon": -87.623235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/148554646",
+"name": "DeWitt Place",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899502,
+"lon": -87.620402,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/148910676",
+"name": "Crowne Plaza Chicago West Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.8808,
+"lon": -87.646851,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/149730616",
+"name": "Holiday Inn Chicago-Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.874873,
+"lon": -87.639959,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/150184506",
+"name": "Le Méridien Essex",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.871702,
+"lon": -87.624752,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/151989535",
+"name": "The Wade",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893863,
+"lon": -87.615592,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153291624",
+"name": "Kinzie Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.889489,
+"lon": -87.628909,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153291636",
+"name": "Hampton Inn & Suites Chicago - Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.890619,
+"lon": -87.629198,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153320979",
+"name": "The Westin Chicago River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.888169,
+"lon": -87.630045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153735900",
+"name": "InterContinental Chicago Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891349,
+"lon": -87.623546,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/153966966",
+"name": "The Peninsula Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.896212,
+"lon": -87.624976,
+"source": "openstreetmap",
+"ref": "Q7756547"
+},
+{
+"id": "osm:way/153966972",
+"name": "Four Seasons Hotel Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899605,
+"lon": -87.625037,
+"source": "openstreetmap",
+"ref": "Q5475499"
+},
+{
+"id": "osm:way/153966977",
+"name": "Waldorf Astoria Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.899692,
+"lon": -87.627616,
+"source": "openstreetmap",
+"ref": "Q1140508"
+},
+{
+"id": "osm:way/158492627",
+"name": "Doubletree Hotel Chicago - North Shore Conference Center",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.0544,
+"lon": -87.745271,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/158621265",
+"name": "Embassy Suites by Hilton Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892872,
+"lon": -87.628576,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/158621282",
+"name": "The RIVVY, Chicago Downtown, a Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893058,
+"lon": -87.625794,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/159798680",
+"name": "Hotel Audrey",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.896022,
+"lon": -87.622794,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/159959828",
+"name": "Warwick Allerton Hotel Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.895205,
+"lon": -87.623762,
+"source": "openstreetmap",
+"ref": "Q2837946"
+},
+{
+"id": "osm:way/160085342",
+"name": "Hilton Garden Inn Chicago/Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.774149,
+"lon": -87.746419,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/160085343",
+"name": "Marriott Chicago Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.773952,
+"lon": -87.744678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/160088085",
+"name": "Hampton Inn & Suites Chicago Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.773791,
+"lon": -87.742832,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/160088088",
+"name": "Fairfield Inn & Suites Chicago Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.7723,
+"lon": -87.74369,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/160088093",
+"name": "Holiday Inn Express Chicago Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.774383,
+"lon": -87.743049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/160089848",
+"name": "Sleep Inn Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.771709,
+"lon": -87.742723,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/162238953",
+"name": "Holiday Inn LXG Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.758836,
+"lon": -87.741023,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/163500121",
+"name": "Hilton Chicago O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.977426,
+"lon": -87.904205,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/163887177",
+"name": "Fullerton Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.924195,
+"lon": -87.725118,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/167694388",
+"name": "Hilton Garden Inn Chicago North Shore/Evanston",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.05069,
+"lon": -87.685208,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/173328328",
+"name": "Embassy Suites by Hilton Chicago Downtown Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891414,
+"lon": -87.619666,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/176886455",
+"name": "Northbrook Sheraton",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.108284,
+"lon": -87.807277,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/188171430",
+"name": "Sheraton Grand Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.889153,
+"lon": -87.619482,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/190496958",
+"name": "Indian Lakes Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.952034,
+"lon": -88.098481,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/193610060",
+"name": "Extended Stay America - Chicago - Rolling Meadows",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.05185,
+"lon": -88.010406,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/196030753",
+"name": "Hilton Chicago / Oak Brook Hills Resort & Conference Center",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.821305,
+"lon": -87.972247,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/196727331",
+"name": "The Westin Chicago Lombard",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.842856,
+"lon": -88.002101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/199385976",
+"name": "Sleep Inn Oakbrook Terrace - Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.848114,
+"lon": -87.97425,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/199387124",
+"name": "Chicago Marriott Suites Downers Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.82914,
+"lon": -88.024589,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/199901579",
+"name": "Hotel Lincoln",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.915295,
+"lon": -87.634503,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/200338960",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.832527,
+"lon": -88.024668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/207004962",
+"name": "Renaissance Chicago O'Hare Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.983188,
+"lon": -87.840879,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/207264684",
+"name": "Holiday Inn Chicago O'Hare Area",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.98185,
+"lon": -87.83565,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/209809926",
+"name": "The Neighborhood Hotel - Little Italy",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.869083,
+"lon": -87.66281,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/209810799",
+"name": "Courtyard by Marriott Chicago at Medical District / UIC",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.873764,
+"lon": -87.665927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/209825217",
+"name": "Hyatt House Chicago - Medical / University District",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.87385,
+"lon": -87.671987,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/209828881",
+"name": "Hotel Chicago West Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.877951,
+"lon": -87.667786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210326636",
+"name": "The Willows",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.933865,
+"lon": -87.643567,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210326714",
+"name": "Hotel Versey",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.933056,
+"lon": -87.645493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210329540",
+"name": "Best Western Plus Hawthorne Terrace",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.94413,
+"lon": -87.645966,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210382364",
+"name": "Aragon Arms Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.972135,
+"lon": -87.655908,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210382414",
+"name": "Northmere Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.972847,
+"lon": -87.655926,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210537356",
+"name": "Wyndham Chicago McCormick Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.845178,
+"lon": -87.627527,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210542047",
+"name": "Hotel BnB",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.865226,
+"lon": -87.624345,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210671541",
+"name": "The Allegro Royal Sonesta Hotel Chicago Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.884178,
+"lon": -87.6333,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210671685",
+"name": "Arlo Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.885131,
+"lon": -87.624978,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679074",
+"name": "Ambassador Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.90605,
+"lon": -87.628316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679086",
+"name": "Inn of Chicago Magnificent Mile, an Ascend Collection hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892798,
+"lon": -87.623028,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679087",
+"name": "Best Western River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892174,
+"lon": -87.631986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679106",
+"name": "Omni Chicago Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.894724,
+"lon": -87.62493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679107",
+"name": "Claridge House Chicago, Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.90521,
+"lon": -87.630446,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679112",
+"name": "Courtyard Chicago Downtown/Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893118,
+"lon": -87.623101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679115",
+"name": "Eurostars Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.894316,
+"lon": -87.62843,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679148",
+"name": "AC Hotel Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893613,
+"lon": -87.626114,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679156",
+"name": "Hilton Garden Inn Chicago Downtown/Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892073,
+"lon": -87.627764,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679194",
+"name": "Residence Inn Chicago Downtown Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893825,
+"lon": -87.625051,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679403",
+"name": "Marshall Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.904845,
+"lon": -87.633427,
+"source": "openstreetmap",
+"ref": "Q55622277"
+},
+{
+"id": "osm:way/210679598",
+"name": "ACME Hotel Company",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.89224,
+"lon": -87.627499,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679635",
+"name": "Elms Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.90343,
+"lon": -87.627957,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679699",
+"name": "Fairfield Inn & Suites Chicago Downtown/Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.89365,
+"lon": -87.621931,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679751",
+"name": "Aloft Chicago - Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.89312,
+"lon": -87.621131,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210679827",
+"name": "The Chicago Hotel Collection River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.898572,
+"lon": -87.636415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680071",
+"name": "Chicago Marriott Downtown Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892129,
+"lon": -87.62487,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680171",
+"name": "Holiday Inn Express Chicago - Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.89376,
+"lon": -87.627096,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680513",
+"name": "The Godfrey Hotel Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.894578,
+"lon": -87.632142,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680518",
+"name": "Thompson Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.901358,
+"lon": -87.627492,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680537",
+"name": "Freehand Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.892249,
+"lon": -87.627306,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680547",
+"name": "Hotel Felix",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.894638,
+"lon": -87.631549,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680554",
+"name": "Hyatt Centric Chicago Magnificent Mile",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893777,
+"lon": -87.622241,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/210680698",
+"name": "Ivy Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893115,
+"lon": -87.621395,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/211224176",
+"name": "Sophy Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.799249,
+"lon": -87.591423,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/219799624",
+"name": "Aloft Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.977275,
+"lon": -87.867152,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/224782017",
+"name": "Hilton Garden Inn Oakbrook Terrace",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.860191,
+"lon": -87.951376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/227541479",
+"name": "Hilton Chicago/Oak Brook Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.859544,
+"lon": -87.954012,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/227605119",
+"name": "The St. Clair Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893603,
+"lon": -87.622959,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/227718573",
+"name": "Extended Stay America - Chicago Midway",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.757714,
+"lon": -87.745743,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/228153475",
+"name": "Best Western Inn & Suites - Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.742982,
+"lon": -87.741822,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229737263",
+"name": "Hampton Inn & Suites Chicago North Shore/Skokie",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.061675,
+"lon": -87.756305,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229737265",
+"name": "Extended Stay America - Chicago - Skokie",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.061135,
+"lon": -87.757081,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/230896851",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.866271,
+"lon": -87.883201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/235350496",
+"name": "Four Points by Sheraton Chicago O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.955454,
+"lon": -87.882652,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/235920251",
+"name": "Hyatt Regency Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887492,
+"lon": -87.622234,
+"source": "openstreetmap",
+"ref": "Q5952876"
+},
+{
+"id": "osm:way/242570390",
+"name": "Hyatt House Chicago/Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.047007,
+"lon": -88.049106,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/242570392",
+"name": "Comfort Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.040811,
+"lon": -88.052335,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/242570394",
+"name": "Hawthorn Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.041521,
+"lon": -88.049213,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/242570396",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.047931,
+"lon": -88.049301,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/242674756",
+"name": "Hilton Garden Inn Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.042693,
+"lon": -88.051216,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/242675024",
+"name": "DoubleTree by Hilton Hotel Chicago - Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.044407,
+"lon": -88.050943,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/252705909",
+"name": "Best Western Schaumburg – O’Hare NW",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.038972,
+"lon": -88.03729,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/252709451",
+"name": "Loews Chicago O'Hare Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.974187,
+"lon": -87.86334,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/254649075",
+"name": "DoubleTree by Hilton Hotel Chicago O'Hare Airport - Rosemont",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.978314,
+"lon": -87.863328,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/274197474",
+"name": "Quality Inn Schaumburg - Chicago near the Mall",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.039783,
+"lon": -88.036525,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283204949",
+"name": "Sheraton Suites Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.997261,
+"lon": -87.88345,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283845509",
+"name": "Crowne Plaza",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.860352,
+"lon": -88.028245,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/283845958",
+"name": "Best Western Chicago - Downers Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.832584,
+"lon": -88.02696,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284531945",
+"name": "Hyatt Rosemont",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.99539,
+"lon": -87.862259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/291663770",
+"name": "Courtyard Chicago Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.773053,
+"lon": -87.743679,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/296053476",
+"name": "The Champagne Lodge and Luxury Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.738076,
+"lon": -87.949741,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/305717626",
+"name": "Hilton Garden Inn Chicago / North Loop",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887045,
+"lon": -87.625619,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/307245633",
+"name": "Argonne Guest House (460)",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.708714,
+"lon": -87.985326,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/308589753",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.718202,
+"lon": -88.001878,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/313782023",
+"name": "Marriott Marquis",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.853678,
+"lon": -87.620226,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/318031332",
+"name": "Hampton Inn & Suites - Addison",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.94756,
+"lon": -88.029696,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/318327028",
+"name": "EVEN Hotels",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.554316,
+"lon": -87.790682,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/326025595",
+"name": "Hyatt Lodge Oak Brook Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.836351,
+"lon": -87.947327,
+"source": "openstreetmap",
+"ref": "Q111394053"
+},
+{
+"id": "osm:way/328050992",
+"name": "Chicago Marriott Southwest at Burr Ridge",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.756005,
+"lon": -87.909548,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/329404488",
+"name": "Hampton Inn Chicago-O'Hare International Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.949879,
+"lon": -87.885049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/330309811",
+"name": "Loews Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.889864,
+"lon": -87.619093,
+"source": "openstreetmap",
+"ref": "Q27975185"
+},
+{
+"id": "osm:way/330535225",
+"name": "London House Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887755,
+"lon": -87.625305,
+"source": "openstreetmap",
+"ref": "Q7748047"
+},
+{
+"id": "osm:way/330745993",
+"name": "Hyatt Place Chicago-South/University Medical Center",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.80015,
+"lon": -87.58861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/334309198",
+"name": "The Guesthouse Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.970952,
+"lon": -87.668085,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/337517716",
+"name": "The Hoxton, Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.88589,
+"lon": -87.649137,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/338562315",
+"name": "Residence Inn Chicago Wilmette",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.065344,
+"lon": -87.756486,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340524015",
+"name": "Best Western Plus Westmont",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.812898,
+"lon": -87.948711,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/344133847",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.110516,
+"lon": -87.912006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/344336476",
+"name": "Renaissance Chicago Glenview Suites Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.079638,
+"lon": -87.865284,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/352332497",
+"name": "Aloft",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.714151,
+"lon": -88.038698,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/353082064",
+"name": "The Westin Chicago Northwest",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.987082,
+"lon": -88.018999,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/364723788",
+"name": "DoubleTree Suites by Hilton Hotel & Conference Center Chicago – Downers Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.830601,
+"lon": -88.034891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/369023084",
+"name": "Renaissance Schaumburg Convention Center Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.060733,
+"lon": -88.040381,
+"source": "openstreetmap",
+"ref": "Q7431003"
+},
+{
+"id": "osm:way/372342581",
+"name": "Hilton Garden Inn Chicago O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.000948,
+"lon": -87.86467,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/372342583",
+"name": "Courtyard Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.999928,
+"lon": -87.865027,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/372353159",
+"name": "Esplanade Lakes by DoubleTree",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.823234,
+"lon": -88.032244,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/372353163",
+"name": "Esplanade Lakes by DoubleTree",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.822694,
+"lon": -88.032454,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/372543096",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.843897,
+"lon": -87.996084,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/372649498",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.830301,
+"lon": -88.026716,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/372924551",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.83312,
+"lon": -88.015483,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/372924552",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.833808,
+"lon": -88.015467,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/376477337",
+"name": "Embassy Suites by Hilton Chicago North Shore Deerfield",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.150509,
+"lon": -87.86467,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/377555549",
+"name": "Extended Stay America - Chicago - Itasca",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.985943,
+"lon": -88.03037,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/385218130",
+"name": "Embassy Suites by Hilton Chicago O'Hare Rosemont",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.979113,
+"lon": -87.863214,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/385218133",
+"name": "Hilton Rosemont/Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.97992,
+"lon": -87.863426,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391114754",
+"name": "InTown Suites Extended Stay Chicago IL - Elk Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.010371,
+"lon": -87.94302,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391118423",
+"name": "Wyndham Garden Elk Grove Village/O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.012839,
+"lon": -87.941302,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/401244510",
+"name": "Hotel Riu Plaza Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.893594,
+"lon": -87.623284,
+"source": "openstreetmap",
+"ref": "Q136366697"
+},
+{
+"id": "osm:way/403509277",
+"name": "Sonesta Simply Suites Chicago O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.952245,
+"lon": -87.88457,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406358192",
+"name": "Hyatt Place Itasca",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.987063,
+"lon": -88.005239,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406529017",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.931937,
+"lon": -87.92518,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406693858",
+"name": "Extended Stay America - Chicago - O'Hare, IL",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.008821,
+"lon": -87.89343,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406693859",
+"name": "Extended Stay America - Chicago - O'Hare - Allstate Arena, IL",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.007953,
+"lon": -87.893192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406995072",
+"name": "Four Points by Sheraton Mount Prospect O’Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.025199,
+"lon": -87.94149,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407983114",
+"name": "Hyatt House Chicago West Loop-Fulton Market",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.883267,
+"lon": -87.655235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/409756827",
+"name": "Comfort Inn Convention Center-Chicago O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.009623,
+"lon": -87.87071,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413034707",
+"name": "Hilton Chicago/Northbrook",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.101619,
+"lon": -87.882045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414727403",
+"name": "Chicago Marriott Suites O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.988382,
+"lon": -87.858953,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/416148879",
+"name": "Days Inn Calumet Park",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.661012,
+"lon": -87.661429,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/416148882",
+"name": "Plaza Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.661781,
+"lon": -87.661816,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424621447",
+"name": "Hotel Zachary",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.947745,
+"lon": -87.657333,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425265050",
+"name": "Holiday Inn Chicago - Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.772232,
+"lon": -87.74526,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425265053",
+"name": "Residence Inn Chicago Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.7715,
+"lon": -87.7462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425265082",
+"name": "Hyatt Place Chicago/Midway Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.772588,
+"lon": -87.746965,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439634496",
+"name": "The Flats at Loyola Station",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.00059,
+"lon": -87.661581,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442114134",
+"name": "Extended Stay America Lisle",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.807292,
+"lon": -88.056591,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/445817830",
+"name": "Viceroy Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.902396,
+"lon": -87.628916,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/448253998",
+"name": "Best Western Hammond",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.568985,
+"lon": -87.436877,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/484971216",
+"name": "Springhill Suites by Marriott Chicago Elmhurst/Oakbrook Area",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.917504,
+"lon": -87.952056,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/495981089",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.008231,
+"lon": -87.893353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/500979532",
+"name": "Home2 Suites Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.047963,
+"lon": -88.047977,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/508746580",
+"name": "Nobu Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.884744,
+"lon": -87.649453,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/508763656",
+"name": "Jaslin Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.852594,
+"lon": -87.634342,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/531702526",
+"name": "Home2 Suites by Hilton Chicago River North",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.895065,
+"lon": -87.631567,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/537565377",
+"name": "Hampton Inn & Suites Munster",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.550746,
+"lon": -87.510621,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/537565379",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.549897,
+"lon": -87.512201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/541367512",
+"name": "Moxy Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891847,
+"lon": -87.632982,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/544009134",
+"name": "Best Western",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.87191,
+"lon": -87.893572,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/544009136",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.8735,
+"lon": -87.895487,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548426008",
+"name": "Wingate Tinley Park",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.556132,
+"lon": -87.795315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548426018",
+"name": "Hampton Inn & Suites Tinley Park",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.555594,
+"lon": -87.794746,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548426024",
+"name": "Fairfield Inn & Suites Tinley Park",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.55509,
+"lon": -87.794813,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548426036",
+"name": "La Quinta Inn Tinley Park",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.557155,
+"lon": -87.793952,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548426048",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.556156,
+"lon": -87.797621,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548426053",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.556299,
+"lon": -87.796756,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/548475520",
+"name": "Baymont by Wyndham Chicago/Alsip",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.658786,
+"lon": -87.737881,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/556873603",
+"name": "Delta Hotels by Marriott Chicago Willowbrook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.747293,
+"lon": -87.942861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/556877235",
+"name": "Red Roof Plus+ Chicago - Willowbrook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.751609,
+"lon": -87.943445,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/557148879",
+"name": "La Quinta Inn Chicago Willowbrook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.744563,
+"lon": -87.94334,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/561284192",
+"name": "Hilton Garden Inn, Hampton Inn, & Home2 Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.85258,
+"lon": -87.623031,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/566001456",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.83803,
+"lon": -87.999401,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/566815519",
+"name": "WoodSpring Suites Chicago Darien",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.733848,
+"lon": -87.967802,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/585172219",
+"name": "Hyatt Place Chicago / Wicker Park",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.910398,
+"lon": -87.667308,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/585745411",
+"name": "SpringHill Suites Chicago Southwest at Burr Ridge/Hinsdale",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.762021,
+"lon": -87.918121,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/595959080",
+"name": "Hampton Inn & Suites Chicago Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.044885,
+"lon": -88.042179,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/595960185",
+"name": "Hyatt Place Chicago/Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.054055,
+"lon": -88.031988,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/602390529",
+"name": "SpringHill Suites Munster",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.537723,
+"lon": -87.508091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/606134012",
+"name": "Chicago Club Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.811835,
+"lon": -87.952003,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/606134033",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.817031,
+"lon": -87.954409,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/620105081",
+"name": "Residence Inn Oak Brook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.845991,
+"lon": -87.942558,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/631021641",
+"name": "Staybridge Suites Chicago - Glenview",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.104509,
+"lon": -87.820625,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/642676078",
+"name": "SpringHill Suites Chicago Schaumburg/Woodfield Mall",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.056708,
+"lon": -88.041608,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/642676079",
+"name": "Residence Inn Chicago Schaumburg/Woodfield Mall",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.057008,
+"lon": -88.04006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/666397159",
+"name": "Oak Lawn Hilton",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.722663,
+"lon": -87.73965,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/667075861",
+"name": "Essence Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.626522,
+"lon": -87.852644,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/676674477",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.838777,
+"lon": -87.996736,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/681892331",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.758716,
+"lon": -87.918328,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/682462678",
+"name": "The Rose Hotel Chicago O’Hare, Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.974244,
+"lon": -87.870617,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/686325218",
+"name": "The Marquee at Block 37",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.884268,
+"lon": -87.628779,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/686333247",
+"name": "Homewood Suites by Hilton Chicago Downtown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891895,
+"lon": -87.626246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/706404725",
+"name": "Ovaltine Court",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886867,
+"lon": -87.967853,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/706408564",
+"name": "Holiday Inn Express & Suites Bensenville - O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.931705,
+"lon": -87.924582,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/731167841",
+"name": "citizenM Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.887079,
+"lon": -87.625022,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/740779129",
+"name": "Holiday Inn Express & Suites Chicago O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.999296,
+"lon": -87.882796,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/769452753",
+"name": "Hyatt Regency McCormick Place",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.851966,
+"lon": -87.617902,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/777307794",
+"name": "Woodsprings Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.552499,
+"lon": -87.797858,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/783488240",
+"name": "Hampton Inn Chicago North-Loyola Station",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.002242,
+"lon": -87.661234,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/787864779",
+"name": "Fairfield Inn & Suites Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.010839,
+"lon": -87.887221,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/794698684",
+"name": "Hampton Inn & Suites Rosemont Chicago O’Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.992724,
+"lon": -87.862179,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/799010655",
+"name": "Baymont Glenview",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.08598,
+"lon": -87.867409,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/799010657",
+"name": "Best Western Glenview -Chicagoland Inn and Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.087997,
+"lon": -87.868107,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/860807638",
+"name": "The Study at the University of Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.785606,
+"lon": -87.59508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/897843372",
+"name": "SpringHill Suites Chicago Chinatown",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.849717,
+"lon": -87.631505,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/906368640",
+"name": "The Westin Chicago North Shore",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.150491,
+"lon": -87.911384,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/919353886",
+"name": "Hyatt House Oak Brook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.848519,
+"lon": -87.92539,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/920191154",
+"name": "Hampton Inn & Suites Bridgeview Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.766231,
+"lon": -87.803392,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/946515711",
+"name": "Hyatt Regency Deerfield",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.153947,
+"lon": -87.870656,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956287375",
+"name": "Days Inn and Suites by Wyndham Hammond, IN",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.641884,
+"lon": -87.509285,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956484260",
+"name": "Wyndham Garden Schaumburg Chicago Northwest",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.063749,
+"lon": -88.036181,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956484871",
+"name": "Baymont Chicago/Calumet City",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.621871,
+"lon": -87.57646,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956485097",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.583575,
+"lon": -87.637309,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956485890",
+"name": "Travelodge Lansing IL",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.58109,
+"lon": -87.55468,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/968956921",
+"name": "Holiday Inn Express & Suites Chicago North Shore - Niles",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.013138,
+"lon": -87.801669,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/972441297",
+"name": "Courtyard Chicago Southeast/Hammond",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.573023,
+"lon": -87.464712,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/972443066",
+"name": "Residence Inn Chicago Southeast/Hammond",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.572435,
+"lon": -87.463897,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/972443622",
+"name": "Fairfield Inn & Suites Chicago Southeast/Hammond",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.573178,
+"lon": -87.465512,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/976572465",
+"name": "Chicago Marriott Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.029885,
+"lon": -88.032803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1000064855",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.595016,
+"lon": -87.850851,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024507319",
+"name": "Baymont By Wyndham Addison IL",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.927923,
+"lon": -87.972678,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024509024",
+"name": "Hilton Garden Inn Addison",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.936403,
+"lon": -88.039137,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024765359",
+"name": "Crowne Plaza Chicago SW - Burr Ridge",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.753453,
+"lon": -87.921538,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024766741",
+"name": "Extended Stay America - Chicago - Burr Ridge",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.754073,
+"lon": -87.917415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024768890",
+"name": "Staybridge Suites Chicago-Oakbrook Terrace",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.849325,
+"lon": -87.981458,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038567324",
+"name": "Comfort Suites Oakbrook Terrace",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.86031,
+"lon": -87.969593,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038584497",
+"name": "DoubleTree Chicago Oak Brook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.852866,
+"lon": -87.947148,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038586197",
+"name": "TownePlace Suites Chicago Lombard",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.84549,
+"lon": -88.004984,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038586582",
+"name": "SureStay Plus Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.846369,
+"lon": -88.009658,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038587086",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.903507,
+"lon": -88.034878,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038587256",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.846545,
+"lon": -88.008983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038587960",
+"name": "Comfort Suites Lombard",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.905306,
+"lon": -88.031101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038592872",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.927482,
+"lon": -87.95832,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038594582",
+"name": "Courtyard Elmhurst",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.908622,
+"lon": -87.966108,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1038595844",
+"name": "Clarion Inn Elmhurst",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.869948,
+"lon": -87.956789,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1043291804",
+"name": "Chicago Lake Shore Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.805782,
+"lon": -87.585446,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1052896219",
+"name": "Courtyard Chicago Schaumburg/Woodfield Mall",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.045893,
+"lon": -88.047689,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1055483224",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.777738,
+"lon": -87.872991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1055483225",
+"name": "Holiday Inn Countryside",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.777833,
+"lon": -87.872215,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1056343841",
+"name": "Four Points by Sheraton Chicago Westchester/Oak Brook",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.847117,
+"lon": -87.908378,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1057081908",
+"name": "Holiday Inn Express & Suites Chicago-Deerfield/Lincolnshire",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.154147,
+"lon": -87.890934,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1057531899",
+"name": "Comfort Suites Lansing",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.582075,
+"lon": -87.563132,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1061825436",
+"name": "avid hotel Chicago O’hare – Des Plaines",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.009264,
+"lon": -87.884411,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1086709703",
+"name": "Quality Inn & Suites Orland Park",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.602596,
+"lon": -87.834311,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1098655256",
+"name": "Hotel Chicago Downtown, Autograph Collection",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.888673,
+"lon": -87.628849,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1099624737",
+"name": "La Quinta Inn & Suites Rosemont/O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.002788,
+"lon": -87.886427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1106882562",
+"name": "Hyatt House Chicago/Evanston",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.045516,
+"lon": -87.67947,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1160942314",
+"name": "Hampton Inn & Suites Chicago Medical District UIC",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.87281,
+"lon": -87.678151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1163436526",
+"name": "Quality Inn & Suites Hammond",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.56884,
+"lon": -87.435151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1167881697",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.557137,
+"lon": -87.796788,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1175853247",
+"name": "Hampton Majestic Chicago Theatre District",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.880909,
+"lon": -87.628578,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1176482824",
+"name": "Cambria Chicago Loop - Theatre District",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.884676,
+"lon": -87.628862,
+"source": "openstreetmap",
+"ref": "Q111394091"
+},
+{
+"id": "osm:way/1198439195",
+"name": "Holiday Inn Express & Suites Hammond",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.571759,
+"lon": -87.457988,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1198439355",
+"name": "Hampton Inn & Suites Hammond",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.570895,
+"lon": -87.459268,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1198439836",
+"name": "Pioneer Motel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.575725,
+"lon": -87.560269,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1198517322",
+"name": "Best Western Chicago Southland",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.588967,
+"lon": -87.722841,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1198816168",
+"name": "Bridgeview Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.709647,
+"lon": -87.798966,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1206059946",
+"name": "Comfort Inn Hammond I-94",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.572708,
+"lon": -87.476608,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1220637156",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.146925,
+"lon": -87.833551,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1225587695",
+"name": "Best Western Plus South Holland/Chicago Southland",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.580259,
+"lon": -87.633637,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1225588208",
+"name": "Holiday Inn Express & Suites Chicago South Lansing",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.582306,
+"lon": -87.560946,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1225592477",
+"name": "Ramada Hammond Hotel & Conference Center",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.638147,
+"lon": -87.507462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226917956",
+"name": "Fairfield Inn & Suites Chicago Schaumburg",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.041709,
+"lon": -88.050985,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226918180",
+"name": "Eaglewood Resort & Spa",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.958246,
+"lon": -88.03905,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226918281",
+"name": "Sonesta ES Suites Chicago - Lombard",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.846602,
+"lon": -88.010982,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226918349",
+"name": "The Drake Oak Brook, Autograph Collection",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.84511,
+"lon": -87.927446,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226935344",
+"name": "Holiday Inn Express Rolling Mdws-Schaumburg Area",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.059698,
+"lon": -88.023173,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1226941290",
+"name": "Renaissance North Shore",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.135449,
+"lon": -87.788439,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1241748794",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.993784,
+"lon": -88.029767,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1244904787",
+"name": "Comfort Suites Chicago O'Hare Airport",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.955557,
+"lon": -87.860015,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1246262938",
+"name": "Quality Inn & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.583254,
+"lon": -87.638074,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1272640888",
+"name": "Sonesta Simply Suites Lansing",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.581786,
+"lon": -87.555917,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1283797996",
+"name": "JC Miami Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.69895,
+"lon": -87.79825,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1301674288",
+"name": "Chicago Hilton & Towers",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.872508,
+"lon": -87.625117,
+"source": "openstreetmap",
+"ref": "Q2099561"
+},
+{
+"id": "osm:way/1303335049",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.028263,
+"lon": -88.032639,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1306911819",
+"name": "Staybridge Suites Chicago O'Hare - Rosemont",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.999654,
+"lon": -87.885591,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1336660659",
+"name": "Sheraton Suites Chicago Elk Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.037337,
+"lon": -87.981454,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1339650488",
+"name": "Holiday Inn Express Crestwood",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.649754,
+"lon": -87.739065,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1339650506",
+"name": "DoubleTree by Hilton Hotel Chicago - Alsip",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.663478,
+"lon": -87.744423,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1349338802",
+"name": "Travelodge Chicago - South Holland",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.580684,
+"lon": -87.634996,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1349338803",
+"name": "La Quinta Inn & Suites South Holland",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.579882,
+"lon": -87.632947,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1358765835",
+"name": "Wind Creek Chicago Southland Casino",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.575022,
+"lon": -87.638266,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1359893544",
+"name": "Sleep Inn Lansing",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.582583,
+"lon": -87.562817,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1364848784",
+"name": "Hyatt Place Munster",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.54316,
+"lon": -87.511009,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1504318157",
+"name": "Hyatt Place Chicago - Medical / University District",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.873838,
+"lon": -87.672707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1518511157",
+"name": "Wind Creek Chicago Southland Hotel",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.574369,
+"lon": -87.638453,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/1603533",
+"name": "Courtyard Chicago Highland Park/Northbrook",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.153451,
+"lon": -87.80075,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/2182074",
+"name": "Chicago Marriott O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.985296,
+"lon": -87.841632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3113688",
+"name": "Courtyard Chicago Glenview/Northbrook",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.087638,
+"lon": -87.869663,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3456237",
+"name": "Courtyard Chicago Deerfield",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.153841,
+"lon": -87.847191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6073238",
+"name": "Courtyard Wooddale",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.982105,
+"lon": -87.980912,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6075367",
+"name": "DoubleTree by Hilton Hotel Chicago Wood Dale - Elk Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.985899,
+"lon": -87.988372,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6088607",
+"name": "Crowne Plaza Chicago-Northbrook",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.100176,
+"lon": -87.881674,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7584591",
+"name": "Courtyard Chicago Oakbrook Terrace",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.846516,
+"lon": -87.988164,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8369048",
+"name": "Hyatt Regency Schaumburg, Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.052225,
+"lon": -88.033542,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14160855",
+"name": "Residence Inn Chicago O'Hare",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.007829,
+"lon": -87.888566,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14160856",
+"name": "Hyatt Regency O'Hare Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.981349,
+"lon": -87.859297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14160857",
+"name": "Crowne Plaza Chicago Ohare Hotel & Conference Center",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.97759,
+"lon": -87.864078,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/15937049",
+"name": "Radisson Blu Aqua Hotel, Chicago",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.886513,
+"lon": -87.620152,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/16918724",
+"name": "Holiday Inn Chicago Elk Grove",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.010521,
+"lon": -87.960722,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/17503969",
+"name": "Sable at Navy Pier",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.891357,
+"lon": -87.602837,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18231455",
+"name": "Red Roof Inn Chicago-Lansing",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.582307,
+"lon": -87.557015,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18362821",
+"name": "Red Roof Inn Chicago - Alsip",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.667602,
+"lon": -87.739863,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19207477",
+"name": "Courtyard Chicago Arlington Heights/South",
+"type": "hotel",
+"city": "chicago",
+"lat": 42.045916,
+"lon": -87.984923,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/20603574",
+"name": "Presidential Inn",
+"type": "hotel",
+"city": "chicago",
+"lat": 41.820478,
+"lon": -87.803187,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+41.9789021,
+-87.9102587
+],
+[
+41.7857045,
+-87.7427225
+],
+[
+41.6049086,
+-88.0923303
+],
+[
+41.7869446,
+-87.7611957
+],
+[
+41.9793836,
+-87.9059679
+],
+[
+41.9748385,
+-87.908147
+],
+[
+41.9753875,
+-87.9062556
+],
+[
+41.9738032,
+-87.9060702
+],
+[
+41.9742166,
+-87.9032447
+],
+[
+41.9737444,
+-87.9002812
+],
+[
+41.9758287,
+-87.900808
+],
+[
+41.9745912,
+-87.8979506
+],
+[
+41.9774893,
+-87.9064567
+],
+[
+41.975617,
+-87.9032333
+],
+[
+41.9765332,
+-87.9050586
+],
+[
+41.9908368,
+-88.1023962
+],
+[
+42.1167506,
+-87.8997837
+],
+[
+41.6178035,
+-87.408376
+],
+[
+41.9912505,
+-87.8895175
+],
+[
+42.1124157,
+-87.8931097
+],
+[
+41.9780878,
+-87.8976244
+],
+[
+41.9771136,
+-87.8979885
+],
+[
+41.9750729,
+-87.8999885
+],
+[
+42.1188578,
+-87.9079983
+],
+[
+41.7874063,
+-87.7442346
+],
+[
+41.7892036,
+-87.7419039
+],
+[
+41.7882046,
+-87.742271
+],
+[
+41.9788394,
+-87.9103321
+],
+[
+41.7881948,
+-87.7409532
+],
+[
+41.7806892,
+-87.7531208
+],
+[
+41.9757946,
+-87.8875129
+],
+[
+41.9788404,
+-87.9064815
+],
+[
+41.9767955,
+-87.9009121
+]
+]
+}

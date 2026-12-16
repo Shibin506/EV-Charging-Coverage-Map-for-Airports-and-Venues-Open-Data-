@@ -1,0 +1,2981 @@
+{
+"city": "san-jose",
+"venues": [
+{
+"id": "osm:way/24169210",
+"name": "SAP Center",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.332855,
+"lon": -121.901316,
+"source": "openstreetmap",
+"ref": "Q261863"
+},
+{
+"id": "osm:way/24616945",
+"name": "Stephen Schott Stadium",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.348489,
+"lon": -121.93138,
+"source": "openstreetmap",
+"ref": "Q7610485"
+},
+{
+"id": "osm:way/25774723",
+"name": "Event Center",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.335233,
+"lon": -121.880093,
+"source": "openstreetmap",
+"ref": "Q5416693"
+},
+{
+"id": "osm:way/26250555",
+"name": "Angell Field",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.431862,
+"lon": -122.162589,
+"source": "openstreetmap",
+"ref": "Q49472603"
+},
+{
+"id": "osm:way/27591417",
+"name": "Stevens Stadium",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.350513,
+"lon": -121.936673,
+"source": "openstreetmap",
+"ref": "Q999392"
+},
+{
+"id": "osm:way/28462653",
+"name": "Excite Ballpark",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.320618,
+"lon": -121.862386,
+"source": "openstreetmap",
+"ref": "Q7414465"
+},
+{
+"id": "osm:way/28462717",
+"name": "CEFCU Stadium",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.319699,
+"lon": -121.868346,
+"source": "openstreetmap",
+"ref": "Q2165358"
+},
+{
+"id": "osm:way/31712230",
+"name": "Taube Tennis Center",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.430634,
+"lon": -122.162392,
+"source": "openstreetmap",
+"ref": "Q7688646"
+},
+{
+"id": "osm:way/232715640",
+"name": "Maples Pavilion",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.429564,
+"lon": -122.160561,
+"source": "openstreetmap",
+"ref": "Q6754048"
+},
+{
+"id": "osm:way/296503400",
+"name": "Levi’s Stadium",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.402993,
+"lon": -121.970056,
+"source": "openstreetmap",
+"ref": "Q7419343"
+},
+{
+"id": "osm:way/329840159",
+"name": "PayPal Park",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.351307,
+"lon": -121.92463,
+"source": "openstreetmap",
+"ref": "Q3046470"
+},
+{
+"id": "osm:way/442933290",
+"name": "Laird Q. Cagan Stadium",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.433041,
+"lon": -122.158094,
+"source": "openstreetmap",
+"ref": "Q43079511"
+},
+{
+"id": "osm:relation/18564360",
+"name": "Stanford Stadium",
+"type": "stadium",
+"city": "san-jose",
+"lat": 37.43453,
+"lon": -122.161092,
+"source": "openstreetmap",
+"ref": "Q692470"
+},
+{
+"id": "osm:node/1722564680",
+"name": "DoubleTree by Hilton Hotel Campbell - Pruneyard Plaza",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.289373,
+"lon": -121.933495,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1740386742",
+"name": "Crowne Plaza Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.405986,
+"lon": -122.121416,
+"source": "openstreetmap",
+"ref": "Q111393458"
+},
+{
+"id": "osm:node/4824007621",
+"name": "Hotel Clariana",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.337032,
+"lon": -121.888103,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7738685212",
+"name": "AC Hotel Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.417352,
+"lon": -122.10225,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8370666625",
+"name": "Residence Inn San Jose North/Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.421847,
+"lon": -121.979031,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8370666626",
+"name": "Fairfield San Jose North/Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.421753,
+"lon": -121.978174,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9969041917",
+"name": "Dwight's Home",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.464262,
+"lon": -122.239218,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10048461452",
+"name": "WhyHotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.338334,
+"lon": -121.887467,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10269124315",
+"name": "Hotel Citrine, Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.417903,
+"lon": -122.10201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11002539279",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.354295,
+"lon": -122.015371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11782011649",
+"name": "Home2 Suites by Hilton San Jose South",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.258723,
+"lon": -121.78467,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11948521492",
+"name": "Residence Inn Fremont Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.53212,
+"lon": -122.002505,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11967474646",
+"name": "Springhill Suites Pleasanton",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.692351,
+"lon": -121.916233,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11967474647",
+"name": "Townplace Suites Pleasanton",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.692449,
+"lon": -121.917011,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12620329628",
+"name": "Stanford Motor Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.420765,
+"lon": -122.136447,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13415109122",
+"name": "Cardinal Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.444469,
+"lon": -122.161371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/23804153",
+"name": "Wyndham Garden San Jose Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.247602,
+"lon": -121.773803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/23819433",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.234958,
+"lon": -121.775189,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/23819437",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.234531,
+"lon": -121.774462,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/24408405",
+"name": "Holiday Inn Express & Suites Mountain View Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.406412,
+"lon": -122.064434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/25336369",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.419594,
+"lon": -121.975689,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28074134",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.133605,
+"lon": -121.631869,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28074323",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.126438,
+"lon": -121.628798,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28074373",
+"name": "Microtel Inn & Suites by Wyndham Morgan Hill/San Jose Area",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.123334,
+"lon": -121.627114,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28074379",
+"name": "Comfort Inn & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.122953,
+"lon": -121.626911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28074388",
+"name": "Hampton Inn Morgan Hill",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.121059,
+"lon": -121.624286,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28714387",
+"name": "Courtyard San Jose South Morgan Hill",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.152748,
+"lon": -121.656157,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28714444",
+"name": "Residence Inn Morgan Hill",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.153249,
+"lon": -121.655329,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/28714912",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.150553,
+"lon": -121.651668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31119433",
+"name": "Towneplace Suites by Marriott Sunnyvale Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.372798,
+"lon": -122.056175,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31311192",
+"name": "Avatar Hotel, a Joie de Vivre hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.391354,
+"lon": -121.977244,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/33513417",
+"name": "Hilton Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.402526,
+"lon": -121.976699,
+"source": "openstreetmap",
+"ref": "Q111393438"
+},
+{
+"id": "osm:way/34743789",
+"name": "Arena Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.332237,
+"lon": -121.906267,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/35734966",
+"name": "Element Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.388268,
+"lon": -121.958951,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/35762770",
+"name": "Four Seasons Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.460151,
+"lon": -122.141991,
+"source": "openstreetmap",
+"ref": "Q111393444"
+},
+{
+"id": "osm:way/37294360",
+"name": "Hilton Santa Cruz/Scotts Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.036084,
+"lon": -122.02457,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/37892693",
+"name": "The Domain Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.352856,
+"lon": -122.002083,
+"source": "openstreetmap",
+"ref": "Q111393448"
+},
+{
+"id": "osm:way/37909409",
+"name": "TownePlace Suites San Jose Campbell",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.286539,
+"lon": -121.937791,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/37918472",
+"name": "San Jose Marriott",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.330317,
+"lon": -121.888339,
+"source": "openstreetmap",
+"ref": "Q111393440"
+},
+{
+"id": "osm:way/37918597",
+"name": "Hilton San Jose",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.329247,
+"lon": -121.890459,
+"source": "openstreetmap",
+"ref": "Q111650629"
+},
+{
+"id": "osm:way/38460729",
+"name": "Carlyle Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.2702,
+"lon": -121.945563,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/38899220",
+"name": "The Row Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.323107,
+"lon": -121.93643,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/38918786",
+"name": "Candlewood Suites – Silicon Valley San Jose",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.352374,
+"lon": -121.935488,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/39018176",
+"name": "Hyatt Place San Jose/Downtown",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.330094,
+"lon": -121.891087,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/39018269",
+"name": "Hotel De Anza",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.334415,
+"lon": -121.895073,
+"source": "openstreetmap",
+"ref": "Q5244224"
+},
+{
+"id": "osm:way/39020075",
+"name": "The Westin San Jose",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.330977,
+"lon": -121.887456,
+"source": "openstreetmap",
+"ref": "Q5911936"
+},
+{
+"id": "osm:way/39041910",
+"name": "Best Western Plus Brookside Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.426878,
+"lon": -121.914699,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/39199989",
+"name": "Juniper Hotel Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.32163,
+"lon": -122.031523,
+"source": "openstreetmap",
+"ref": "Q111393462"
+},
+{
+"id": "osm:way/39221458",
+"name": "Sonesta ES Suites Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.400125,
+"lon": -122.028887,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/41280127",
+"name": "Best Western Plus Inn Scotts Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.063247,
+"lon": -122.003901,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/41841272",
+"name": "NASA Ames Exchange Lodge",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.412231,
+"lon": -122.059042,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/41946667",
+"name": "Hyatt Regency Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.405062,
+"lon": -121.976429,
+"source": "openstreetmap",
+"ref": "Q111393437"
+},
+{
+"id": "osm:way/41949312",
+"name": "Sonesta San Jose - Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.422606,
+"lon": -121.919373,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/42391051",
+"name": "Navy Lodge",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.410503,
+"lon": -122.065552,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/43518109",
+"name": "Days Inn San Jose Convention Center",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.277379,
+"lon": -121.833907,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/44033984",
+"name": "Extended Stay America - San Francisco - Belmont",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.524994,
+"lon": -122.266972,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/44333551",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.361532,
+"lon": -121.908316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/44333710",
+"name": "Comfort Suites San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.363732,
+"lon": -121.910396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/44333801",
+"name": "Extended Stay America - San Jose - Downtown",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.364843,
+"lon": -121.911396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/45218505",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.600499,
+"lon": -122.068601,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/45265704",
+"name": "Pleasanton Marriott",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.695723,
+"lon": -121.935457,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/45330648",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.690158,
+"lon": -121.900687,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/45757989",
+"name": "Holiday Inn Express Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.369962,
+"lon": -122.043125,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/46594609",
+"name": "CordeValle",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.06768,
+"lon": -121.633047,
+"source": "openstreetmap",
+"ref": "Q111887695"
+},
+{
+"id": "osm:way/47286817",
+"name": "Aloft Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.376193,
+"lon": -122.028874,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/49187247",
+"name": "Cherry Orchard Inn Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.352999,
+"lon": -122.003323,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/52513601",
+"name": "SureStay Plus Santa Clara Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.355578,
+"lon": -121.945201,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/65706037",
+"name": "Seacliff Inn Aptos, Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "san-jose",
+"lat": 36.979279,
+"lon": -121.910752,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/82180204",
+"name": "Grand Bay Hotel San Francisco",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.523502,
+"lon": -122.261286,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/89783240",
+"name": "Crowne Plaza",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.596652,
+"lon": -122.057927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/99979820",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.511722,
+"lon": -122.265488,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100400504",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.513684,
+"lon": -122.268732,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100514028",
+"name": "Quality Inn Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.407068,
+"lon": -121.998255,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/100520967",
+"name": "Delta Hotels",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.383719,
+"lon": -121.961598,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/101670488",
+"name": "Larkspur Landing Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.394601,
+"lon": -122.028244,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/104619649",
+"name": "Larkspur Landing Campbell",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.293825,
+"lon": -121.959816,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/107851726",
+"name": "Ramada Sunnyvale/Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.391273,
+"lon": -121.992167,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111830196",
+"name": "Residence Inn Palo Alto Menlo Park",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.456467,
+"lon": -122.186363,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/112257534",
+"name": "Stanford Park Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.44751,
+"lon": -122.171902,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/117157439",
+"name": "Residence Inn Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.392548,
+"lon": -122.095091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/122348275",
+"name": "La Quinta San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.378288,
+"lon": -121.939021,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/124374907",
+"name": "Days Inn & Suites by Wyndham Hayward",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.664494,
+"lon": -122.076477,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/126322085",
+"name": "Westin Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.440677,
+"lon": -122.162801,
+"source": "openstreetmap",
+"ref": "Q111393452"
+},
+{
+"id": "osm:way/129559195",
+"name": "Best Western",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.446949,
+"lon": -122.172453,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/129929548",
+"name": "Fremont Marriott Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.489077,
+"lon": -121.946194,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/129929550",
+"name": "Good Nite Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.491648,
+"lon": -121.950275,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/129929553",
+"name": "Bay club Fremont",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.483389,
+"lon": -121.940636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/129929563",
+"name": "Hyatt Place Fremont",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.483569,
+"lon": -121.939865,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/129929568",
+"name": "LaQuinta Inn & Suites Fremont/Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.489681,
+"lon": -121.945757,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/129929569",
+"name": "Hampton Inn Fremont",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.484728,
+"lon": -121.940182,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/129929579",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.490219,
+"lon": -121.946877,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/131057212",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.513258,
+"lon": -122.253722,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/132397111",
+"name": "Epiphany Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.443615,
+"lon": -122.161533,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/132527994",
+"name": "Hotel Keen",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.444787,
+"lon": -122.164049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/132883481",
+"name": "Graduate by Hilton Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.448,
+"lon": -122.159258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/157809700",
+"name": "Hampton Inn Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.423541,
+"lon": -121.919808,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/157809727",
+"name": "Staybridge Suites Silicon Valley-Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.422395,
+"lon": -121.922078,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/158256797",
+"name": "Courtyard Milpitas Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.411604,
+"lon": -121.892719,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/158256869",
+"name": "TownePlace Suites Milpitas Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.412675,
+"lon": -121.893369,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/161478787",
+"name": "Hotel California",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.42658,
+"lon": -122.144277,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/165877942",
+"name": "Best Western Plus Executive Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.467999,
+"lon": -122.208692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/166024419",
+"name": "Hotel Strata Mountain View",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.381176,
+"lon": -122.076029,
+"source": "openstreetmap",
+"ref": "Q23714162"
+},
+{
+"id": "osm:way/167275582",
+"name": "Hilton Garden Inn Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.333458,
+"lon": -122.014861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/174702381",
+"name": "Embassy Suites Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.434651,
+"lon": -121.891953,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/176920679",
+"name": "Extended Stay America - San Jose - Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.375195,
+"lon": -121.917466,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/189168272",
+"name": "Embassy Suites by Hilton Hotel Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.383904,
+"lon": -121.978534,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/189168276",
+"name": "Residence Inn Sunnyvale Silicon Valley I",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.387973,
+"lon": -121.988458,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/197979291",
+"name": "The Inn at Saratoga",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.257873,
+"lon": -122.034426,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/200859876",
+"name": "Hotel Valencia - Santana Row",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.320856,
+"lon": -121.948093,
+"source": "openstreetmap",
+"ref": "Q111393447"
+},
+{
+"id": "osm:way/203538158",
+"name": "Extended Stay America - Fremont - Newark",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.531976,
+"lon": -122.004211,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/205845506",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.398782,
+"lon": -122.075729,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/206168750",
+"name": "Toll House Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.221084,
+"lon": -121.985416,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/211025698",
+"name": "Hyatt Centric Santa Clara Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.386637,
+"lon": -121.983633,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/216988789",
+"name": "Fairfield Inn & Suites Oakland Hayward",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.63314,
+"lon": -122.112063,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220919857",
+"name": "Sonesta Select San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.365457,
+"lon": -121.918369,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/220935214",
+"name": "Hyatt Place San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.373547,
+"lon": -121.92125,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/224140006",
+"name": "Hyatt House San Jose/Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.4165,
+"lon": -121.95302,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/227074238",
+"name": "Hampton Inn & Suites San Jose",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.301818,
+"lon": -121.85771,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/228454169",
+"name": "Ramada Mountain View",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.406347,
+"lon": -122.063755,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229616708",
+"name": "The Rose Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.663981,
+"lon": -121.874828,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229819734",
+"name": "Wyndham Garden San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.362023,
+"lon": -121.906741,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229819741",
+"name": "Hilton Garden Inn San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.363067,
+"lon": -121.907662,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229819744",
+"name": "Courtyard San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.364603,
+"lon": -121.908273,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232076888",
+"name": "Reception",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.407615,
+"lon": -122.119861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232077340",
+"name": "Dinah’s Garden Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.408175,
+"lon": -122.119971,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232153375",
+"name": "The Nest",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.417207,
+"lon": -122.129055,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232153398",
+"name": "Glass Slipper Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.41657,
+"lon": -122.128887,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232153404",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.416708,
+"lon": -122.128294,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232276842",
+"name": "Travelodge Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.421091,
+"lon": -122.137383,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232376093",
+"name": "Hotel Zen",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.412027,
+"lon": -122.125249,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232376383",
+"name": "The Palo Alto Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.407573,
+"lon": -122.121734,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232377952",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.404748,
+"lon": -122.119208,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232493902",
+"name": "Oak Creek Apartments | Stanford",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.43214,
+"lon": -122.186843,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/232667838",
+"name": "Stanford Terrace Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.426949,
+"lon": -122.149458,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240212002",
+"name": "Niche Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.485384,
+"lon": -122.226594,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240423207",
+"name": "Best Western",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.491156,
+"lon": -122.241605,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240578864",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.477708,
+"lon": -122.225104,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240593346",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.470984,
+"lon": -122.216043,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240593356",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.469785,
+"lon": -122.213501,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/240594592",
+"name": "Pacific Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.471893,
+"lon": -122.216634,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/250610770",
+"name": "Crestview Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.374264,
+"lon": -122.05915,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/257510801",
+"name": "Holiday Inn Express Mountain View - South Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.389334,
+"lon": -122.091877,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/257646446",
+"name": "Hotel Vue",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.381448,
+"lon": -122.074131,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277753299",
+"name": "Best Western Plus Airport Plaza",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.343896,
+"lon": -121.928748,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/277753366",
+"name": "Pacific Inn of Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.345017,
+"lon": -121.935269,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/279805031",
+"name": "Park Inn by Radisson",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.351637,
+"lon": -121.98479,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281448318",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.383163,
+"lon": -121.978794,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/281757577",
+"name": "Best Western University Inn Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.352968,
+"lon": -121.955494,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/295731644",
+"name": "Sunrise",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.373563,
+"lon": -122.058817,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/297375265",
+"name": "Hilton Garden Inn San Jose/Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.425078,
+"lon": -121.922986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/297376572",
+"name": "Larkspur Landing Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.425174,
+"lon": -121.921952,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/300847826",
+"name": "Aloft Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.325473,
+"lon": -122.03294,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/307368713",
+"name": "Courtyard by Marriott Sunnyvale Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.369403,
+"lon": -122.039571,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/315256154",
+"name": "Courtyard San Jose North/Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.418822,
+"lon": -121.95423,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/318052090",
+"name": "Extended Stay America - Fremont - Newark",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.532498,
+"lon": -122.003301,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/318474671",
+"name": "Best Western Lanai Garden Inn & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.320164,
+"lon": -121.830261,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332544307",
+"name": "Courtyard Newark Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.550095,
+"lon": -122.052622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/332545657",
+"name": "Residence Inn Newark Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.549293,
+"lon": -122.053468,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/340369596",
+"name": "Los Gatos Lodge",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.225071,
+"lon": -121.972947,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/345802555",
+"name": "AC Hotel San Jose",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.333182,
+"lon": -121.896078,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/349679133",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.493635,
+"lon": -121.924619,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/350733477",
+"name": "Wyndham Garden Newark/Fremont Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.526319,
+"lon": -122.008151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/353332919",
+"name": "Hilton Garden Inn Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.4093,
+"lon": -122.12303,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/353332922",
+"name": "Homewood Suites by Hilton Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.405641,
+"lon": -122.11875,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/353773331",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.358568,
+"lon": -121.890852,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/360669524",
+"name": "Residence Inn San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.366166,
+"lon": -121.91351,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/371556232",
+"name": "Studios Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.322432,
+"lon": -121.944205,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/378490804",
+"name": "Hotel Zico",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.379688,
+"lon": -122.068573,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/381500514",
+"name": "Residence Inn Palo Alto Los Altos",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.402276,
+"lon": -122.117111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/382281459",
+"name": "Aloft Mountain View",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.376541,
+"lon": -122.061584,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/382285871",
+"name": "Hotel Avante",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.376277,
+"lon": -122.060948,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/383728945",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.493699,
+"lon": -121.932189,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/384022279",
+"name": "Rosewood Sand Hill",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.419514,
+"lon": -122.21235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/387477804",
+"name": "Maple Tree Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.359916,
+"lon": -122.02154,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/388982921",
+"name": "Hyatt House Pleasanton",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.689145,
+"lon": -121.900911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/398115466",
+"name": "Residence Inn Marriott",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.324416,
+"lon": -122.009622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/437253147",
+"name": "Hyatt House Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.394527,
+"lon": -121.944649,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/454543149",
+"name": "Enchante Boutique Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.380773,
+"lon": -122.114447,
+"source": "openstreetmap",
+"ref": "Q111393460"
+},
+{
+"id": "osm:way/484565319",
+"name": "Holiday Inn Express Hotel & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.352927,
+"lon": -121.969307,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/484706878",
+"name": "Holiday Inn Express & Suites Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.352,
+"lon": -121.956182,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/501288904",
+"name": "Garden Inn Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.221008,
+"lon": -121.980163,
+"source": "openstreetmap",
+"ref": "Q111887697"
+},
+{
+"id": "osm:way/501508397",
+"name": "Aloft Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.417812,
+"lon": -121.97641,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/503402368",
+"name": "SpringHill Suites San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.366283,
+"lon": -121.914094,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/503957144",
+"name": "Aloft Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.536261,
+"lon": -122.062727,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/540584148",
+"name": "Days Inn & Suites Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.401533,
+"lon": -122.027983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/546788138",
+"name": "Hampton Inn San Jose Cherry Avenue",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.257196,
+"lon": -121.870925,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/551641891",
+"name": "Residence Inn Sunnyvale Silicon Valley II",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.385371,
+"lon": -121.997098,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/565178956",
+"name": "The Clement",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.440197,
+"lon": -122.162821,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/597552225",
+"name": "Stanford Guest House",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.42018,
+"lon": -122.202105,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/597611792",
+"name": "Homewood Suites by Hilton San Jose Airport–Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.384539,
+"lon": -121.928414,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/606346686",
+"name": "Hartman Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.122825,
+"lon": -122.122504,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/609002022",
+"name": "Hyatt Centric Mountain View",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.403695,
+"lon": -122.110193,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/609414489",
+"name": "La Quinta Inn & Suites Morgan Hill",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.133826,
+"lon": -121.632694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/615412792",
+"name": "Bristol Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.264256,
+"lon": -121.943398,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/642934150",
+"name": "Holiday Inn Express Redwood City-Central",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.477669,
+"lon": -122.224444,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/658261357",
+"name": "Hotel Nia",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.482471,
+"lon": -122.176808,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/714129507",
+"name": "Residence Inn Redwood City San Carlos",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.511524,
+"lon": -122.255447,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/714353340",
+"name": "Hampton",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.598239,
+"lon": -122.068233,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/731230136",
+"name": "The Ameswell Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.407033,
+"lon": -122.0675,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/733698929",
+"name": "Hampton Inn & Suites San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.376259,
+"lon": -121.919681,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/733698930",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.37565,
+"lon": -121.919207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/742294294",
+"name": "SpringHill Suites Belmont Redwood Shores",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.520596,
+"lon": -122.261834,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/756171387",
+"name": "Hyatt House San Jose | Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.329056,
+"lon": -122.013186,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/756420363",
+"name": "Park James",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.456274,
+"lon": -122.187579,
+"source": "openstreetmap",
+"ref": "Q111887694"
+},
+{
+"id": "osm:way/759942650",
+"name": "Quality Inn Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.404057,
+"lon": -121.904386,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/770494675",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.394925,
+"lon": -122.030164,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/778068015",
+"name": "Hyatt House San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.37393,
+"lon": -121.919605,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/798871244",
+"name": "AC Hotel by Marriott Sunnyvale Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.412254,
+"lon": -122.022632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/798871245",
+"name": "TETRA Hotel, Autograph Collection",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.412846,
+"lon": -122.022826,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/810014415",
+"name": "TownePlace Suites San Jose Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.319514,
+"lon": -121.972173,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829009863",
+"name": "Element San Jose Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.414178,
+"lon": -121.913904,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/830156765",
+"name": "Aloft San Jose Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.316524,
+"lon": -121.977236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/861174562",
+"name": "Holiday Inn Express & Suites Fremont - Milpitas Central",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.511355,
+"lon": -121.973401,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/862200895",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.233983,
+"lon": -121.773642,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/879052142",
+"name": "Holiday Inn & Suites Silicon Valley–Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.444848,
+"lon": -121.91831,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/885284557",
+"name": "AC Hotel San Jose Santa Clara",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.385493,
+"lon": -121.980555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/885316336",
+"name": "AC Hotel Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.362722,
+"lon": -122.025001,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/885327528",
+"name": "Extended Stay America San Jose Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.40787,
+"lon": -122.008642,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/885805885",
+"name": "Residence Inn Marriott Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.450622,
+"lon": -121.920565,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/901091213",
+"name": "Sheraton San Jose Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.402647,
+"lon": -121.911129,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/902150724",
+"name": "Extended Stay America San Jose – Milpitas – McCarthy Ranch",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.422515,
+"lon": -121.920792,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/902153665",
+"name": "Sonesta Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.400695,
+"lon": -121.911545,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924050940",
+"name": "Extended Stay America - San Francisco - San Carlos",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.498919,
+"lon": -122.240826,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924059258",
+"name": "Chaminade Resort & Spa",
+"type": "hotel",
+"city": "san-jose",
+"lat": 36.996463,
+"lon": -121.98517,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924137057",
+"name": "Creekside Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.419177,
+"lon": -122.135561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/924177048",
+"name": "Courtyard San Jose Campbell",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.293192,
+"lon": -121.936078,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926942096",
+"name": "Residence Inn by Marriott San Jose Campbell",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.271678,
+"lon": -121.937327,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/927993603",
+"name": "Days Inn by Wyndham San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.425834,
+"lon": -121.91146,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/929621159",
+"name": "Quality Inn & Suites Capitola By The Sea",
+"type": "hotel",
+"city": "san-jose",
+"lat": 36.982723,
+"lon": -121.954207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935685496",
+"name": "Best Western Garden Court Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.532345,
+"lon": -121.999991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935713460",
+"name": "SureStay Plus by Best Western Mountain View",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.39775,
+"lon": -122.105288,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935737076",
+"name": "Mariani's Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.351658,
+"lon": -121.970945,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935737704",
+"name": "E-Z8 Motels",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.531223,
+"lon": -122.006345,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/936631472",
+"name": "Saratoga Oaks Lodge",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.255521,
+"lon": -122.036467,
+"source": "openstreetmap",
+"ref": "Q111887696"
+},
+{
+"id": "osm:way/937539202",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.525276,
+"lon": -122.267223,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/947541037",
+"name": "Homewood Suites Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.35508,
+"lon": -122.017998,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/997047347",
+"name": "Element San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.351588,
+"lon": -121.926763,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1050895735",
+"name": "Park Inn by Radisson",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.317494,
+"lon": -121.828223,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1057043921",
+"name": "Country Inn & Suites San Jose International Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.362749,
+"lon": -121.905195,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058434464",
+"name": "Four Points by Sheraton Santa Cruz Scotts Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.054094,
+"lon": -122.012068,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058442568",
+"name": "SpringHill Suites Newark Fremont",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.525579,
+"lon": -121.996702,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1060162926",
+"name": "Hyatt Place",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.524138,
+"lon": -121.993309,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1097130006",
+"name": "Hilton Garden Inn Fremont Milpitas",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.494445,
+"lon": -121.93158,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1153362797",
+"name": "Alura Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.371869,
+"lon": -121.893121,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1153395499",
+"name": "Sonesta ES Suites San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.372462,
+"lon": -121.911172,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1171735839",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.659,
+"lon": -122.073628,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227144381",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.606273,
+"lon": -122.063214,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227279552",
+"name": "MHS Vending/Bathroom Courtyard",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.449947,
+"lon": -121.901551,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1266640384",
+"name": "citizenM Menlo Park",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.482272,
+"lon": -122.166618,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1301798548",
+"name": "Best Western Silicon Valley Inn",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.392443,
+"lon": -122.029067,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1317301271",
+"name": "The Grand Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.371047,
+"lon": -122.04263,
+"source": "openstreetmap",
+"ref": "Q111393450"
+},
+{
+"id": "osm:way/1320150497",
+"name": "Granda Inn - Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.352946,
+"lon": -121.971103,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1338138816",
+"name": "Treehouse Hotel Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.40481,
+"lon": -122.024811,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1408947023",
+"name": "Homewood Suites by Hilton Newark-Fremont",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.523446,
+"lon": -122.002527,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1409127169",
+"name": "Chase Suite Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.524601,
+"lon": -122.005688,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/1714380",
+"name": "Sheraton Palo Alto",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.441577,
+"lon": -122.163622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/2325083",
+"name": "Cupertino Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.335357,
+"lon": -122.033184,
+"source": "openstreetmap",
+"ref": "Q111393459"
+},
+{
+"id": "osm:relation/2878950",
+"name": "Wild Palms Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.351557,
+"lon": -122.013652,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5339214",
+"name": "Signia",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.333059,
+"lon": -121.88902,
+"source": "openstreetmap",
+"ref": "Q5430607"
+},
+{
+"id": "osm:relation/5636643",
+"name": "Courtyard San Jose Cupertino",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.332243,
+"lon": -122.015243,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5652848",
+"name": "Courtyard Pleasanton",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.694159,
+"lon": -121.902295,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5685671",
+"name": "Four Points By Sheraton Pleasanton",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.69682,
+"lon": -121.902357,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5714820",
+"name": "DoubleTree by Hilton Newark Fremont",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.521954,
+"lon": -121.990497,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5743849",
+"name": "Corporate Inn Sunnyvale",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.355795,
+"lon": -122.016764,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5862555",
+"name": "Radisson",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.409451,
+"lon": -122.002252,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5941843",
+"name": "Woodcrest Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.323497,
+"lon": -122.003567,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5958398",
+"name": "Garden Court Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.447747,
+"lon": -122.159062,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6090635",
+"name": "Hotel Los Gatos",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.220588,
+"lon": -121.977157,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6092132",
+"name": "Extended Stay America San Jose Mountain View",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.380434,
+"lon": -122.068558,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6442534",
+"name": "Quality Inn & Suites Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.351757,
+"lon": -121.97972,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7306943",
+"name": "DoubleTree by Hilton Hotel San Jose",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.371787,
+"lon": -121.922482,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7325175",
+"name": "Signia by Hilton San Jose",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.333005,
+"lon": -121.889065,
+"source": "openstreetmap",
+"ref": "Q5430607"
+},
+{
+"id": "osm:relation/8080517",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.495355,
+"lon": -122.226182,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9334330",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.598476,
+"lon": -122.067468,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/11776575",
+"name": "Courtyard Fremont Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.479064,
+"lon": -121.936059,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/12022924",
+"name": "Hayes Mansion",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.262229,
+"lon": -121.820322,
+"source": "openstreetmap",
+"ref": "Q5686616"
+},
+{
+"id": "osm:relation/12025793",
+"name": "Comfort Inn Sunnyvale - Silicon Valley",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.399559,
+"lon": -122.025694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/12026211",
+"name": "Santa Clara Marriott",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.390216,
+"lon": -121.974299,
+"source": "openstreetmap",
+"ref": "Q111393439"
+},
+{
+"id": "osm:relation/12423524",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.420045,
+"lon": -121.96237,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/13193448",
+"name": "Fairfield Inn & Suites San Jose Airport",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.370228,
+"lon": -121.91757,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/13363041",
+"name": "Four Points by Sheraton San Jose Downtown",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.332113,
+"lon": -121.887986,
+"source": "openstreetmap",
+"ref": "Q5911764"
+},
+{
+"id": "osm:relation/16198221",
+"name": "Shashi Hotel",
+"type": "hotel",
+"city": "san-jose",
+"lat": 37.416871,
+"lon": -122.077307,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+37.3647079,
+-121.9245234
+],
+[
+37.3683249,
+-121.9284043
+],
+[
+37.3701193,
+-121.9303819
+],
+[
+37.4549425,
+-122.1107755
+],
+[
+37.3359825,
+-121.8198923
+],
+[
+37.5151255,
+-122.2504454
+]
+]
+}

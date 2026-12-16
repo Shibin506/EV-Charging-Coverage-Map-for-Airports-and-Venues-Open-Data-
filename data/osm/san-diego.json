@@ -1,0 +1,3765 @@
+{
+"city": "san-diego",
+"venues": [
+{
+"id": "osm:node/358780173",
+"name": "SDHS Balboa Stadium",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.720711,
+"lon": -117.15042,
+"source": "openstreetmap",
+"ref": "Q4850213"
+},
+{
+"id": "osm:way/15584519",
+"name": "Plaza Monumental de Tijuana",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.533529,
+"lon": -117.121581,
+"source": "openstreetmap",
+"ref": "Q4997023"
+},
+{
+"id": "osm:way/24616919",
+"name": "Petco Park",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.70718,
+"lon": -117.156867,
+"source": "openstreetmap",
+"ref": "Q1194586"
+},
+{
+"id": "osm:way/121777136",
+"name": "Pechanga Arena",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.755306,
+"lon": -117.212236,
+"source": "openstreetmap",
+"ref": "Q3106621"
+},
+{
+"id": "osm:way/415386530",
+"name": "Estadio Caliente",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.506201,
+"lon": -116.993223,
+"source": "openstreetmap",
+"ref": "Q2706196"
+},
+{
+"id": "osm:way/439617343",
+"name": "Canyonview Aquatic Center",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.880618,
+"lon": -117.232219,
+"source": "openstreetmap",
+"ref": "Q24693750"
+},
+{
+"id": "osm:way/1092512810",
+"name": "Snapdragon Stadium",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.784218,
+"lon": -117.122443,
+"source": "openstreetmap",
+"ref": "Q100272042"
+},
+{
+"id": "osm:way/1353960173",
+"name": "Triton Ballpark",
+"type": "stadium",
+"city": "san-diego",
+"lat": 32.88151,
+"lon": -117.226169,
+"source": "openstreetmap",
+"ref": "Q7844316"
+},
+{
+"id": "osm:node/595970835",
+"name": "The Beach Cottages",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.79297,
+"lon": -117.255362,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596047161",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.917847,
+"lon": -117.114466,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596051451",
+"name": "Synergy at Mira Bella",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.806763,
+"lon": -117.149407,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596079890",
+"name": "Bayview Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.675484,
+"lon": -117.106411,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596155713",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 33.025797,
+"lon": -117.076863,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596264761",
+"name": "Extended Stay America - San Diego - Fashion Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.77864,
+"lon": -117.161789,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596363372",
+"name": "Howard Johnson Inn And Suites San Diego Area/Chula Vista",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.639197,
+"lon": -117.097032,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596455304",
+"name": "The Pearl Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.725349,
+"lon": -117.228983,
+"source": "openstreetmap",
+"ref": "Q111393792"
+},
+{
+"id": "osm:node/596535097",
+"name": "Orli La Jolla",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.84378,
+"lon": -117.277084,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596599421",
+"name": "Sonesta ES Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.990032,
+"lon": -117.075396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596622535",
+"name": "Beachcomber Shores",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.808915,
+"lon": -117.25713,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596888230",
+"name": "Courtyard San Diego Solana Beach/Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.982896,
+"lon": -117.270353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/596931560",
+"name": "Old Town Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.7519,
+"lon": -117.200753,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/597182183",
+"name": "Clarion Hotel National City San Diego South",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.676158,
+"lon": -117.107641,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/750205440",
+"name": "Hotel Pueblo Amigo",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.537144,
+"lon": -117.026268,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1040474937",
+"name": "Lausana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.532463,
+"lon": -116.947288,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3109983156",
+"name": "Hotel Lausana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.532704,
+"lon": -116.947419,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3756679735",
+"name": "Holiday Inn Express Mira Mesa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.917733,
+"lon": -117.113935,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4044455278",
+"name": "Residence Inn San Diego Downtown/Bayfront",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716881,
+"lon": -117.172031,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4114506314",
+"name": "SpringHill Suites San Diego Downtown/Bayfront",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716886,
+"lon": -117.17178,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4153256354",
+"name": "Handlery Hotel San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.761003,
+"lon": -117.173187,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4153510551",
+"name": "Sommerset Suites Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.750262,
+"lon": -117.159506,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4154979723",
+"name": "Pidgeon at Monte Viston",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.784813,
+"lon": -117.127872,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4164250014",
+"name": "Hotel El Conquistador",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.513636,
+"lon": -117.008254,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4755695932",
+"name": "Veracruz Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.534128,
+"lon": -117.033928,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4983170321",
+"name": "Colonial hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.530775,
+"lon": -117.0393,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4983996122",
+"name": "Suiza Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.53106,
+"lon": -117.03959,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4998732416",
+"name": "Real Inn de Tijuana Boulvard Agua Caliente",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.511776,
+"lon": -117.00022,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5035990821",
+"name": "Airbnb Brita",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.828857,
+"lon": -117.266019,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/5604667223",
+"name": "Hotel Real del Río",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.523202,
+"lon": -117.012406,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6401596620",
+"name": "Marriott Tijuana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.51163,
+"lon": -116.998906,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6583288760",
+"name": "Rancho Bernardo Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 33.031244,
+"lon": -117.066607,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9215079106",
+"name": "Pacifica Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.711095,
+"lon": -117.160886,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9215079108",
+"name": "Gaslamp Quarter Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.711343,
+"lon": -117.160763,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9688581245",
+"name": "La Quinta Inn & Suites San Diego SeaWorld/Zoo",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.762957,
+"lon": -117.15843,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10135215006",
+"name": "Motel San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.807051,
+"lon": -117.219634,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11492782529",
+"name": "The Sand Pebbles",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.984789,
+"lon": -117.270502,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11793906902",
+"name": "Hotel Santa Fe",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.531463,
+"lon": -117.035173,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13398420601",
+"name": "Abpopa Hillcrest",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.746538,
+"lon": -117.161827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13436049890",
+"name": "WoodSpring Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.835283,
+"lon": -117.006861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14125620860",
+"name": "Hilton San Diego Bayfront",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.703689,
+"lon": -117.158386,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/26748231",
+"name": "Embassy Suites San Diego Bay Downtown",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.712033,
+"lon": -117.170517,
+"source": "openstreetmap",
+"ref": "Q111393794"
+},
+{
+"id": "osm:way/30407584",
+"name": "Hampton Inn San Diego - Downtown",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.721293,
+"lon": -117.170531,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30407624",
+"name": "Pacific Inn Hotel & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.722666,
+"lon": -117.170616,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30407717",
+"name": "Residence Inn San Diego Downtown",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.723396,
+"lon": -117.170672,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/30929700",
+"name": "Manchester Grand Hyatt San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.70992,
+"lon": -117.167892,
+"source": "openstreetmap",
+"ref": "Q935272"
+},
+{
+"id": "osm:way/30929815",
+"name": "Omni San Diego Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.706864,
+"lon": -117.158767,
+"source": "openstreetmap",
+"ref": "Q3352062"
+},
+{
+"id": "osm:way/31008692",
+"name": "Sheraton San Diego Resort",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.726859,
+"lon": -117.197816,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31285222",
+"name": "Paradise Point Resort and Spa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.774989,
+"lon": -117.23913,
+"source": "openstreetmap",
+"ref": "Q112026626"
+},
+{
+"id": "osm:way/31429990",
+"name": "The US Grant, A Luxury Collection Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716078,
+"lon": -117.161514,
+"source": "openstreetmap",
+"ref": "Q7863197"
+},
+{
+"id": "osm:way/31557331",
+"name": "San Diego Marriott Marquis & Marina",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.708101,
+"lon": -117.165687,
+"source": "openstreetmap",
+"ref": "Q3294850"
+},
+{
+"id": "osm:way/31802034",
+"name": "Bay Inn & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.750002,
+"lon": -117.212022,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31803056",
+"name": "Homewood Suites by Hilton San Diego Mission Valley / Zoo",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.762267,
+"lon": -117.159674,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31807020",
+"name": "Townplace Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.720519,
+"lon": -117.158997,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31807464",
+"name": "AC Hotel by Marriott San Diego Downtown Gaslamp Quarter",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.71313,
+"lon": -117.159681,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31807985",
+"name": "The Keating Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.713833,
+"lon": -117.160424,
+"source": "openstreetmap",
+"ref": "Q7744028"
+},
+{
+"id": "osm:way/31808195",
+"name": "Sea Harbor Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.723221,
+"lon": -117.228362,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31809858",
+"name": "Courtyard San Diego Gaslamp/Convention Center",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.710122,
+"lon": -117.158911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31816447",
+"name": "Pleasant Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.834588,
+"lon": -117.173198,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31817771",
+"name": "Grande Colonial La Jolla",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.84725,
+"lon": -117.275352,
+"source": "openstreetmap",
+"ref": "Q111393770"
+},
+{
+"id": "osm:way/31818137",
+"name": "Hyatt Regency La Jolla at Aventine",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.870792,
+"lon": -117.225665,
+"source": "openstreetmap",
+"ref": "Q111887759"
+},
+{
+"id": "osm:way/31819705",
+"name": "Holiday Inn San Diego - Bayside",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.726098,
+"lon": -117.222506,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31842529",
+"name": "Comfort Inn San Diego Old Town",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.749375,
+"lon": -117.194636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31843343",
+"name": "ITH Eco Farm House San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.722277,
+"lon": -117.165862,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31846126",
+"name": "Panama-Senator Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.713421,
+"lon": -117.164104,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31886782",
+"name": "DoubleTree by Hilton Hotel San Diego - Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.769891,
+"lon": -117.16027,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/31951491",
+"name": "Extended Stay America - San Diego - Hotel Circle",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.757962,
+"lon": -117.181282,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/32502243",
+"name": "Wyndham Harbour Lights",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.715001,
+"lon": -117.159856,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/32502244",
+"name": "Gaslamp Plaza Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.714845,
+"lon": -117.159856,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/32502257",
+"name": "Palihotel San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.714101,
+"lon": -117.159516,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/32502447",
+"name": "Hilton San Diego Gaslamp Quarter",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.707978,
+"lon": -117.160711,
+"source": "openstreetmap",
+"ref": "Q111393797"
+},
+{
+"id": "osm:way/32502455",
+"name": "San Diego Marriott Gaslamp Quarter",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.708591,
+"lon": -117.15873,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/32502468",
+"name": "Margaritaville Hotel San Diego Gaslamp Quarter",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.709743,
+"lon": -117.158746,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/32502648",
+"name": "ANdAZ San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.713883,
+"lon": -117.158805,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/32517204",
+"name": "Hotel Lucerna",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.521655,
+"lon": -117.010984,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/44047147",
+"name": "Courtyard",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.895757,
+"lon": -117.203522,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/51868669",
+"name": "San Diego Marriott La Jolla",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.873089,
+"lon": -117.21559,
+"source": "openstreetmap",
+"ref": "Q111393767"
+},
+{
+"id": "osm:way/53416932",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.874505,
+"lon": -117.208316,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/57247516",
+"name": "Hyatt House San Diego/Sorrento Mesa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.899137,
+"lon": -117.191692,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/62103043",
+"name": "DoubleTree by Hilton San Diego - Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.935628,
+"lon": -117.23659,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/64505687",
+"name": "Holiday Inn Express San Diego-Sorrento Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.897096,
+"lon": -117.193615,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/66644689",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.934852,
+"lon": -117.238508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/97466901",
+"name": "Best Western Plus La Mesa San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.78004,
+"lon": -116.991697,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/105108060",
+"name": "Ayres Lodge Alpine",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.839179,
+"lon": -116.777529,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/111780341",
+"name": "Estancia La Jolla Hotel & Spa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.884751,
+"lon": -117.244791,
+"source": "openstreetmap",
+"ref": "Q111393766"
+},
+{
+"id": "osm:way/113101742",
+"name": "Tower23 Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.796977,
+"lon": -117.25663,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/113101757",
+"name": "Pacific Terrace Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.79954,
+"lon": -117.257924,
+"source": "openstreetmap",
+"ref": "Q111393771"
+},
+{
+"id": "osm:way/116718636",
+"name": "Best Western Inn & Suites San Diego - Zoo/SeaWorld Area",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.760606,
+"lon": -117.188622,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/130361611",
+"name": "Sonesta ES Suites - Sorrento Mesa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.905824,
+"lon": -117.174736,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/132579338",
+"name": "The DEXTRO Little Italy",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.722348,
+"lon": -117.163426,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/132579345",
+"name": "Hilton Bayfront Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.70303,
+"lon": -117.158341,
+"source": "openstreetmap",
+"ref": "Q111393800"
+},
+{
+"id": "osm:way/132937614",
+"name": "The Sofia Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.715974,
+"lon": -117.164284,
+"source": "openstreetmap",
+"ref": "Q27768749"
+},
+{
+"id": "osm:way/136250908",
+"name": "Catamaran Resort Hotel and Spa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.789598,
+"lon": -117.252676,
+"source": "openstreetmap",
+"ref": "Q111393774"
+},
+{
+"id": "osm:way/136811083",
+"name": "Blue Sea Beach Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.790409,
+"lon": -117.254847,
+"source": "openstreetmap",
+"ref": "Q111393773"
+},
+{
+"id": "osm:way/136811698",
+"name": "Surfer Beach Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.790974,
+"lon": -117.254927,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/177779759",
+"name": "DoubleTree by Hilton",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.758464,
+"lon": -117.17681,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/177779762",
+"name": "Candlewood Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.757782,
+"lon": -117.175706,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/177779764",
+"name": "Howard Johnson Inn San Diego Hotel Circle",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.758664,
+"lon": -117.178574,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/179668688",
+"name": "Hotel Hacienda Aeropuerto",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.539468,
+"lon": -116.995417,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/206942936",
+"name": "Town and Country Resort & Convention Center",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.763323,
+"lon": -117.167948,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/213277274",
+"name": "Holiday Inn Express La Mesa Near SDSU",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.774945,
+"lon": -117.025904,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/218922144",
+"name": "Super 8 Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.584388,
+"lon": -117.095209,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/223371478",
+"name": "The Encinitan Hotel & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 33.048351,
+"lon": -117.291471,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/224436821",
+"name": "Country Inn & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.898037,
+"lon": -117.192641,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/227532743",
+"name": "The Bristol Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716423,
+"lon": -117.163615,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/228174652",
+"name": "Four Points by Sheraton San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.810868,
+"lon": -117.148512,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229442265",
+"name": "Courtyard by Marriott San Diego Downtown Little Italy",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.722406,
+"lon": -117.165183,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/251114285",
+"name": "Residence Inn San Diego Sorrento Mesa / Sorrento Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.901594,
+"lon": -117.188121,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/251405962",
+"name": "Del Mar Beach Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.962587,
+"lon": -117.267775,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/270900003",
+"name": "Residence Inn San Diego Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.935443,
+"lon": -117.238219,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/274708385",
+"name": "Fairfield Inn & Suites San Diego Old Town",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.749582,
+"lon": -117.192808,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/284477772",
+"name": "La Valencia Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.848611,
+"lon": -117.273733,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/289502112",
+"name": "Hyatt Regency Mission Bay Spa and Marina",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.764911,
+"lon": -117.240339,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/293956080",
+"name": "Holiday Inn Express Downtown",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.72042,
+"lon": -117.158676,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/305903613",
+"name": "Palacio Azteca Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.51884,
+"lon": -117.022107,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/313586842",
+"name": "Hotel Corona Plaza",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.517591,
+"lon": -117.016991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/313592296",
+"name": "Fiesta Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.518202,
+"lon": -117.002521,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/314937544",
+"name": "Hotel Real Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.524847,
+"lon": -117.01652,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/316162346",
+"name": "Days Inn by Wyndham Encinitas Moonlight Beach",
+"type": "hotel",
+"city": "san-diego",
+"lat": 33.047854,
+"lon": -117.289168,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/324358127",
+"name": "Courtyard San Diego Miramar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.892512,
+"lon": -117.117662,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/327911206",
+"name": "Bahia Resort Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.77332,
+"lon": -117.246951,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/328582574",
+"name": "Days Inn by Wyndham San Diego Chula Vista South Bay",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.641013,
+"lon": -117.097592,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/329398854",
+"name": "Carté Hotel & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.719498,
+"lon": -117.166793,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/330182832",
+"name": "Days Inn El Cajon",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.803871,
+"lon": -116.949596,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/335261555",
+"name": "Ocean Beach Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.747997,
+"lon": -117.252419,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/338828567",
+"name": "Coronado Island Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.695172,
+"lon": -117.173904,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/362339992",
+"name": "Courtyard San Diego Downtown",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716034,
+"lon": -117.159554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/362339996",
+"name": "Alma San Diego, a Tribute Portfolio Hotel by Marriott",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716236,
+"lon": -117.159881,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/362340822",
+"name": "Comfort Inn Gaslamp Convention Center",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.712833,
+"lon": -117.158573,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/363147902",
+"name": "Best Western Plus Suites Hotel Coronado Island",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.696003,
+"lon": -117.173356,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/374795478",
+"name": "Hilton Garden Inn San Diego Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.917167,
+"lon": -117.22875,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/374795479",
+"name": "Homewood Suites by Hilton San Diego-Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.916613,
+"lon": -117.228756,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/377001313",
+"name": "Golden West",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.712884,
+"lon": -117.161526,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/377358714",
+"name": "Residence Inn San Diego Downtown/Gaslamp Quarter",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.709077,
+"lon": -117.159493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/378936828",
+"name": "Comfort Inn San Diego Airport At the Harbor",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.72559,
+"lon": -117.227532,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390371210",
+"name": "Kona Kai Resort & Spa, A Noble House Resort",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.7096,
+"lon": -117.231851,
+"source": "openstreetmap",
+"ref": "Q111393802"
+},
+{
+"id": "osm:way/396760077",
+"name": "Old Town Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.75186,
+"lon": -117.200675,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/398072467",
+"name": "InterContinental Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716321,
+"lon": -117.171871,
+"source": "openstreetmap",
+"ref": "Q111393790"
+},
+{
+"id": "osm:way/406398840",
+"name": "Hotel La Jolla",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.85119,
+"lon": -117.253277,
+"source": "openstreetmap",
+"ref": "Q111393768"
+},
+{
+"id": "osm:way/406398841",
+"name": "Cormorant Botique Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.848291,
+"lon": -117.274004,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406398842",
+"name": "Inn by the Sea",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.845403,
+"lon": -117.275745,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406398843",
+"name": "Empress Hotel of La Jolla",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.844532,
+"lon": -117.27548,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406801894",
+"name": "WorldMark San Diego - Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.762016,
+"lon": -117.159036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406802353",
+"name": "Inn at the Park",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.738505,
+"lon": -117.159889,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/410186219",
+"name": "Hotel Z",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.710785,
+"lon": -117.158928,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/410379288",
+"name": "Sheraton Mission Valley San Diego Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.765108,
+"lon": -117.150602,
+"source": "openstreetmap",
+"ref": "Q111393776"
+},
+{
+"id": "osm:way/414040785",
+"name": "City Express Insurgentes",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.494768,
+"lon": -116.930131,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414170726",
+"name": "Lamplighter Inn & Suites at SDSU",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.766549,
+"lon": -117.059884,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414263831",
+"name": "SuiteAmerica Coronado Bay Club",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.695554,
+"lon": -117.168138,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414263832",
+"name": "The Consulate Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.72784,
+"lon": -117.225332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414263833",
+"name": "Hilton Garden Inn San Diego Downtown/Bayside",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.726234,
+"lon": -117.171696,
+"source": "openstreetmap",
+"ref": "Q111393783"
+},
+{
+"id": "osm:way/418405230",
+"name": "San Diego Marriott Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.935857,
+"lon": -117.238958,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/458896757",
+"name": "Hilton San Diego Airport/Harbor Island",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.725231,
+"lon": -117.209002,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/458904635",
+"name": "Allegro Towers",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.720388,
+"lon": -117.16891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/458937040",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.71076,
+"lon": -117.156199,
+"source": "openstreetmap",
+"ref": "Q112026628"
+},
+{
+"id": "osm:way/463361764",
+"name": "Pacific Shores Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.801527,
+"lon": -117.25732,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/467664293",
+"name": "Hyatt Place Tijuana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.515491,
+"lon": -117.011673,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/475566058",
+"name": "Navy Lodge San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.692242,
+"lon": -117.132225,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/475574756",
+"name": "Hotel City Espress Suites Rio",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.523811,
+"lon": -117.021079,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/476841542",
+"name": "Navy Gateway Inns and Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.683991,
+"lon": -117.119759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/484667407",
+"name": "Grand Hotel Tijuana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.512811,
+"lon": -117.007699,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/484943550",
+"name": "Courtyard San Diego Rancho Bernardo",
+"type": "hotel",
+"city": "san-diego",
+"lat": 33.018243,
+"lon": -117.077825,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/487080516",
+"name": "Wyndham San Diego Bayside",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.718756,
+"lon": -117.172035,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/496202090",
+"name": "Courtyard San Diego Central",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.825841,
+"lon": -117.142328,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/497520834",
+"name": "Hotel Republic San Diego, Autograph Collection",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.717527,
+"lon": -117.166791,
+"source": "openstreetmap",
+"ref": "Q111393785"
+},
+{
+"id": "osm:way/497731587",
+"name": "Best Western Plus Bayside Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.719619,
+"lon": -117.167661,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/498782087",
+"name": "Hard Rock Hotel San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.707855,
+"lon": -117.159568,
+"source": "openstreetmap",
+"ref": "Q111393798"
+},
+{
+"id": "osm:way/500433319",
+"name": "Courtyard San Diego Airport/Liberty Station",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.730847,
+"lon": -117.215699,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/500566912",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.729523,
+"lon": -117.215814,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/505169986",
+"name": "Hacienda Del Rio",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.519662,
+"lon": -117.012991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/506878419",
+"name": "Hotel Ticuán",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.528444,
+"lon": -117.037169,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/524247813",
+"name": "Courtyard San Diego Mission Valley/Hotel Circle",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.759707,
+"lon": -117.168255,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/524247816",
+"name": "Hotel Iris",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.760171,
+"lon": -117.169137,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/528521740",
+"name": "Hampton Inn San Diego Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.758502,
+"lon": -117.182256,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/532392592",
+"name": "Days Inn San Diego Hotel Circle Near SeaWorld",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.759883,
+"lon": -117.167228,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/544220745",
+"name": "Best Western",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.955967,
+"lon": -117.031011,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/544658126",
+"name": "Ramada",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.952646,
+"lon": -117.061143,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/545144540",
+"name": "Howard Johnson by Wyndham San Diego State University Area",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.765905,
+"lon": -117.060642,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/545752420",
+"name": "City Express Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.375331,
+"lon": -117.060775,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/547133577",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.938844,
+"lon": -117.028101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/549619379",
+"name": "Pier South Resort, Autograph Collection by Marriott",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.581379,
+"lon": -117.132233,
+"source": "openstreetmap",
+"ref": "Q111393812"
+},
+{
+"id": "osm:way/551354995",
+"name": "Hotel Suites Royal",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.518878,
+"lon": -117.022542,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/554351625",
+"name": "Best Western Plus Marina Gateway",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.658924,
+"lon": -117.109917,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/555971876",
+"name": "Hotel Villa Zaragoza",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.528929,
+"lon": -117.03418,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/555971879",
+"name": "Hotel Aqua Rio",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.526432,
+"lon": -117.03708,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/555971888",
+"name": "Hotel Guaycura",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.488875,
+"lon": -116.925004,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/559433117",
+"name": "Hotel Embajador",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.524526,
+"lon": -117.035025,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/564506503",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.93761,
+"lon": -117.109298,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/564506507",
+"name": "Residence Inn by Marriott San Diego Rancho Bernardo/Scripps Poway",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.937326,
+"lon": -117.10698,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/565565147",
+"name": "Cosmopolitan Hotel & Restaurant",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.754568,
+"lon": -117.196328,
+"source": "openstreetmap",
+"ref": "Q54958961"
+},
+{
+"id": "osm:way/583603037",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.870158,
+"lon": -117.237297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/608703250",
+"name": "The Westin San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716057,
+"lon": -117.166948,
+"source": "openstreetmap",
+"ref": "Q111393789"
+},
+{
+"id": "osm:way/610356378",
+"name": "Navy Gateway Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.671685,
+"lon": -117.162561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/616941210",
+"name": "Hilton La Jolla Torrey Pines",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.901765,
+"lon": -117.24415,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/617467590",
+"name": "The Westin Gaslamp Quarter",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.714475,
+"lon": -117.163335,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/624967182",
+"name": "Best Western Chula Vista/Otay Valley Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.593997,
+"lon": -117.03732,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/655482881",
+"name": "New Palace Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.724314,
+"lon": -117.160533,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/659216810",
+"name": "City Express Junior",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.530776,
+"lon": -116.957182,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/672728232",
+"name": "La Jolla Cove Hotel & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.849502,
+"lon": -117.273361,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/672728234",
+"name": "Coronado Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.696375,
+"lon": -117.174226,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685700157",
+"name": "Riviera Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.50943,
+"lon": -116.988503,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685729046",
+"name": "Quartz Hotel & Spa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.536709,
+"lon": -117.023636,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685729094",
+"name": "Ibis Tijuana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.529545,
+"lon": -117.027196,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685755920",
+"name": "City Express",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.530716,
+"lon": -116.956566,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685755922",
+"name": "Hampton Inn by Hilton Tijuana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.53014,
+"lon": -116.958215,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/685755928",
+"name": "Fiesta Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.530149,
+"lon": -116.95581,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/689520673",
+"name": "Island Palms Hotel & Marina",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.713026,
+"lon": -117.228141,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/701204799",
+"name": "Sleep Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.492159,
+"lon": -116.935513,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707049823",
+"name": "Hotel Nelson",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.536065,
+"lon": -117.03748,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707049881",
+"name": "Hotel Revolucion",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.531565,
+"lon": -117.036174,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707049882",
+"name": "Hotel Grand One",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.5317,
+"lon": -117.035818,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707049885",
+"name": "Hotel Catalina",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.531838,
+"lon": -117.035262,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707049891",
+"name": "Cesars Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.532093,
+"lon": -117.037111,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/710276924",
+"name": "Lafayette Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.754868,
+"lon": -117.140728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/715015144",
+"name": "West Park Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.724519,
+"lon": -117.161446,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/715015146",
+"name": "Hotel Occidental",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.724326,
+"lon": -117.160901,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/725275233",
+"name": "Legacy Resort Hotel & Spa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.759349,
+"lon": -117.170689,
+"source": "openstreetmap",
+"ref": "Q111887762"
+},
+{
+"id": "osm:way/729157305",
+"name": "Hampton Inn & Suites San Diego Airport Liberty Station",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.729654,
+"lon": -117.210942,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/729157306",
+"name": "TownePlace Suites San Diego Airport/Liberty Station",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.730455,
+"lon": -117.210894,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/731736737",
+"name": "Hotel Boutique",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.487707,
+"lon": -116.94772,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/742612716",
+"name": "Handlery Hotel San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.761241,
+"lon": -117.172891,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/743061710",
+"name": "City Express Plus - Tijuana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.518309,
+"lon": -117.017839,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/743675851",
+"name": "Navy Lodge",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.68929,
+"lon": -117.204912,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/757463746",
+"name": "Hotel Jatay",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.531235,
+"lon": -117.122794,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/761314678",
+"name": "Best Western Yacht Harbor",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.725965,
+"lon": -117.225424,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/784276793",
+"name": "Hotel Sevilla",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.514456,
+"lon": -117.021704,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/784306446",
+"name": "Reno Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.516227,
+"lon": -117.021289,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/786551667",
+"name": "Hotel Indio",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.499919,
+"lon": -117.121021,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/857632164",
+"name": "Harborview Inn & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.72596,
+"lon": -117.168083,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/863688306",
+"name": "Fairmont Grand Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.938189,
+"lon": -117.197249,
+"source": "openstreetmap",
+"ref": "Q111393760"
+},
+{
+"id": "osm:way/870590847",
+"name": "Heritage Inn San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.756185,
+"lon": -117.219085,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/875033963",
+"name": "Ramada San Diego Airport",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.724967,
+"lon": -117.228207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/876019886",
+"name": "Keating House",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.729702,
+"lon": -117.162722,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/879493500",
+"name": "Wyndham Garden San Diego near SeaWorld",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.75403,
+"lon": -117.215464,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/892121558",
+"name": "TownePlace Suites San Diego Central",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.824358,
+"lon": -117.139156,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/923476202",
+"name": "Best Western Premier Hotel Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.95137,
+"lon": -117.262777,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926103872",
+"name": "Carlton Oaks Lodge, Ascend Hotel Collection 2",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.842388,
+"lon": -117.009306,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926103873",
+"name": "Carlton Oaks Lodge, Ascend Hotel Collection 1",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.842088,
+"lon": -117.010036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926118408",
+"name": "Comfort Inn San Diego Miramar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.892769,
+"lon": -117.119032,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926130616",
+"name": "Comfort Inn Chula Vista San Diego South",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.648717,
+"lon": -117.064585,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926166240",
+"name": "Quality Inn & Suites Near The Border",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.559468,
+"lon": -117.063274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/927110863",
+"name": "Quality Inn San Diego I-5 Naval Base",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.683358,
+"lon": -117.11068,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/927125852",
+"name": "Quality Suites San Diego Otay Mesa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.556034,
+"lon": -116.941728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/927126812",
+"name": "Ramada Suites San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.762973,
+"lon": -117.159245,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/927307372",
+"name": "L'Auberge Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.96044,
+"lon": -117.265998,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/929624057",
+"name": "Best Western Continental Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.803678,
+"lon": -116.951967,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/929875356",
+"name": "Winner Circle Resort",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.980497,
+"lon": -117.258426,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930884193",
+"name": "Capri by the sea",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.800283,
+"lon": -117.258207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930885894",
+"name": "Found San Diego - Little Italy Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.725689,
+"lon": -117.167515,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930888560",
+"name": "Bayview Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.675477,
+"lon": -117.106521,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930891667",
+"name": "Coronado Beach Resort",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.681947,
+"lon": -117.177253,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930895865",
+"name": "Hampton Inn San Diego - Kearny Mesa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.834175,
+"lon": -117.143213,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930897225",
+"name": "Extended Stay America - San Diego - Fashion Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.778626,
+"lon": -117.16178,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930917506",
+"name": "The El Cordova Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.682555,
+"lon": -117.177551,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930919064",
+"name": "SpringHill Suites San Diego Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.771708,
+"lon": -117.137274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930923552",
+"name": "Beachcomber Shores Apartments",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.808838,
+"lon": -117.25712,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930925007",
+"name": "California Suites Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.833763,
+"lon": -117.174898,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930927528",
+"name": "Days Inn by Wyndham San Diego/Downtown/Convention Center",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.719609,
+"lon": -117.156851,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930930677",
+"name": "The Baby Grand",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.683179,
+"lon": -117.178149,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930949538",
+"name": "Best Western Americana Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.559043,
+"lon": -117.05889,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930954198",
+"name": "Holiday Inn Express San Diego-Sea World Area",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.756177,
+"lon": -117.220166,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930955442",
+"name": "Hotel Marisol Coronado",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.684776,
+"lon": -117.180301,
+"source": "openstreetmap",
+"ref": "Q111393808"
+},
+{
+"id": "osm:way/930955982",
+"name": "The Bower Coronado",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.68165,
+"lon": -117.176952,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930957292",
+"name": "Courtyard San Diego Old Town",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.75004,
+"lon": -117.195289,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930978314",
+"name": "Days Inn by Wyndham Mission Valley Qualcomm Stadium/ SDSU;Days Inn Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.781838,
+"lon": -117.084285,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930980719",
+"name": "Hilton San Diego Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.763497,
+"lon": -117.156489,
+"source": "openstreetmap",
+"ref": "Q111393778"
+},
+{
+"id": "osm:way/930981262",
+"name": "Hotel Aqua Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.726599,
+"lon": -117.228041,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930984649",
+"name": "Howard Johnson By Wyndham San Diego Chula Vista Suite Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.639192,
+"lon": -117.096786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930986770",
+"name": "Cassia Hotels",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.67865,
+"lon": -117.1089,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/930990205",
+"name": "Residence Inn San Diego Central",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.833732,
+"lon": -117.143719,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/931370123",
+"name": "Best Western Seven Seas",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.760746,
+"lon": -117.165885,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932315272",
+"name": "Urban Boutique Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.722684,
+"lon": -117.167687,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932338455",
+"name": "Sonesta ES Suites Carmel Mountain",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.977286,
+"lon": -117.084042,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932340359",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.8984,
+"lon": -117.190472,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932343954",
+"name": "La Jolla Riviera Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.852245,
+"lon": -117.257011,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932348733",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.829639,
+"lon": -117.276779,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932778754",
+"name": "Holiday Inn Express & Suites San Diego - Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.759264,
+"lon": -117.169218,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932786925",
+"name": "Travelodge El Cajon",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.794542,
+"lon": -116.966816,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932789370",
+"name": "Days Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.767707,
+"lon": -117.03599,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932793024",
+"name": "The Bay Club Hotel & Marina",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.715663,
+"lon": -117.22502,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932796929",
+"name": "Salem Court Beach House",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.785158,
+"lon": -117.253308,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932813706",
+"name": "Ramada San Diego National City",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.676191,
+"lon": -117.107404,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935154226",
+"name": "Pendry",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.709757,
+"lon": -117.159651,
+"source": "openstreetmap",
+"ref": "Q111393795"
+},
+{
+"id": "osm:way/935155984",
+"name": "Marriott Vacation Club Pulse, San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.718668,
+"lon": -117.157861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/935159873",
+"name": "Quality Inn San Diego Downtown North",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.724735,
+"lon": -117.161434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/936943601",
+"name": "The Dana On Mission Bay",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.766224,
+"lon": -117.236562,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/937468994",
+"name": "Howard Johnson Inn San Diego Sea World",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.748444,
+"lon": -117.208157,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/937471061",
+"name": "Best Western Plus Hacienda Hotel Old Town",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.75307,
+"lon": -117.193363,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956946237",
+"name": "Sunrise Inn San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.722274,
+"lon": -117.231611,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/956951607",
+"name": "The Monsaraz San Diego Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.72552,
+"lon": -117.227795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/994404251",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.808776,
+"lon": -116.96298,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/995099367",
+"name": "Best Western",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.79729,
+"lon": -116.932695,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/997536528",
+"name": "Fairfield by Marriott",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.518871,
+"lon": -117.013435,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1000395896",
+"name": "San Diego Mission Bay Resort",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.779102,
+"lon": -117.210821,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1003190795",
+"name": "Golf Hotel Tijuana",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.512282,
+"lon": -117.000301,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1008292540",
+"name": "Aryes Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.618094,
+"lon": -116.969233,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1011575402",
+"name": "Moxy San Diego Downtown/Gaslamp Quarter",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.714127,
+"lon": -117.158977,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1012924963",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.531625,
+"lon": -116.952743,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1020724258",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.812128,
+"lon": -117.115859,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1024988900",
+"name": "Hotel Extended Suites - Otay",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.532503,
+"lon": -116.954713,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1025704970",
+"name": "Extended Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.490197,
+"lon": -116.931059,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1044934486",
+"name": "Hotel Quinta",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.532048,
+"lon": -117.036376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058218911",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.651348,
+"lon": -116.95877,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1060072242",
+"name": "Holiday Inn Express & Suites Solana Beach-del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.983938,
+"lon": -117.270598,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1064371117",
+"name": "Bluewater Seaside",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.829343,
+"lon": -117.280096,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1068354692",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.758476,
+"lon": -117.198122,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1095770094",
+"name": "Best Western San Diego/Miramar Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.892253,
+"lon": -117.118854,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1116645476",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.950435,
+"lon": -117.106364,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1118321541",
+"name": "Toscana At Rancho Del Rey",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.641396,
+"lon": -117.008781,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1135525538",
+"name": "Vantaggio Suites Extended Stays",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.747966,
+"lon": -117.156583,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1164565170",
+"name": "Navy Gateway Inn and Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.698793,
+"lon": -117.194158,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1173602714",
+"name": "City Express Rio",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.524406,
+"lon": -117.014402,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1190505433",
+"name": "Best Western Santee Lodge",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.839236,
+"lon": -116.966574,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1193371896",
+"name": "Town and Country Resort Lobby",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.762944,
+"lon": -117.167795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1221776246",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.629257,
+"lon": -116.969427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1223189070",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.677043,
+"lon": -117.087899,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227319709",
+"name": "Hampton Inn & Suites Imperial Beach San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.583513,
+"lon": -117.116827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1235114921",
+"name": "Baja Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.50927,
+"lon": -116.986496,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1235114922",
+"name": "Baja Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.509291,
+"lon": -116.986014,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1237955829",
+"name": "Hotel Frontiere",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.508802,
+"lon": -116.983109,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1244826494",
+"name": "Chula Vista Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.615935,
+"lon": -117.084117,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1245300958",
+"name": "Hampton",
+"type": "hotel",
+"city": "san-diego",
+"lat": 33.027553,
+"lon": -117.273881,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1246243346",
+"name": "Palomar Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.603786,
+"lon": -117.088504,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1246910420",
+"name": "SureStay Plus Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.621216,
+"lon": -117.086168,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1284176606",
+"name": "Sentral Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.710693,
+"lon": -117.155867,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1303723229",
+"name": "Gaylord Pacific Resort Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.628192,
+"lon": -117.104231,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1312896406",
+"name": "Palacio Azteca Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.518787,
+"lon": -117.021843,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1382753200",
+"name": "Holiday Inn Express San Diego Sea World - Beach Area",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.802997,
+"lon": -117.217143,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1382753762",
+"name": "Red Roof Inn - Pacific Beach, San Diego",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.803781,
+"lon": -117.216909,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1422316021",
+"name": "Jamul Casino and Resort Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.70345,
+"lon": -116.870763,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1427030634",
+"name": "Tempo Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.934893,
+"lon": -117.240141,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1447679412",
+"name": "Ronald McDonald House",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.797183,
+"lon": -117.150291,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1457860048",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.870398,
+"lon": -117.237127,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1510778902",
+"name": "Plaza Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716231,
+"lon": -117.160812,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1520316794",
+"name": "Hotel Del Coronado",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.67986,
+"lon": -117.178848,
+"source": "openstreetmap",
+"ref": "Q1631096"
+},
+{
+"id": "osm:way/1537271565",
+"name": "Courtyard San Diego El Cajon",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.796042,
+"lon": -116.961905,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1541155892",
+"name": "Humphreys Half Moon Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.717806,
+"lon": -117.223716,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1570535178",
+"name": "The Lafayette Hotel, Swim Club & Bungalows",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.754629,
+"lon": -117.140697,
+"source": "openstreetmap",
+"ref": "Q9019849"
+},
+{
+"id": "osm:way/1573794775",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.801732,
+"lon": -117.214313,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/2373040",
+"name": "Kings Inn Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.758503,
+"lon": -117.175661,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/2446441",
+"name": "La Jolla Beach and Tennis Club",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.853461,
+"lon": -117.25961,
+"source": "openstreetmap",
+"ref": "Q111650633"
+},
+{
+"id": "osm:relation/2446523",
+"name": "La Jolla Shores Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.854983,
+"lon": -117.258171,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5972656",
+"name": "Hilton San Diego/Del Mar",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.978372,
+"lon": -117.2548,
+"source": "openstreetmap",
+"ref": "Q111393758"
+},
+{
+"id": "osm:relation/6089138",
+"name": "Sheraton La Jolla Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.870302,
+"lon": -117.231091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6174900",
+"name": "Crowne Plaza San Diego - Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.760434,
+"lon": -117.183964,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6175482",
+"name": "Fairfield Inn & Suites San Diego Old Town",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.747713,
+"lon": -117.191716,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6410602",
+"name": "Coronado Island Marriott Resort & Spa",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.69533,
+"lon": -117.165648,
+"source": "openstreetmap",
+"ref": "Q111393804"
+},
+{
+"id": "osm:relation/7303433",
+"name": "Vantaggio Suites",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.7235,
+"lon": -117.167013,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7303435",
+"name": "Porto Vista Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.724579,
+"lon": -117.16723,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7313569",
+"name": "The Horton Grand Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.710297,
+"lon": -117.1615,
+"source": "openstreetmap",
+"ref": "Q5561396"
+},
+{
+"id": "osm:relation/7316914",
+"name": "J Street Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.70983,
+"lon": -117.162547,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7317104",
+"name": "The Guild Hotel, San Diego, a Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716017,
+"lon": -117.167856,
+"source": "openstreetmap",
+"ref": "Q111887765"
+},
+{
+"id": "osm:relation/8491041",
+"name": "Baymont San Diego Downtown",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.719606,
+"lon": -117.157935,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9878280",
+"name": "Marriott Mission Valley",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.775027,
+"lon": -117.139857,
+"source": "openstreetmap",
+"ref": "Q111887761"
+},
+{
+"id": "osm:relation/12632653",
+"name": "Westgate Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.716393,
+"lon": -117.162465,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14138316",
+"name": "Courtyard by Marriott San Diego del Mar/Solana Beach",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.982881,
+"lon": -117.270371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14930153",
+"name": "Wyndham Garden San Diego near SeaWorld",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.753642,
+"lon": -117.215893,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18416371",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.647398,
+"lon": -117.062502,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19743905",
+"name": "Crystal Pier Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.796278,
+"lon": -117.256756,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/20051563",
+"name": "Admiral at Promenade",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.774918,
+"lon": -117.141846,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/20818805",
+"name": "Holiday Inn Express San Diego Airport - Old Town",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.74522,
+"lon": -117.187193,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/21363122",
+"name": "WorldMark San Diego - Balboa Park",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.719143,
+"lon": -117.154125,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/21722959",
+"name": "La Pensione Hotel",
+"type": "hotel",
+"city": "san-diego",
+"lat": 32.723231,
+"lon": -117.168604,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+32.5452421,
+-116.9769836
+],
+[
+32.5450622,
+-116.9745534
+],
+[
+32.5455004,
+-116.9756737
+],
+[
+32.7327039,
+-117.2005475
+],
+[
+32.5460249,
+-116.9774896
+],
+[
+32.7329311,
+-117.2041295
+],
+[
+32.5483099,
+-116.97445
+],
+[
+32.5474259,
+-116.975
+],
+[
+32.5465941,
+-116.9745779
+],
+[
+32.5457601,
+-116.9733028
+],
+[
+32.7329801,
+-117.2040126
+],
+[
+32.7314102,
+-117.1926452
+]
+]
+}

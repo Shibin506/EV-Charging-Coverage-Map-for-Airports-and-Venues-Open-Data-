@@ -1,0 +1,7125 @@
+{
+"city": "los-angeles",
+"venues": [
+{
+"id": "osm:way/5208863",
+"name": "Rose Bowl Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.16132,
+"lon": -118.167775,
+"source": "openstreetmap",
+"ref": "Q582280"
+},
+{
+"id": "osm:way/26320999",
+"name": "Kia Forum",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 33.958216,
+"lon": -118.341972,
+"source": "openstreetmap",
+"ref": "Q639129"
+},
+{
+"id": "osm:way/44631351",
+"name": "Easton Softball Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.076247,
+"lon": -118.453359,
+"source": "openstreetmap",
+"ref": "Q54959125"
+},
+{
+"id": "osm:way/107761777",
+"name": "Dignity Health Tennis Center",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 33.862515,
+"lon": -118.261101,
+"source": "openstreetmap",
+"ref": "Q7740065"
+},
+{
+"id": "osm:way/188532291",
+"name": "Straus Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.0703,
+"lon": -118.448438,
+"source": "openstreetmap",
+"ref": "Q105771331"
+},
+{
+"id": "osm:way/232920641",
+"name": "Jackie Robinson Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.059238,
+"lon": -118.459294,
+"source": "openstreetmap",
+"ref": "Q3157405"
+},
+{
+"id": "osm:way/242313408",
+"name": "Weingart Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.042864,
+"lon": -118.151692,
+"source": "openstreetmap",
+"ref": "Q2555922"
+},
+{
+"id": "osm:way/406923895",
+"name": "Galen Center",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.020757,
+"lon": -118.279816,
+"source": "openstreetmap",
+"ref": "Q3094568"
+},
+{
+"id": "osm:way/428021739",
+"name": "Crypto.com Arena",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.04302,
+"lon": -118.266873,
+"source": "openstreetmap",
+"ref": "Q186080"
+},
+{
+"id": "osm:way/443675312",
+"name": "Los Angeles Memorial Coliseum",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.013998,
+"lon": -118.28782,
+"source": "openstreetmap",
+"ref": "Q849784"
+},
+{
+"id": "osm:way/665447306",
+"name": "Drake Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.071972,
+"lon": -118.448535,
+"source": "openstreetmap",
+"ref": "Q5305623"
+},
+{
+"id": "osm:way/860635712",
+"name": "SoFi Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 33.953401,
+"lon": -118.339005,
+"source": "openstreetmap",
+"ref": "Q19520501"
+},
+{
+"id": "osm:way/923528080",
+"name": "Hilmer Lodge Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.045683,
+"lon": -117.836441,
+"source": "openstreetmap",
+"ref": "Q14682264"
+},
+{
+"id": "osm:way/1057789867",
+"name": "Veterans Memorial Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 33.82856,
+"lon": -118.136396,
+"source": "openstreetmap",
+"ref": "Q7923658"
+},
+{
+"id": "osm:way/1223387931",
+"name": "Santa Anita Park",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.138947,
+"lon": -118.045483,
+"source": "openstreetmap",
+"ref": "Q1126370"
+},
+{
+"id": "osm:way/1303153132",
+"name": "Murdock Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 33.884586,
+"lon": -118.332476,
+"source": "openstreetmap",
+"ref": "Q2597464"
+},
+{
+"id": "osm:way/1350369662",
+"name": "Wallis Annenberg Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.072636,
+"lon": -118.445478,
+"source": "openstreetmap",
+"ref": "Q56063943"
+},
+{
+"id": "osm:way/1353249584",
+"name": "Dodger Stadium",
+"type": "stadium",
+"city": "los-angeles",
+"lat": 34.073625,
+"lon": -118.239981,
+"source": "openstreetmap",
+"ref": "Q247420"
+},
+{
+"id": "osm:node/368173868",
+"name": "Altadena Lodge",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.172521,
+"lon": -118.088403,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/589170698",
+"name": "Hilton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.142693,
+"lon": -118.140912,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/812874036",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.911526,
+"lon": -118.070834,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1117296759",
+"name": "Zinkes Drive Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145629,
+"lon": -118.138092,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1240418790",
+"name": "The Disneyland Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.809379,
+"lon": -117.926932,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1570587377",
+"name": "Red Roof Inn San Dimas - Fairplex",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.109735,
+"lon": -117.822156,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/1768767681",
+"name": "Quality Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.146456,
+"lon": -118.082713,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2048544102",
+"name": "Proper",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.021402,
+"lon": -118.494992,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/2343810442",
+"name": "Aztec Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.151536,
+"lon": -118.005796,
+"source": "openstreetmap",
+"ref": "Q4832944"
+},
+{
+"id": "osm:node/3380949827",
+"name": "Luxe Rodeo Drive Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.068916,
+"lon": -118.402445,
+"source": "openstreetmap",
+"ref": "Q19647847"
+},
+{
+"id": "osm:node/3724149624",
+"name": "Hotel Le Reve Pasadena",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.146437,
+"lon": -118.082714,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/3811403708",
+"name": "Tradewinds Airport Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.945195,
+"lon": -118.348835,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4102239686",
+"name": "Venice Admiral Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.996339,
+"lon": -118.481003,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4113561298",
+"name": "Koryu",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.076854,
+"lon": -118.291884,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4117792191",
+"name": "租房子",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.987041,
+"lon": -117.892516,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4123733978",
+"name": "Ray W. Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.101776,
+"lon": -118.336631,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4124667094",
+"name": "Jolly Roger Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.988847,
+"lon": -118.451553,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4127462183",
+"name": "Oakwood At The Village Redondo Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.840939,
+"lon": -118.389095,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4333710497",
+"name": "Lawrence Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.994069,
+"lon": -118.472151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/4578344625",
+"name": "Ayres Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.003406,
+"lon": -117.829724,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6486232371",
+"name": "Freehand Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.044873,
+"lon": -118.256759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6486255301",
+"name": "Hotel Per La, Autograph Collection",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.046847,
+"lon": -118.255517,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6486380556",
+"name": "Courtyard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.045787,
+"lon": -118.265787,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6486385982",
+"name": "JW Marriott Los Angeles L.A. Live",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.045298,
+"lon": -118.266482,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/6486400675",
+"name": "Tuck Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.042512,
+"lon": -118.253974,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/7738466327",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.974996,
+"lon": -118.457616,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8369844542",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.045984,
+"lon": -118.265659,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/8700703844",
+"name": "Portola Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.859266,
+"lon": -117.994589,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9155856908",
+"name": "The Shay",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.028025,
+"lon": -118.387391,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9332644985",
+"name": "Jasmine Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.020843,
+"lon": -118.401404,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9355948823",
+"name": "THE COVE HOTEL",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.803931,
+"lon": -118.191136,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9370691870",
+"name": "Sheraton Grand Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.047707,
+"lon": -118.258302,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9556814989",
+"name": "Days Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.036722,
+"lon": -118.470561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9774638781",
+"name": "Homewood Suites by Hilton Los Angeles International Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946054,
+"lon": -118.392895,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9774638782",
+"name": "H Hotel Los Angeles, Curio Collection by Hilton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946053,
+"lon": -118.392718,
+"source": "openstreetmap",
+"ref": "Q111393709"
+},
+{
+"id": "osm:node/9906973056",
+"name": "Ocean Luxury Lofts & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.013051,
+"lon": -118.496336,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9956137767",
+"name": "InterContinental Los Angeles Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.050022,
+"lon": -118.260036,
+"source": "openstreetmap",
+"ref": "Q111393621"
+},
+{
+"id": "osm:node/9986845079",
+"name": "Los Angeles Athletic Club",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.046552,
+"lon": -118.25513,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/9998789017",
+"name": "Trylon hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.105417,
+"lon": -118.331477,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10078071577",
+"name": "West End Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.047447,
+"lon": -118.449043,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10129049746",
+"name": "Conrad Los Angeles Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.055138,
+"lon": -118.248506,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10131808812",
+"name": "Hotel Brooks",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.047308,
+"lon": -118.449297,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/10731687711",
+"name": "Lyfe Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.240189,
+"lon": -118.395207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11339655604",
+"name": "Malibu Beach Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.038119,
+"lon": -118.674459,
+"source": "openstreetmap",
+"ref": "Q111393703"
+},
+{
+"id": "osm:node/11421652176",
+"name": "Trend Hotel LAX",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.931259,
+"lon": -118.350903,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11651200770",
+"name": "Courtyard By Marriott Marina del Rey",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.974468,
+"lon": -118.457427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11663888143",
+"name": "Days Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.095137,
+"lon": -118.128645,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11809317197",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.8629,
+"lon": -117.879995,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11809317200",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.93374,
+"lon": -118.123041,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11809317201",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141843,
+"lon": -118.023531,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11809317202",
+"name": "TownePlace Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.140155,
+"lon": -118.001329,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11809317203",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.11858,
+"lon": -117.90856,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12092024169",
+"name": "Tuscan Garden Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.051906,
+"lon": -118.281496,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12108713271",
+"name": "Moxy",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.040664,
+"lon": -118.26749,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12108713272",
+"name": "AC Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.040913,
+"lon": -118.267241,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12215206992",
+"name": "Hotel Covell",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.09988,
+"lon": -118.290183,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/12897377401",
+"name": "The Delphi Hotel Downtown LA",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.050229,
+"lon": -118.257091,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13060987401",
+"name": "The Tiverton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063293,
+"lon": -118.442233,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13314807938",
+"name": "Hotel Lynwood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.92725,
+"lon": -118.210339,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13410029422",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.066437,
+"lon": -118.134051,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13694101009",
+"name": "STILE Downtown Los Angeles by Kasa",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.041831,
+"lon": -118.257018,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13798016001",
+"name": "Hyatt House LA - University Medical Center",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.064215,
+"lon": -118.202064,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13954855566",
+"name": "Kins Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063384,
+"lon": -118.296358,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/13955712029",
+"name": "Libra Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063642,
+"lon": -118.308259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14106057111",
+"name": "Sea Sprite Beach Club",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.861045,
+"lon": -118.401285,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/14410817501",
+"name": "AC Hotels Pasadena",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145452,
+"lon": -118.138827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/27525573",
+"name": "Hyatt Regency Long Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.76316,
+"lon": -118.190821,
+"source": "openstreetmap",
+"ref": "Q111393726"
+},
+{
+"id": "osm:way/33528271",
+"name": "Westin Bonaventure",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.052758,
+"lon": -118.255853,
+"source": "openstreetmap",
+"ref": "Q371058"
+},
+{
+"id": "osm:way/39022730",
+"name": "Residence Inn Los Angeles LAX/Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.890693,
+"lon": -118.394766,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/41285512",
+"name": "The Commerce Casino & Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.998851,
+"lon": -118.14535,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/43071461",
+"name": "The Langham Huntington",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.120732,
+"lon": -118.133696,
+"source": "openstreetmap",
+"ref": "Q7745449"
+},
+{
+"id": "osm:way/43342001",
+"name": "Fairmont Century Plaza",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.057508,
+"lon": -118.415723,
+"source": "openstreetmap",
+"ref": "Q2795889"
+},
+{
+"id": "osm:way/49248607",
+"name": "Hotel Dena",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.142956,
+"lon": -118.14422,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/49249079",
+"name": "Hampton Inn Los Angeles/Arcadia/Pasadena;Hampton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141177,
+"lon": -118.023442,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/67301205",
+"name": "Marriott Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.883002,
+"lon": -118.024027,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/87247172",
+"name": "Rose & Crown Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.146262,
+"lon": -118.125779,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/96082594",
+"name": "Travelodge",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.146457,
+"lon": -118.10648,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/97790954",
+"name": "Hotel Beverly Terrace",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.080275,
+"lon": -118.390108,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/101206954",
+"name": "Howard Johnsons",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.146367,
+"lon": -118.117536,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/101650082",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.804405,
+"lon": -118.141609,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/108052530",
+"name": "Four Points by Sheraton Anaheim",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.81736,
+"lon": -117.916426,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/120598416",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.917352,
+"lon": -117.887664,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/120857435",
+"name": "Best Western Courtesy Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.817703,
+"lon": -117.923609,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/132762895",
+"name": "Doubletree Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.003868,
+"lon": -118.150703,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/133752089",
+"name": "Hilton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.186163,
+"lon": -118.596495,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/138203847",
+"name": "Montrose at Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.087792,
+"lon": -118.387402,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/143526364",
+"name": "Extended Stay America - Los Angeles - San Dimas",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.107428,
+"lon": -117.817561,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/154501514",
+"name": "Hotel Hermosa",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.872444,
+"lon": -118.395731,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/177239504",
+"name": "America Extended Stay",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.230138,
+"lon": -118.55439,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/184772350",
+"name": "Plaza la Reina",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.059976,
+"lon": -118.442372,
+"source": "openstreetmap",
+"ref": "Q111887741"
+},
+{
+"id": "osm:way/184772367",
+"name": "W Los Angeles - West Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.06298,
+"lon": -118.441,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/184955587",
+"name": "Hotel Angeleno",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.073752,
+"lon": -118.468202,
+"source": "openstreetmap",
+"ref": "Q111393665"
+},
+{
+"id": "osm:way/185084329",
+"name": "Hilgard House Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063201,
+"lon": -118.441744,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/186843825",
+"name": "Hilton Long Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.768031,
+"lon": -118.201389,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/189899322",
+"name": "The Culver Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.023835,
+"lon": -118.394165,
+"source": "openstreetmap",
+"ref": "Q3699364"
+},
+{
+"id": "osm:way/194210112",
+"name": "Loews Santa Monica Beach Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.009094,
+"lon": -118.493151,
+"source": "openstreetmap",
+"ref": "Q111393696"
+},
+{
+"id": "osm:way/206510497",
+"name": "Dream Hollywood, by Hyatt",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.100172,
+"lon": -118.330192,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/209298725",
+"name": "Travelodge Fullerton Near Anaheim",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.85719,
+"lon": -117.942236,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/209300195",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.868028,
+"lon": -117.880127,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/214788798",
+"name": "Days Inn Los Angeles LAX/Redondo And Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.888621,
+"lon": -118.351803,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/222718032",
+"name": "Hyatt Centric The Pike Long Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.764988,
+"lon": -118.194664,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/222854732",
+"name": "Knott's Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.840434,
+"lon": -117.998671,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/223999859",
+"name": "Holiday Inn Express Hermosa Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.855326,
+"lon": -118.390862,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229308242",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.854768,
+"lon": -117.925886,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229314034",
+"name": "Days Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.856959,
+"lon": -117.999333,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229314049",
+"name": "Fairfield Inn & Suites Anaheim North/Buena Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.858566,
+"lon": -117.995974,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229352084",
+"name": "Sheraton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.868475,
+"lon": -118.060644,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/229509858",
+"name": "Best Western Pasadena Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145926,
+"lon": -118.07702,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/244217569",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.910369,
+"lon": -117.856432,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/254303134",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141276,
+"lon": -118.024436,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/254303135",
+"name": "Springhill Suites Pasadena Arcadia",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141048,
+"lon": -118.025739,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/262969859",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.979774,
+"lon": -118.39519,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/268531006",
+"name": "Best Western Diamond Bar",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.020615,
+"lon": -117.812908,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/272697411",
+"name": "Hotel Casa Del Mar",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.006397,
+"lon": -118.491248,
+"source": "openstreetmap",
+"ref": "Q5047943"
+},
+{
+"id": "osm:way/285363539",
+"name": "Jamaica Bay Inn Marina Del Rey, Tapestry Collection by Hilton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.98248,
+"lon": -118.457883,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/285835096",
+"name": "Torrance Marriott Redondo Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.835859,
+"lon": -118.350571,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/286205446",
+"name": "Howard Johnson by Wyndham Torrance",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.83824,
+"lon": -118.351407,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/286205452",
+"name": "Extended Stay America Hotel Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.838123,
+"lon": -118.347483,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/286205454",
+"name": "Best Western Plus Avita Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.838106,
+"lon": -118.348141,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/290160280",
+"name": "Crescent Hotel Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.071226,
+"lon": -118.400324,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/294057160",
+"name": "Marriott Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.803862,
+"lon": -118.047049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/294838327",
+"name": "Shore Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.012524,
+"lon": -118.495626,
+"source": "openstreetmap",
+"ref": "Q111393695"
+},
+{
+"id": "osm:way/295958155",
+"name": "Marriott",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.811468,
+"lon": -118.138442,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/297560348",
+"name": "Days Inn by Wyndham Long Beach City Center",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.789574,
+"lon": -118.173035,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/297839699",
+"name": "The Cove Hotel, Ascend Hotel Collection",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.803909,
+"lon": -118.190826,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/304192110",
+"name": "Courtyard by Marroit",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.828346,
+"lon": -118.143895,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/304720518",
+"name": "Renaissance Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.948897,
+"lon": -118.384861,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/305397454",
+"name": "The Pierside Santa Monica",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.011853,
+"lon": -118.494055,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/320869262",
+"name": "Good Nite Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.85823,
+"lon": -118.01001,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/324023530",
+"name": "Los Angeles Marriott Burbank Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.194008,
+"lon": -118.348045,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/326496445",
+"name": "Renaissance Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.94888,
+"lon": -118.385416,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/336966400",
+"name": "SpringHill Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.817433,
+"lon": -117.926793,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/346998419",
+"name": "Courtyard by Marriott Santa Monica",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.01453,
+"lon": -118.491639,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/350237519",
+"name": "Holiday Inn la Mirada",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.884866,
+"lon": -118.026286,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/351202542",
+"name": "Marriott Long Beach Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.76753,
+"lon": -118.191736,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/351221057",
+"name": "Courtyard Long Beach Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.767631,
+"lon": -118.185738,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/351221064",
+"name": "The Inn of Long Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.769012,
+"lon": -118.185493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/351905062",
+"name": "Crystal Casino & Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.875208,
+"lon": -118.220627,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/357146032",
+"name": "Seaview Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.007984,
+"lon": -118.491224,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/357146035",
+"name": "Viceroy Santa Monica",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.008139,
+"lon": -118.490442,
+"source": "openstreetmap",
+"ref": "Q111393698"
+},
+{
+"id": "osm:way/358797304",
+"name": "Days Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.917939,
+"lon": -117.928074,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/360892419",
+"name": "Courtyard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.148715,
+"lon": -118.150076,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/365025310",
+"name": "Hotel Del Flores",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.071332,
+"lon": -118.400436,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/366077093",
+"name": "Quality Inn & Suites Westminster Seal Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.759443,
+"lon": -118.014004,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/367146737",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.157765,
+"lon": -118.257437,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/367164923",
+"name": "Resort Style Walk to the Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.978533,
+"lon": -118.459694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/367169287",
+"name": "Century Wilshire",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.059678,
+"lon": -118.438683,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/367169288",
+"name": "Kimpton Hotel Palomar Los Angeles - Beverly Hills - a Kimpton Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.060048,
+"lon": -118.437407,
+"source": "openstreetmap",
+"ref": "Q111393669"
+},
+{
+"id": "osm:way/371499440",
+"name": "Hampton Inn Los Angeles Int'l Airport/Hawthorne",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.930693,
+"lon": -118.350749,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/374812150",
+"name": "Sonesta Redondo Beach & Marina",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.845299,
+"lon": -118.392563,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/375100151",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.14279,
+"lon": -118.021953,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/375100152",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.143101,
+"lon": -118.022599,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/376153288",
+"name": "Rotex Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.052886,
+"lon": -118.312493,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/377399594",
+"name": "Comfort Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098383,
+"lon": -118.343229,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/379873869",
+"name": "Best Western Woodland Hills Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.168092,
+"lon": -118.60324,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/379873895",
+"name": "Courtyard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.167688,
+"lon": -118.593124,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/380023085",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.167816,
+"lon": -118.619689,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/386395829",
+"name": "Embassy Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.939605,
+"lon": -118.13037,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/386481587",
+"name": "Kemayan Royale",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.067852,
+"lon": -118.427858,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390227035",
+"name": "Marriott Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.056562,
+"lon": -118.395685,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390227036",
+"name": "Cameo Beverly Hills, LXR Hotels & Resorts",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.055335,
+"lon": -118.398539,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390227037",
+"name": "Burton House, Beverly Hills, A Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.055706,
+"lon": -118.396132,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390841914",
+"name": "Gateway Hotel Santa Monica",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.028244,
+"lon": -118.480065,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390897791",
+"name": "The Carlyle Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.056485,
+"lon": -118.384002,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390898078",
+"name": "SIXTY Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.06671,
+"lon": -118.396185,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/390972886",
+"name": "Beverly Wilshire",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.066413,
+"lon": -118.40074,
+"source": "openstreetmap",
+"ref": "Q1630836"
+},
+{
+"id": "osm:way/390999505",
+"name": "Ramada Plaza West Hollywood Hotel & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.088646,
+"lon": -118.378694,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391198162",
+"name": "Palihouse West Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.072713,
+"lon": -118.372827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391212062",
+"name": "The London West Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.0897,
+"lon": -118.38502,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391227829",
+"name": "Chamberlain West Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.089831,
+"lon": -118.378893,
+"source": "openstreetmap",
+"ref": "Q5069589"
+},
+{
+"id": "osm:way/391294657",
+"name": "Best Western Royal Palace Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.03454,
+"lon": -118.433308,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/391383681",
+"name": "Sofitel Los Angeles at Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.076352,
+"lon": -118.377571,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393584671",
+"name": "AAA",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.186167,
+"lon": -118.621474,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393591501",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.170289,
+"lon": -118.573981,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/393591502",
+"name": "Hope the Mission",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.170732,
+"lon": -118.573014,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/397026158",
+"name": "Hampton Inn and Suites Seal Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.759015,
+"lon": -118.081371,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/398224423",
+"name": "Glendora Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.129271,
+"lon": -117.855738,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/398282112",
+"name": "Hampton Inn & Suites Santa Monica",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.014978,
+"lon": -118.491088,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/401748012",
+"name": "SpringHill Suites Los Angeles LAX/Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.898943,
+"lon": -118.377828,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/401904732",
+"name": "Oxford Palace",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.058151,
+"lon": -118.308235,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/401907373",
+"name": "Hometel Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.057508,
+"lon": -118.296794,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/406923924",
+"name": "University of Southern California Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.019291,
+"lon": -118.281085,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407356075",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.71862,
+"lon": -118.282344,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407364775",
+"name": "Americas Best Value Inn & Suites Los Angeles Downtown SW",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.007997,
+"lon": -118.308583,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407378376",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.872504,
+"lon": -118.263549,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407378932",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.872014,
+"lon": -118.269223,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407397871",
+"name": "Crowne Plaza Los Angeles Harbor Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.738308,
+"lon": -118.282047,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407401031",
+"name": "All Star Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.740256,
+"lon": -118.28826,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407440634",
+"name": "Budget Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.974864,
+"lon": -118.31655,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/407441964",
+"name": "Hotel Maya - a DoubleTree by Hilton Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.75709,
+"lon": -118.198538,
+"source": "openstreetmap",
+"ref": "Q111393728"
+},
+{
+"id": "osm:way/407772464",
+"name": "Best Western Los Angeles World Port Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.79036,
+"lon": -118.283151,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/409026969",
+"name": "Holiday Inn Los Angeles Gateway - Torrance",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.850778,
+"lon": -118.289255,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/409213979",
+"name": "Sonesta Select Los Angeles Torrance South Bay",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.859066,
+"lon": -118.312159,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412108579",
+"name": "Travel Inn Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.972346,
+"lon": -118.291153,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412294613",
+"name": "Miyako Hybrid Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.834666,
+"lon": -118.30984,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412319631",
+"name": "Venice Beach House",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.980028,
+"lon": -118.466914,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412319858",
+"name": "Venice On The Beach Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.980302,
+"lon": -118.467707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/412456431",
+"name": "Hotel Erwin",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.986964,
+"lon": -118.472468,
+"source": "openstreetmap",
+"ref": "Q111393702"
+},
+{
+"id": "osm:way/412766777",
+"name": "Venice/Marina Beachfront Bungalow",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.978271,
+"lon": -118.465996,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413226210",
+"name": "Sonesta Los Angeles Airport LAX",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946355,
+"lon": -118.389056,
+"source": "openstreetmap",
+"ref": "Q111393707"
+},
+{
+"id": "osm:way/413226213",
+"name": "Embassy Suites by Hilton Los Angeles International Airport North",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946966,
+"lon": -118.386553,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413226238",
+"name": "Sheraton Gateway Los Angeles Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946634,
+"lon": -118.390828,
+"source": "openstreetmap",
+"ref": "Q111393708"
+},
+{
+"id": "osm:way/413226259",
+"name": "Hyatt Regency Los Angeles International Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946076,
+"lon": -118.395166,
+"source": "openstreetmap",
+"ref": "Q111393710"
+},
+{
+"id": "osm:way/413227404",
+"name": "Hyatt Place LAX / Century Blvd",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946302,
+"lon": -118.388239,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413227693",
+"name": "Courtyard Los Angeles LAX/Century Boulevard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946818,
+"lon": -118.393651,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413227697",
+"name": "The Westin Los Angeles Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.944446,
+"lon": -118.374105,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413227964",
+"name": "Residence Inn Los Angeles LAX/Century Boulevard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.94614,
+"lon": -118.387383,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413241993",
+"name": "AIR Venice",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.994874,
+"lon": -118.480396,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413678851",
+"name": "Cadillac Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.993994,
+"lon": -118.479563,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/413678932",
+"name": "Venice Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.993733,
+"lon": -118.479337,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414036150",
+"name": "Hotel MdR",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.984946,
+"lon": -118.440928,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414206417",
+"name": "Ramada Marina Del Rey",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.990016,
+"lon": -118.449337,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/414278344",
+"name": "Palihotel Culver City",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.022962,
+"lon": -118.393497,
+"source": "openstreetmap",
+"ref": "Q111887744"
+},
+{
+"id": "osm:way/414714967",
+"name": "Marina del Rey Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.979958,
+"lon": -118.445514,
+"source": "openstreetmap",
+"ref": "Q111393701"
+},
+{
+"id": "osm:way/414714978",
+"name": "The Ritz-Carlton Marina del Rey",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.98432,
+"lon": -118.450761,
+"source": "openstreetmap",
+"ref": "Q111393700"
+},
+{
+"id": "osm:way/414720899",
+"name": "The Kinney Venice Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.987509,
+"lon": -118.453816,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/415373945",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.959063,
+"lon": -118.384932,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/419823551",
+"name": "Avenue Hotel, Ascend Hotel Collection",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.077154,
+"lon": -118.292216,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/419910818",
+"name": "Silver Lake Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.075848,
+"lon": -118.285138,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/419945653",
+"name": "Hampton Inn by Hilton Los Angeles Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.942661,
+"lon": -118.369601,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/419946775",
+"name": "Comfort Inn Los Angeles Near Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.081089,
+"lon": -118.270407,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/419974973",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.058704,
+"lon": -118.274233,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420141397",
+"name": "LAX Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.925935,
+"lon": -118.378026,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420146162",
+"name": "Economy Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.097745,
+"lon": -118.306041,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420147164",
+"name": "Hollywood Stars Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098419,
+"lon": -118.308338,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420148155",
+"name": "Silver Lake Pool & Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.091852,
+"lon": -118.282819,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420302744",
+"name": "Holiday Inn Los Angeles - LAX Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.94621,
+"lon": -118.370963,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420302769",
+"name": "Hilton Garden Inn LAX Los Angeles Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.945737,
+"lon": -118.371836,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420317973",
+"name": "Days Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.961641,
+"lon": -118.372332,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420318383",
+"name": "Best Western Airpark Hotel-Los Angeles Lax Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.961346,
+"lon": -118.367762,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420442967",
+"name": "Chateau Celeste Hollywood Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.092951,
+"lon": -118.292119,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420458200",
+"name": "Travelodge Hollywood-Vermont/Sunset",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.096893,
+"lon": -118.292353,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420674106",
+"name": "Four Points by Sheraton Los Angeles International Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.947901,
+"lon": -118.385002,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/420679572",
+"name": "Hotel June",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.958758,
+"lon": -118.418732,
+"source": "openstreetmap",
+"ref": "Q111887747"
+},
+{
+"id": "osm:way/420985974",
+"name": "Embassy Suites by Hilton Los Angeles International Airport South",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.930592,
+"lon": -118.400738,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/421670277",
+"name": "Hollywood Historic Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.083344,
+"lon": -118.313043,
+"source": "openstreetmap",
+"ref": "Q5882835"
+},
+{
+"id": "osm:way/421682252",
+"name": "Dunes Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098459,
+"lon": -118.312418,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/421953295",
+"name": "Hilton Los Angeles Culver City",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.982517,
+"lon": -118.396282,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/421953299",
+"name": "Four Points",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.983181,
+"lon": -118.393637,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/421953371",
+"name": "Courtyard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.981742,
+"lon": -118.392407,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422141132",
+"name": "Hollywood Night Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.103358,
+"lon": -118.323669,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422142251",
+"name": "Hollywood Panorama Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098551,
+"lon": -118.319258,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422145255",
+"name": "Le Bon Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.100208,
+"lon": -118.324944,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422145336",
+"name": "Villa Delle Stelle",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.099092,
+"lon": -118.321781,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422478727",
+"name": "Foghorn Harbor Inn Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.980168,
+"lon": -118.458696,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422478740",
+"name": "Marina del Rey Marriott",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.982184,
+"lon": -118.459845,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422494620",
+"name": "Brentwood Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.058193,
+"lon": -118.478177,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422518038",
+"name": "Olivia Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.050887,
+"lon": -118.432911,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/422876648",
+"name": "UCLA Guest House",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.074553,
+"lon": -118.438482,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/423010402",
+"name": "Rose Bowl Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.139774,
+"lon": -118.198848,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/423021318",
+"name": "ReTan",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.10262,
+"lon": -118.333027,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/423021347",
+"name": "The Aster",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.10239,
+"lon": -118.327143,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/423021364",
+"name": "The Hotel Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.103719,
+"lon": -118.328812,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/423253965",
+"name": "Mama Shelter (Los Angeles)",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.099623,
+"lon": -118.331376,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424105901",
+"name": "Orange Drive Hostel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.103517,
+"lon": -118.341307,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424105981",
+"name": "Hollywood Orchid Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.103121,
+"lon": -118.340626,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424106008",
+"name": "Fenix Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.103837,
+"lon": -118.344421,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424106039",
+"name": "Loews Hollywood Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.103266,
+"lon": -118.339597,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424106043",
+"name": "Hollywood Celebrity Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.10374,
+"lon": -118.340607,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424945821",
+"name": "DoubleTree by Hilton Hotel LAX - El Segundo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.919767,
+"lon": -118.391812,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/424946253",
+"name": "Hilton Garden Inn LAX/El Segundo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.923032,
+"lon": -118.388364,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425167282",
+"name": "InterContinental Los Angeles Century City",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.054129,
+"lon": -118.412342,
+"source": "openstreetmap",
+"ref": "Q130341657"
+},
+{
+"id": "osm:way/425181745",
+"name": "Claremont Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.060823,
+"lon": -118.442769,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425181778",
+"name": "Royal Palace Westwood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.060623,
+"lon": -118.442824,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425352013",
+"name": "Maison 140 Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.06564,
+"lon": -118.409676,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425352261",
+"name": "The Mosaic Hotel Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.066119,
+"lon": -118.409119,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425352287",
+"name": "The Peninsula Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.065747,
+"lon": -118.410552,
+"source": "openstreetmap",
+"ref": "Q7756546"
+},
+{
+"id": "osm:way/425413669",
+"name": "L'Ermitage Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.072636,
+"lon": -118.395424,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425432729",
+"name": "Found Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.03975,
+"lon": -118.466075,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425656079",
+"name": "The MOMENT Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.097686,
+"lon": -118.351452,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/425737804",
+"name": "Palihotel Melrose Avenue",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.083535,
+"lon": -118.36294,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426209870",
+"name": "Hollywood Inn Express South",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.067797,
+"lon": -118.270032,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426254711",
+"name": "Central Lake Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.061582,
+"lon": -118.270797,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426255093",
+"name": "Cameo Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.059028,
+"lon": -118.271668,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426709281",
+"name": "Hotel Solaire",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.054156,
+"lon": -118.272862,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426709640",
+"name": "The Mayfair Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.051823,
+"lon": -118.267853,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426712359",
+"name": "Staples Centre Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.051019,
+"lon": -118.277089,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426712547",
+"name": "The Live Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.051318,
+"lon": -118.277659,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426752786",
+"name": "La Quinta Inn & Suites Inglewood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.931277,
+"lon": -118.34347,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426842077",
+"name": "Courtyard Los Angeles Century City/Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.05247,
+"lon": -118.416759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/426842161",
+"name": "The Century Park Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.051911,
+"lon": -118.417638,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427228732",
+"name": "GreenTree Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.095362,
+"lon": -118.150722,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427272087",
+"name": "Best Western Plus La Mid-Town Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063345,
+"lon": -118.293264,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427274619",
+"name": "Hotel Normandie",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063339,
+"lon": -118.300731,
+"source": "openstreetmap",
+"ref": "Q28222569"
+},
+{
+"id": "osm:way/427274623",
+"name": "The Line",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.062185,
+"lon": -118.300984,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427526450",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.106641,
+"lon": -118.337797,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427526918",
+"name": "Hotel Lexen",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.107221,
+"lon": -118.337101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427527055",
+"name": "BLVD",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.107002,
+"lon": -118.336867,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427532193",
+"name": "The L.A. Grand Hotel Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.054701,
+"lon": -118.255583,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427532195",
+"name": "Omni Los Angeles Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.052576,
+"lon": -118.250434,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427533181",
+"name": "Park Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.060914,
+"lon": -118.279116,
+"source": "openstreetmap",
+"ref": "Q3365423"
+},
+{
+"id": "osm:way/427596967",
+"name": "Best Western Plus Gardena Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.900625,
+"lon": -118.308847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427741648",
+"name": "The Adler",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.10541,
+"lon": -118.323688,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427817498",
+"name": "Miyako Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.049667,
+"lon": -118.240279,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427817535",
+"name": "New Daimaru Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.04978,
+"lon": -118.239643,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427817542",
+"name": "Little Tokyo Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.050092,
+"lon": -118.240012,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427817639",
+"name": "DoubleTree by Hilton Hotel Los Angeles Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.05053,
+"lon": -118.242665,
+"source": "openstreetmap",
+"ref": "Q5299633"
+},
+{
+"id": "osm:way/427938800",
+"name": "La Jolla Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.041047,
+"lon": -118.242807,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427938918",
+"name": "Regal Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.040683,
+"lon": -118.242222,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427938922",
+"name": "Rossmore Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.039931,
+"lon": -118.241009,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427939193",
+"name": "Ellis Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.040458,
+"lon": -118.242844,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427942886",
+"name": "Kawada Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.052743,
+"lon": -118.247705,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/427942941",
+"name": "Senator Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.043633,
+"lon": -118.252568,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428015098",
+"name": "St. George Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.049174,
+"lon": -118.245319,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428015195",
+"name": "King Edward Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.046409,
+"lon": -118.247745,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428017455",
+"name": "Rosslyn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.046766,
+"lon": -118.248982,
+"source": "openstreetmap",
+"ref": "Q44960310"
+},
+{
+"id": "osm:way/428017457",
+"name": "Stay on Main",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.044202,
+"lon": -118.250579,
+"source": "openstreetmap",
+"ref": "Q5161852"
+},
+{
+"id": "osm:way/428017466",
+"name": "Sanborn Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.045829,
+"lon": -118.248889,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428017484",
+"name": "Baltimore Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.046019,
+"lon": -118.248059,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428021724",
+"name": "Hotel Figueroa, Unbound Collection by Hyatt",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.045542,
+"lon": -118.264073,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428021727",
+"name": "Hilton Checkers",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.049612,
+"lon": -118.254985,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428021756",
+"name": "Hotel Lindy",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.04503,
+"lon": -118.256207,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428021760",
+"name": "Stillwell",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.044739,
+"lon": -118.258477,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428021804",
+"name": "The Wayfarer",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.047125,
+"lon": -118.260726,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428021889",
+"name": "O Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.047017,
+"lon": -118.26084,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428024326",
+"name": "Luxe Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.044199,
+"lon": -118.264193,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428128060",
+"name": "The Hoxton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.039724,
+"lon": -118.258554,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428128177",
+"name": "Proper Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.039301,
+"lon": -118.258888,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428231777",
+"name": "Griffith Park Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.160322,
+"lon": -118.299657,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428391577",
+"name": "Los Feliz Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.124698,
+"lon": -118.266894,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428482647",
+"name": "Lulz",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.030562,
+"lon": -118.349356,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428623476",
+"name": "Comfort Inn Near Old Town Pasadena in Eagle Rock",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.139221,
+"lon": -118.216793,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428628101",
+"name": "Kimpton Hotel Wilshire",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063898,
+"lon": -118.365996,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428628132",
+"name": "AC Hotel Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.064127,
+"lon": -118.368039,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428628493",
+"name": "Wilshire Crest Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.064731,
+"lon": -118.365354,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428637633",
+"name": "Garden Suite Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.060424,
+"lon": -118.309543,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/428854288",
+"name": "Chateau Marmont",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098257,
+"lon": -118.368477,
+"source": "openstreetmap",
+"ref": "Q741123"
+},
+{
+"id": "osm:way/429090768",
+"name": "Highland Park Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.122161,
+"lon": -118.209274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429230686",
+"name": "Best Western Plus Glendale",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.143088,
+"lon": -118.228422,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429313700",
+"name": "The Standard, Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.095902,
+"lon": -118.370989,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429313736",
+"name": "Andaz West Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.095401,
+"lon": -118.373182,
+"source": "openstreetmap",
+"ref": "Q4753642"
+},
+{
+"id": "osm:way/429313741",
+"name": "Hotel Ziggy on Sunset",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.09437,
+"lon": -118.374924,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429313754",
+"name": "Sunset Tower Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.095058,
+"lon": -118.372116,
+"source": "openstreetmap",
+"ref": "Q7641361"
+},
+{
+"id": "osm:way/429313755",
+"name": "The Valorian West Hollywood, Curio Collection by Hilton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.094478,
+"lon": -118.374365,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429320344",
+"name": "Best Western Plus Dragon Gate Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.063164,
+"lon": -118.238953,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429385515",
+"name": "Tilt Hotel Universal/Hollywood, Ascend Hotel Collection",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.128755,
+"lon": -118.348186,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429564699",
+"name": "Anza",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.156976,
+"lon": -118.642257,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429564700",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.151485,
+"lon": -118.64872,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429627682",
+"name": "Flamingo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.181341,
+"lon": -118.385054,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429627751",
+"name": "Comfort Inn & Suites Near Universal - N. Hollywood - Burbank",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.182582,
+"lon": -118.385962,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/429635012",
+"name": "Econo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.164565,
+"lon": -118.365621,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/430082786",
+"name": "Hampton Inn North Hollywood - Burbank Area",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.171852,
+"lon": -118.377942,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/430303942",
+"name": "Best Western Burbank Airport Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.208953,
+"lon": -118.388351,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/430515687",
+"name": "Hyland Inn Van Nuys",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.198677,
+"lon": -118.466755,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/430519576",
+"name": "Granada Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.279334,
+"lon": -118.470687,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/430519740",
+"name": "Granada Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.279539,
+"lon": -118.470299,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/431024713",
+"name": "Courtyard Los Angeles Sherman Oaks",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.154869,
+"lon": -118.469542,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/431173948",
+"name": "Showtime Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141222,
+"lon": -118.372941,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/431174094",
+"name": "BLVD Hotel & SPA",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.138174,
+"lon": -118.365153,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/431206598",
+"name": "Best Western Plus Carriage Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.170576,
+"lon": -118.466743,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/431206599",
+"name": "Best Western Plus Carriage Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.171359,
+"lon": -118.466693,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/431381660",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.173297,
+"lon": -118.46578,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/431605717",
+"name": "The Tangerine",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.152443,
+"lon": -118.342234,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432107055",
+"name": "Sportsmen's Lodge",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145734,
+"lon": -118.41212,
+"source": "openstreetmap",
+"ref": "Q7579988"
+},
+{
+"id": "osm:way/432119556",
+"name": "Redwood Lodge Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.232777,
+"lon": -118.387282,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432119781",
+"name": "Redwood Lodge Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.232592,
+"lon": -118.387491,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432169438",
+"name": "Studio City Court Yard Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145605,
+"lon": -118.414894,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432306474",
+"name": "Hotel Amarano Burbank-Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.155864,
+"lon": -118.3455,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432307493",
+"name": "Best Western Plus Media Center Inn and Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.151855,
+"lon": -118.342284,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432315799",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.206882,
+"lon": -118.342393,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/432321775",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.220321,
+"lon": -118.471372,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/438331516",
+"name": "The Queen Mary",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.752876,
+"lon": -118.189791,
+"source": "openstreetmap",
+"ref": "Q752939"
+},
+{
+"id": "osm:way/439093118",
+"name": "Westin Pasadena",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.148987,
+"lon": -118.141918,
+"source": "openstreetmap",
+"ref": "Q111393587"
+},
+{
+"id": "osm:way/439246985",
+"name": "Eddy Redondo Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.81835,
+"lon": -118.381791,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439248880",
+"name": "La Venta Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.795114,
+"lon": -118.400145,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439266753",
+"name": "Travelodge Culver City",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.008862,
+"lon": -118.413176,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439266885",
+"name": "Ramada",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.010725,
+"lon": -118.414726,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439541336",
+"name": "Portofino Hotel & Marina",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.845342,
+"lon": -118.397436,
+"source": "openstreetmap",
+"ref": "Q111393721"
+},
+{
+"id": "osm:way/439593938",
+"name": "The Belamar Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.900669,
+"lon": -118.396715,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439601500",
+"name": "Westdrift Manhattan Beach, Autograph Collection",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.899995,
+"lon": -118.388145,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439613650",
+"name": "TownPlace Suites;TownePlace Suites Los Angeles LAX/Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.90067,
+"lon": -118.378068,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/439748145",
+"name": "Aloft El Segundo - Los Angeles Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.922086,
+"lon": -118.396834,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440269340",
+"name": "Petit Ermitage",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.087108,
+"lon": -118.383938,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440270558",
+"name": "Travelodge Convention Center",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.767716,
+"lon": -118.184638,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440291449",
+"name": "Huntley Santa Monica Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.0188,
+"lon": -118.501096,
+"source": "openstreetmap",
+"ref": "Q111393692"
+},
+{
+"id": "osm:way/440291474",
+"name": "Palihouse Santa Monica",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.021181,
+"lon": -118.501958,
+"source": "openstreetmap",
+"ref": "Q111393691"
+},
+{
+"id": "osm:way/440292657",
+"name": "Ocean Park Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.008083,
+"lon": -118.478224,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440296261",
+"name": "Hyatt Centric Delfina Santa Monica",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.010623,
+"lon": -118.48536,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440299407",
+"name": "Hotel Shangri-La",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.015466,
+"lon": -118.499114,
+"source": "openstreetmap",
+"ref": "Q14682379"
+},
+{
+"id": "osm:way/440299472",
+"name": "Ocean View Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.01328,
+"lon": -118.496475,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440299494",
+"name": "Hotel Carmel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.01395,
+"lon": -118.495428,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440299555",
+"name": "The Georgian",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.013858,
+"lon": -118.497224,
+"source": "openstreetmap",
+"ref": "Q99978247"
+},
+{
+"id": "osm:way/440324744",
+"name": "Hilton Garden Inn Los Angeles Montebello",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.027273,
+"lon": -118.133827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440511087",
+"name": "Days Inn by Wyndham Downey",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.936153,
+"lon": -118.123179,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440735101",
+"name": "Best Western of Long Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.788751,
+"lon": -118.189948,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440810273",
+"name": "Ocean Park Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.021198,
+"lon": -118.452471,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440821610",
+"name": "Lotus Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.96201,
+"lon": -118.363385,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440829203",
+"name": "Quality Inn & Suites Los Angeles Airport - Lax",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.944975,
+"lon": -118.364315,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440849608",
+"name": "The Ambrose",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.030498,
+"lon": -118.481513,
+"source": "openstreetmap",
+"ref": "Q111393685"
+},
+{
+"id": "osm:way/440858146",
+"name": "Sandbourne Santa Monica, Autograph Collection",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.008494,
+"lon": -118.492465,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/440858197",
+"name": "Hilton Santa Monica Hotel & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.011807,
+"lon": -118.488999,
+"source": "openstreetmap",
+"ref": "Q111887746"
+},
+{
+"id": "osm:way/440999995",
+"name": "Liberty hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.79124,
+"lon": -118.167913,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/441287264",
+"name": "Hotel Royal",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.769607,
+"lon": -118.186889,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/441298851",
+"name": "The Varden Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.771229,
+"lon": -118.194145,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/441299851",
+"name": "La Quinta Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.83195,
+"lon": -118.06632,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/441307564",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.832294,
+"lon": -118.258662,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/441481096",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.804278,
+"lon": -118.146454,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442292100",
+"name": "Best Western",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.895315,
+"lon": -118.351783,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442325914",
+"name": "Quality Inn & Suites Hermosa Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.863456,
+"lon": -118.390908,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442326046",
+"name": "Hampton Inn & Suites Hermosa Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.866057,
+"lon": -118.393035,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442334471",
+"name": "Torrance Inn LAX Airport Area",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.820724,
+"lon": -118.324663,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442334822",
+"name": "Bluestem Hotel Torrance-Los Angeles, Ascend Hotel Collection",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.82111,
+"lon": -118.326978,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442335628",
+"name": "Holiday Inn Express Hotel & Suites Los Angeles Airport Hawthorne",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.930143,
+"lon": -118.351887,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442335646",
+"name": "Candlewood Suites Lax Hawthorne",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.930496,
+"lon": -118.35189,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442349939",
+"name": "Best Western Plus Suites Hotel - Los Angeles Lax Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.945744,
+"lon": -118.365766,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442352040",
+"name": "H3 Inn & Suites - LAX Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.945785,
+"lon": -118.360464,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442354248",
+"name": "Elev8 Hotel Los Angeles LAX",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.944965,
+"lon": -118.349733,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442358341",
+"name": "Holly Crest Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.945795,
+"lon": -118.344986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442426339",
+"name": "Baymont Lawndale/South Bay",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.896788,
+"lon": -118.351847,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442426399",
+"name": "Travelers Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.89718,
+"lon": -118.351795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442488496",
+"name": "Manhattan Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.899187,
+"lon": -118.39635,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442773044",
+"name": "The Redondo Beach Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.846749,
+"lon": -118.393406,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442823955",
+"name": "Extended Stay America - Los Angeles - Torrance - Del Amo Circle",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.83256,
+"lon": -118.355983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/442859675",
+"name": "Best Western",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.872386,
+"lon": -118.359733,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/443412917",
+"name": "Ramada Torrance",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.794969,
+"lon": -118.337647,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/443437204",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.893865,
+"lon": -118.366582,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/443437729",
+"name": "Residence Inn Los Angeles Redondo Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.89299,
+"lon": -118.365418,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/444341167",
+"name": "The Garland",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.144952,
+"lon": -118.369135,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/444350288",
+"name": "El Royale Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141635,
+"lon": -118.372318,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/446913225",
+"name": "Hyatt Place Los Angeles/LAX/El Segundo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.926257,
+"lon": -118.386949,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/449567969",
+"name": "Hotel Burbank",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.179133,
+"lon": -118.308012,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/450417325",
+"name": "Quality Inn & Suites Montebello - Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.976949,
+"lon": -118.124781,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/450433907",
+"name": "Travelodge Artesia",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.877272,
+"lon": -118.083658,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/450443558",
+"name": "Travelodge Inn & Suites Bell Los Angeles Area",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.97606,
+"lon": -118.186788,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/450463668",
+"name": "Mission Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.919578,
+"lon": -118.209175,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/450844764",
+"name": "Quality Inn & Suites Bell Gardens-Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.966265,
+"lon": -118.164439,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451130635",
+"name": "Imperial Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.916932,
+"lon": -118.085075,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451199894",
+"name": "DoubleTree by Hilton Hotel Los Angeles - Norwalk",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.911589,
+"lon": -118.070832,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451235508",
+"name": "Travelodge Whittier",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.983264,
+"lon": -118.054736,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451462073",
+"name": "Fairfield Inn & Suites Los Angeles Rosemead",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.03776,
+"lon": -118.080116,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451462258",
+"name": "DoubleTree by Hilton Hotel Los Angeles - Rosemead",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.037417,
+"lon": -118.080756,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/451464977",
+"name": "Baymont Monterey Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.035016,
+"lon": -118.117019,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/453701648",
+"name": "Days Inn & Suites by Wyndham South Gate",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.950216,
+"lon": -118.165429,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/455752737",
+"name": "Best Western Plus Commerce Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.974514,
+"lon": -118.126034,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/455752940",
+"name": "Travelodge Commerce Los Angeles Area",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.973531,
+"lon": -118.122753,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/455827684",
+"name": "Travelodge Lynwood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.92689,
+"lon": -118.211208,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/455830388",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.878767,
+"lon": -118.016274,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/456610056",
+"name": "Nendels Valu Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.936508,
+"lon": -118.18176,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/456617262",
+"name": "Artesia Motor Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.875283,
+"lon": -118.144471,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/456617478",
+"name": "Red Roof Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.874305,
+"lon": -118.145592,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/457601436",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.15026,
+"lon": -118.150896,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/460125589",
+"name": "Green Tree Pasadena Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.138961,
+"lon": -118.146925,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/466829048",
+"name": "Ramada Pasadena",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145678,
+"lon": -118.105868,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/466830254",
+"name": "Hyland Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145687,
+"lon": -118.099795,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/467065960",
+"name": "Holiday Inn Express & Suites Pasadena - Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145654,
+"lon": -118.078173,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470514465",
+"name": "Comfort Suites Near City of Industry - Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.032498,
+"lon": -117.950643,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470547187",
+"name": "Grand Park Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.067726,
+"lon": -117.971697,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470658804",
+"name": "Stardust Motel Azusa",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.13286,
+"lon": -117.898764,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470690015",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141593,
+"lon": -118.01991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470690226",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.139337,
+"lon": -118.018971,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470993803",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.073051,
+"lon": -117.876401,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470994043",
+"name": "Best Western Plus West Covina Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.072652,
+"lon": -117.874619,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470994201",
+"name": "Holiday Inn West Covina",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.072786,
+"lon": -117.875727,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/470996197",
+"name": "Hampton Inn Los Angeles/West Covina",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.072961,
+"lon": -117.876913,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471007490",
+"name": "Comfort Inn Monterey Park - Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.055664,
+"lon": -118.134725,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471067526",
+"name": "Best Western Plus Executive Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.994747,
+"lon": -117.891769,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471216585",
+"name": "Quality Inn Rosemead-Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.080931,
+"lon": -118.062746,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471217991",
+"name": "Lincoln Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.061648,
+"lon": -118.12163,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471230457",
+"name": "Holiday Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.000923,
+"lon": -117.833641,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471232708",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.141863,
+"lon": -118.025728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471389799",
+"name": "Quality Inn Near City of Hope",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.140111,
+"lon": -117.980796,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471415845",
+"name": "Courtyard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.139725,
+"lon": -118.014828,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471433182",
+"name": "Days Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.140228,
+"lon": -117.972041,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471450719",
+"name": "Best Western Pasadena Royale",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145878,
+"lon": -118.076102,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471453543",
+"name": "Travelodge Rosemead",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.0688,
+"lon": -118.099967,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471845086",
+"name": "Brandwood Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.151313,
+"lon": -118.255508,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471875519",
+"name": "Travelodge Burbank-Glendale",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.170262,
+"lon": -118.347744,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471912892",
+"name": "Chariot Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.142267,
+"lon": -118.241006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471928112",
+"name": "Days Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.154653,
+"lon": -118.263689,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471935506",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.167649,
+"lon": -118.284112,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471945985",
+"name": "Coast Burbank Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.165038,
+"lon": -118.325827,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471958059",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.177506,
+"lon": -118.307718,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471960473",
+"name": "Burbank Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.169039,
+"lon": -118.304963,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471969169",
+"name": "Extended Stay America",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.190124,
+"lon": -118.334267,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471969273",
+"name": "Courtyard Los Angeles Burbank Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.191224,
+"lon": -118.333914,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/471969373",
+"name": "Quality Inn Burbank Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.197583,
+"lon": -118.338466,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/473919118",
+"name": "Pasadena Lodge",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.146474,
+"lon": -118.091544,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/477627789",
+"name": "Courtyard Cypress Anaheim/Orange County",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.803731,
+"lon": -118.030564,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/491696557",
+"name": "The Ritz-Carlton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.045303,
+"lon": -118.266964,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/496247684",
+"name": "Hotel Indigo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.047329,
+"lon": -118.264523,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/519185477",
+"name": "Days Inn Anaheim West",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.817515,
+"lon": -117.922557,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/519443903",
+"name": "Anaheim Maingate Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.817598,
+"lon": -117.924637,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520621474",
+"name": "The Maybourne Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.067752,
+"lon": -118.398913,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/520625911",
+"name": "Waldorf Astoria",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.066601,
+"lon": -118.411494,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/532357379",
+"name": "1 Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.094084,
+"lon": -118.375759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/550832114",
+"name": "Best Western Westminster Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.759437,
+"lon": -118.028965,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/558438559",
+"name": "Staybridge Suites Anaheim At The Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.817435,
+"lon": -117.923463,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/625037916",
+"name": "Casa Blanca Express & Suites Cypress Buena Park - Anaheim Area",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.831255,
+"lon": -118.026437,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/634375080",
+"name": "Fairmont Miramar - Hotel & Bungalows",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.01791,
+"lon": -118.501497,
+"source": "openstreetmap",
+"ref": "Q21593052"
+},
+{
+"id": "osm:way/635582375",
+"name": "American Motel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.02148,
+"lon": -118.493177,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/640674809",
+"name": "The Buena Park Hotel & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.8543,
+"lon": -117.998717,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/649721218",
+"name": "Hotel Bel-Air",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.086498,
+"lon": -118.446268,
+"source": "openstreetmap",
+"ref": "Q13636698"
+},
+{
+"id": "osm:way/677116492",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.827109,
+"lon": -118.143417,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/677119573",
+"name": "Homewood Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.827104,
+"lon": -118.143934,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/682145331",
+"name": "Hilton Garden Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.178146,
+"lon": -118.30578,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/707129996",
+"name": "Hyatt Place Glendale",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.148268,
+"lon": -118.257469,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/724497843",
+"name": "The Glenmark, Glendale, a Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.161673,
+"lon": -118.254701,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/727215533",
+"name": "Maryland Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.147876,
+"lon": -118.253673,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/764521920",
+"name": "The Pacific Inn Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.744736,
+"lon": -118.105303,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/766149525",
+"name": "Howard Johnson by Wyndham Buena Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.859932,
+"lon": -118.008701,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/769735781",
+"name": "Hampton Inn & Suites LAX El Segundo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.928226,
+"lon": -118.395556,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/786397933",
+"name": "Quality Inn & Suites Anaheim Maingate",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.822781,
+"lon": -117.916402,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829003458",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.147796,
+"lon": -118.252965,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829009294",
+"name": "Fairfield Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.808137,
+"lon": -118.070759,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/829033460",
+"name": "Courtyard Los Angeles Monterey Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.068857,
+"lon": -118.134752,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/863188381",
+"name": "Fullerton Marriott at California State University",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.878979,
+"lon": -117.882085,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/901300314",
+"name": "The Beverly Hills Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.081762,
+"lon": -118.413626,
+"source": "openstreetmap",
+"ref": "Q2021533"
+},
+{
+"id": "osm:way/907828119",
+"name": "The Kimpton Everly Hotel - Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.103949,
+"lon": -118.324846,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/907828123",
+"name": "The Godfrey Hotel Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.096458,
+"lon": -118.329165,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/912201105",
+"name": "Highland Gardens Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.104669,
+"lon": -118.343194,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/912890039",
+"name": "The West Hollywood Edition",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.090031,
+"lon": -118.389184,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926102517",
+"name": "Cambria Hotel LAX",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.917676,
+"lon": -118.392532,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/926131426",
+"name": "Comfort Inn Cockatoo Near LAX Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.929826,
+"lon": -118.351074,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/927106759",
+"name": "Quality Inn Placentia Anaheim Fullerton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.862434,
+"lon": -117.880841,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932335536",
+"name": "Ocean Surf Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.721624,
+"lon": -118.075237,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932759438",
+"name": "Residence Inn Long Beach Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.758682,
+"lon": -118.201358,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932788748",
+"name": "La Quinta Inn & Suites Buena Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.860396,
+"lon": -118.031585,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932845886",
+"name": "Ayres Hotel Seal Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.776015,
+"lon": -118.072334,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/932902667",
+"name": "Days Inn by Wyndham Anaheim Near the Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.820874,
+"lon": -117.992666,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/933153629",
+"name": "Hyatt Place Pasadena",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.144922,
+"lon": -118.14191,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/937473001",
+"name": "W Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.100992,
+"lon": -118.325923,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/950102909",
+"name": "Best Western Palm Garden Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.764134,
+"lon": -117.990655,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/950135725",
+"name": "Ocean Surf Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.721314,
+"lon": -118.075747,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/950198021",
+"name": "Extended Stay America - Orange County - Huntington Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.747809,
+"lon": -118.040969,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/955153350",
+"name": "Hollywood Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.092949,
+"lon": -118.290998,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/958143391",
+"name": "Radisson",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.248356,
+"lon": -118.606696,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/984575329",
+"name": "Hampton Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.091791,
+"lon": -118.327221,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/988096054",
+"name": "Hampton Inn Los Angles-Orange County-Cypress",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.804443,
+"lon": -118.015405,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/996766235",
+"name": "Home2 Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.178805,
+"lon": -118.593177,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1028426028",
+"name": "Residence Inn Long Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.804065,
+"lon": -118.145061,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1040222953",
+"name": "Hampton Inn & Suites Buena Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.873952,
+"lon": -118.005872,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1052359112",
+"name": "citizenM Los Angeles Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.049201,
+"lon": -118.24844,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1057552609",
+"name": "Le Méridien Pasadena Arcadia",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.139348,
+"lon": -118.03663,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058433610",
+"name": "AC Hotel Los Angeles South Bay",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.926567,
+"lon": -118.386452,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1058453419",
+"name": "TownePlace Suites/Courtyard Marriott LAX Hawthorne",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.917353,
+"lon": -118.354017,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1082801718",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.877132,
+"lon": -117.879164,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1106879310",
+"name": "Hollywood Hills Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.105791,
+"lon": -118.341533,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1111792331",
+"name": "Fullerton Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.859633,
+"lon": -117.97287,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1116008985",
+"name": "Residence Inn Chatsworth",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.249249,
+"lon": -118.580912,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1135291081",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.821248,
+"lon": -117.993983,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1152361960",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.918908,
+"lon": -117.882288,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1175721428",
+"name": "Sonesta ES Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.850401,
+"lon": -118.346116,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1207085306",
+"name": "Springhill Suites Burbank Downtown",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.177427,
+"lon": -118.304544,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1223106657",
+"name": "Lüm Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.944934,
+"lon": -118.342033,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227310107",
+"name": "Home2 Suites by Hilton Los Angeles Montebello",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.029852,
+"lon": -118.130018,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227311612",
+"name": "Holiday Inn El Monte",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.079214,
+"lon": -118.055025,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1227388777",
+"name": "Homewood Suites by Hilton Los Angeles Redondo Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.891694,
+"lon": -118.363813,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1253693314",
+"name": "Hollywood Volume, a Tribute Portfolio Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.0995,
+"lon": -118.331875,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1253693315",
+"name": "Thompson",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098945,
+"lon": -118.331364,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1253795792",
+"name": "The Sun Rose West Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.094821,
+"lon": -118.373499,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1254951018",
+"name": "Hollywood Walk of Fame Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.10451,
+"lon": -118.326266,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1256163391",
+"name": "Victory Motel Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.161569,
+"lon": -118.301288,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1256164962",
+"name": "Portofino Inn Burbank",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.172622,
+"lon": -118.316862,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1256166235",
+"name": "El Patio Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.139298,
+"lon": -118.381138,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1256170418",
+"name": "Tokyo Princess Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.160955,
+"lon": -118.513484,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1256170988",
+"name": "Best Western",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.167852,
+"lon": -118.603298,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1256171295",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.167769,
+"lon": -118.619686,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1259518701",
+"name": "Ramada Chatsworth",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.256793,
+"lon": -118.59648,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1263271791",
+"name": "Valley Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.263108,
+"lon": -118.46857,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1264838560",
+"name": "Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.830706,
+"lon": -118.313967,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1264989969",
+"name": "Travelodge",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.973517,
+"lon": -118.122752,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1272641562",
+"name": "Hotel Mariposa",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.157325,
+"lon": -118.412432,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1285394588",
+"name": "Cambria",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.205431,
+"lon": -118.349547,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1286715224",
+"name": "Courtyard Los Angeles Torrance/Palos Verdes",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.823461,
+"lon": -118.33226,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1292751896",
+"name": "Hotel Mai",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.768316,
+"lon": -118.189855,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1303181366",
+"name": "Hi View Inn & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.879158,
+"lon": -118.395504,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1307117345",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.142876,
+"lon": -118.242738,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1383073221",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.838657,
+"lon": -118.351741,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1387722142",
+"name": "SureStay",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.025855,
+"lon": -118.456738,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1416573434",
+"name": "Ramada Los Angeles/Koreatown West",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.06116,
+"lon": -118.311589,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1484763694",
+"name": "Homewood Suites by Hilton Cypress Orange County",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.803596,
+"lon": -118.042783,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1499982834",
+"name": "Quality Inn Long Beach - Signal Hill",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.790346,
+"lon": -118.153991,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1500116463",
+"name": "Holiday Inn Express & Suites Hawaiian Gardens",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.824437,
+"lon": -118.071127,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1514065037",
+"name": "San Vicente Bungalows",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.086004,
+"lon": -118.385157,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1514329160",
+"name": "Hilton Garden Inn Los Angeles Marina Del Rey",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.983939,
+"lon": -118.457707,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1526501956",
+"name": "Best Western Plus Sunset Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.094948,
+"lon": -118.372608,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:way/1533356489",
+"name": "H2O Hermosa",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.864183,
+"lon": -118.400903,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/3696733",
+"name": "Anaheim Majestic Garden Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.819584,
+"lon": -117.921542,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5616372",
+"name": "Warner Center Marriott",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.178478,
+"lon": -118.603734,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5852383",
+"name": "SLS Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.070078,
+"lon": -118.376914,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/5856793",
+"name": "Elan Hotel Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.076335,
+"lon": -118.374519,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6112079",
+"name": "Shutters on the Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.007047,
+"lon": -118.491692,
+"source": "openstreetmap",
+"ref": "Q7505679"
+},
+{
+"id": "osm:relation/6161768",
+"name": "Inn at Venice Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.980969,
+"lon": -118.464175,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6168171",
+"name": "The Rose Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.995153,
+"lon": -118.480125,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6175735",
+"name": "The Westerly on Lincoln, Building A",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.985361,
+"lon": -118.445764,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6246210",
+"name": "Value Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098458,
+"lon": -118.304889,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6248034",
+"name": "Best Western Airport Plaza Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.97754,
+"lon": -118.369336,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6252303",
+"name": "Shelter Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.065582,
+"lon": -118.299579,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6252392",
+"name": "Los Angeles Airport Marriott",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946644,
+"lon": -118.384827,
+"source": "openstreetmap",
+"ref": "Q111393706"
+},
+{
+"id": "osm:relation/6274098",
+"name": "Mayumi",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.994913,
+"lon": -118.394121,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6275575",
+"name": "Banana Bungalow Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.101299,
+"lon": -118.318901,
+"source": "openstreetmap",
+"ref": "Q7924573"
+},
+{
+"id": "osm:relation/6278448",
+"name": "L.A. Sky Boutique Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.041409,
+"lon": -118.429259,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6280336",
+"name": "Luxe Sunset Boulevard Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.07261,
+"lon": -118.4686,
+"source": "openstreetmap",
+"ref": "Q111393666"
+},
+{
+"id": "osm:relation/6281710",
+"name": "Beverly Hills Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.067451,
+"lon": -118.42581,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6302565",
+"name": "Palihotel Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098368,
+"lon": -118.342283,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6302566",
+"name": "The Hollywood Roosevelt",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.10093,
+"lon": -118.342189,
+"source": "openstreetmap",
+"ref": "Q1559342"
+},
+{
+"id": "osm:relation/6302575",
+"name": "Quality Inn Hollywood",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.098872,
+"lon": -118.344126,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6315114",
+"name": "Sonesta Select Los Angeles LAX El Segundo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.923005,
+"lon": -118.391427,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6316342",
+"name": "Four Seasons Hotel Los Angeles At Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.072947,
+"lon": -118.389214,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6317113",
+"name": "Holiday Inn Express",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.046479,
+"lon": -118.447404,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6317771",
+"name": "Avalon",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.058932,
+"lon": -118.397356,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6318352",
+"name": "The Beverly Hilton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.066096,
+"lon": -118.413236,
+"source": "openstreetmap",
+"ref": "Q2131379"
+},
+{
+"id": "osm:relation/6333462",
+"name": "Beverly Laurel Motor Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.075818,
+"lon": -118.364473,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6360440",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.105933,
+"lon": -118.338101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6360443",
+"name": "Magic Castle Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.104501,
+"lon": -118.342546,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6360446",
+"name": "Best Western Hollywood Plaza Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.107196,
+"lon": -118.337913,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6365207",
+"name": "Norbo Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.041619,
+"lon": -118.244703,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6366079",
+"name": "Barclay Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.0485,
+"lon": -118.247319,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6366155",
+"name": "Millennium Biltmore Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.0493,
+"lon": -118.253819,
+"source": "openstreetmap",
+"ref": "Q3857987"
+},
+{
+"id": "osm:relation/6371615",
+"name": "New seoul hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.052114,
+"lon": -118.290243,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6372273",
+"name": "Dunes Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.06146,
+"lon": -118.321952,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6387395",
+"name": "Metro Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.058737,
+"lon": -118.23789,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6388346",
+"name": "Le Parc at Melrose",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.084231,
+"lon": -118.37787,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6394876",
+"name": "Hilton Los Angeles/Universal City",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.136847,
+"lon": -118.358322,
+"source": "openstreetmap",
+"ref": "Q111393604"
+},
+{
+"id": "osm:relation/6394877",
+"name": "Sheraton",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.137363,
+"lon": -118.359954,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6398981",
+"name": "Best Western",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.192709,
+"lon": -118.571555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6404223",
+"name": "Howard Johnson by Wyndham Reseda Hotel & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.205644,
+"lon": -118.535327,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6409358",
+"name": "Airtel Plaza Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.202105,
+"lon": -118.486693,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6411795",
+"name": "Ramada Burbank Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.200821,
+"lon": -118.340354,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6526728",
+"name": "Ramada Limited Redondo Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.835313,
+"lon": -118.385555,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6539556",
+"name": "Ayres Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.900919,
+"lon": -118.37152,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6542154",
+"name": "Fairfield Inn & Suites Los Angeles LAX/El Segundo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.922913,
+"lon": -118.39685,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6544434",
+"name": "Ramada Hawthorne/LA Stadium",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.916063,
+"lon": -118.372222,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6550532",
+"name": "Cal Mar Hotel Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.019269,
+"lon": -118.50087,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6550546",
+"name": "Oceana",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.021396,
+"lon": -118.505974,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6562296",
+"name": "Comfort Inn Santa Monica - West Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.03533,
+"lon": -118.472428,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6563015",
+"name": "AKA Beverly Hills",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.067808,
+"lon": -118.396939,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6563138",
+"name": "Bayside Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.006299,
+"lon": -118.489574,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6572416",
+"name": "Ronald McDonald House",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.805985,
+"lon": -118.186886,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6572939",
+"name": "BEST WESTERN PLUS Hotel at the Convention Center",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.768409,
+"lon": -118.186008,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6583853",
+"name": "The Wave Hotel Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.884968,
+"lon": -118.39558,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6583854",
+"name": "Hotel Pacific Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.884443,
+"lon": -118.395587,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6584312",
+"name": "New Gardena Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.890148,
+"lon": -118.305842,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6584551",
+"name": "Deluxe Inn Hawthorne",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.908165,
+"lon": -118.352063,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6584868",
+"name": "Hollywood Inn Express LAX",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.945149,
+"lon": -118.350495,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6588994",
+"name": "Shade Hotel Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.886626,
+"lon": -118.408648,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6592189",
+"name": "DoubleTree Hotel Torrance - South Bay",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.834631,
+"lon": -118.354728,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6676946",
+"name": "Days Inn & Suites by Wyndham Artesia",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.871479,
+"lon": -118.081461,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6686872",
+"name": "Days Inn by Wyndham Whittier Los Angeles",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.925809,
+"lon": -118.026299,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6886523",
+"name": "Building 77 - Kellogg West Main Lodge",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.056258,
+"lon": -117.825971,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6931592",
+"name": "Best Western San Dimas Hotel & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.107289,
+"lon": -117.816391,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6933019",
+"name": "Courtyard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.071724,
+"lon": -117.956617,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6933282",
+"name": "Ramada South El Monte",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.041674,
+"lon": -118.051275,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6935349",
+"name": "Travelodge Inn & Suites West Covina",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.073222,
+"lon": -117.936657,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6935357",
+"name": "Days Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.071296,
+"lon": -117.885497,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6935535",
+"name": "Holiday Inn Express & Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.10386,
+"lon": -117.815662,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6936151",
+"name": "Quality Inn & Suites Walnut - City Of Industry",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.993959,
+"lon": -117.869162,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6939701",
+"name": "Courtyard",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.988345,
+"lon": -117.933779,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6941116",
+"name": "The Alhambra Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.088345,
+"lon": -118.1497,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6941156",
+"name": "DoubleTree",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.974594,
+"lon": -118.036706,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/6943065",
+"name": "Hilton Los Angeles/San Gabriel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.080343,
+"lon": -118.102152,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7354158",
+"name": "Best Western Plus",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.816708,
+"lon": -118.378786,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7516074",
+"name": "Budget Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.817504,
+"lon": -117.922823,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7529681",
+"name": "Holiday Inn Hotel and Suites",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.816612,
+"lon": -117.927419,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7549874",
+"name": "Days Inn & Suites Anaheim at Disneyland Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.818914,
+"lon": -117.915829,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7556379",
+"name": "Ramada, Anaheim Maingate North",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.820801,
+"lon": -117.915964,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7556382",
+"name": "Travelodge Anaheim Inn & Suite on Disneyland Drive",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.81867,
+"lon": -117.923049,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7671843",
+"name": "Hilton Los Angeles Airport",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.946194,
+"lon": -118.381653,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/7938166",
+"name": "Centennial Place",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.148107,
+"lon": -118.145482,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8873790",
+"name": "Courtyard Anaheim Buena Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.852452,
+"lon": -117.999101,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8878512",
+"name": "Radisson",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.849959,
+"lon": -117.997006,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8887498",
+"name": "Quality Inn & Suites Buena Park Anaheim",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.854557,
+"lon": -117.998749,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8892308",
+"name": "DoubleTree Buena Park",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.857731,
+"lon": -117.996866,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/9769610",
+"name": "Hilton Glendale",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.158728,
+"lon": -118.256381,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/12546842",
+"name": "Quality Inn Lomita - Torrance",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.790024,
+"lon": -118.315789,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/13111639",
+"name": "Hampton Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.142199,
+"lon": -118.255511,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14188624",
+"name": "Travelodge LAX South",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.927519,
+"lon": -118.396869,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14188625",
+"name": "Extended Stay America - Los Angeles - LAX Airport - El Segundo",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.922597,
+"lon": -118.394959,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14188626",
+"name": "Residence Inn",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.917289,
+"lon": -118.388509,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14205554",
+"name": "Hyatt House Cypress/Anaheim",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.808523,
+"lon": -118.02986,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/14727242",
+"name": "Pasadena Hotel & Pool",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.145452,
+"lon": -118.131337,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/17597117",
+"name": "Nobu Ryokan Malibu",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 34.039024,
+"lon": -118.671229,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18298772",
+"name": "Beach House",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.86313,
+"lon": -118.4017,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/18785333",
+"name": "Shade Hotel Redondo Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.847524,
+"lon": -118.395195,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19572546",
+"name": "Sea View Inn at the Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.899105,
+"lon": -118.417036,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19614232",
+"name": "Hyatt House Los Angeles/LAX/Manhattan Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.903806,
+"lon": -118.382237,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19870238",
+"name": "Hotel Pacific Garden",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.887854,
+"lon": -118.305304,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/19972900",
+"name": "The Disneyland Hotel",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.809674,
+"lon": -117.926951,
+"source": "openstreetmap",
+"ref": "Q1055872"
+},
+{
+"id": "osm:relation/20448383",
+"name": "The Westin Long Beach",
+"type": "hotel",
+"city": "los-angeles",
+"lat": 33.767366,
+"lon": -118.188234,
+"source": "openstreetmap",
+"ref": ""
+}
+],
+"terminals": [
+[
+33.819006,
+-118.144265
+],
+[
+33.9216908,
+-118.3350993
+],
+[
+33.8111277,
+-118.1498369
+],
+[
+33.8191492,
+-118.1455979
+],
+[
+33.8176642,
+-118.1456014
+],
+[
+33.8162184,
+-118.1583838
+],
+[
+33.9416089,
+-118.4018947
+],
+[
+33.9428311,
+-118.409674
+],
+[
+33.9465762,
+-118.400881
+],
+[
+33.9460769,
+-118.4040911
+],
+[
+33.9420626,
+-118.3941638
+],
+[
+33.9418821,
+-118.3998094
+],
+[
+33.9421376,
+-118.3979139
+],
+[
+33.9427248,
+-118.4293324
+],
+[
+33.9445951,
+-118.429607
+],
+[
+33.9439466,
+-118.4295127
+],
+[
+33.9432971,
+-118.4294161
+],
+[
+33.9443618,
+-118.4345154
+],
+[
+33.945245,
+-118.4297031
+],
+[
+33.9445636,
+-118.4325477
+],
+[
+33.9333038,
+-118.387737
+],
+[
+34.0174801,
+-118.4474245
+],
+[
+34.2006052,
+-118.3644062
+],
+[
+34.1956331,
+-118.3634175
+],
+[
+33.8013888,
+-118.3418274
+],
+[
+33.8888661,
+-118.2391281
+],
+[
+33.9423861,
+-118.4082612
+],
+[
+33.9435714,
+-118.4150196
+],
+[
+33.9426033,
+-118.4031696
+],
+[
+33.9456817,
+-118.4025297
+],
+[
+33.945843,
+-118.4064494
+],
+[
+33.9447672,
+-118.4081673
+],
+[
+33.9325403,
+-118.4107398
+],
+[
+33.9401036,
+-118.4067173
+],
+[
+33.9417734,
+-118.4069898
+],
+[
+34.2035396,
+-118.3547114
+],
+[
+33.9413955,
+-118.4047147
+]
+]
+}
