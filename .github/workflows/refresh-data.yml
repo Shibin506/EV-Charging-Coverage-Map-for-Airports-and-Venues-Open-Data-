@@ -10,6 +10,9 @@ name: Refresh venue data
 # the committed file), the cities that succeeded are committed anyway, and the
 # run is marked failed so it can be re-run (tick "only missing cities" to
 # fetch just the cities that have no file yet).
+#
+# It runs only when started from the Actions tab, so the committed data (and
+# the numbers in the README) change only when someone decides to refresh.
 on:
   workflow_dispatch:
     inputs:
@@ -17,12 +20,6 @@ on:
         description: Only fetch cities that have no data/osm file yet
         type: boolean
         default: false
-  push:
-    paths:
-      - etl/venues.py
-      - etl/__main__.py
-      - evmap/cities.py
-      - .github/workflows/refresh-data.yml
 
 permissions:
   contents: write

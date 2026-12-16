@@ -108,7 +108,7 @@ LEFT JOIN LATERAL (
 - **Stadiums.** These are `leisure=stadium` / `building=stadium` features that have a Wikidata link. That works as a simple notability filter: it keeps pro and college venues and drops most high-school fields. A stadium mapped twice (site and building) is kept once.
 - **Hotels.** Every named `tourism=hotel`.
 
-The public Overpass servers are busy and often answer 502/504. The [refresh workflow](.github/workflows/refresh-data.yml) handles this in four ways:
+The public Overpass servers are busy and often answer 502/504. The [refresh workflow](.github/workflows/refresh-data.yml) is started by hand from the Actions tab, and handles this in five ways:
 
 - It fetches each city in its own matrix job.
 - It queries hotels separately from stadiums and terminals, using a bounding box rather than the slower `around:` filter.
