@@ -2318,7 +2318,7 @@ osm:way/188532291,Straus Stadium,stadium,los-angeles,34.0703,-118.448438,openstr
 osm:way/1057789867,Veterans Memorial Stadium,stadium,los-angeles,33.82856,-118.136396,openstreetmap,Q7923658
 osm:way/1350369662,Wallis Annenberg Stadium,stadium,los-angeles,34.072636,-118.445478,openstreetmap,Q56063943
 osm:way/242313408,Weingart Stadium,stadium,los-angeles,34.042864,-118.151692,openstreetmap,Q2555922
-airport:KJFK,John F. Kennedy International Airport,airport,new-york,40.645238,-73.785264,ourairports+osm-terminals(10),JFK
+airport:KJFK,John F. Kennedy International Airport,airport,new-york,40.645436,-73.78554,ourairports+osm-terminals(10),JFK
 airport:KLGA,LaGuardia Airport,airport,new-york,40.773494,-73.87344,ourairports+osm-terminals(9),LGA
 airport:KEWR,Newark Liberty International Airport,airport,new-york,40.690398,-74.180123,ourairports+osm-terminals(6),EWR
 osm:way/607163908,1 Hotel Brooklyn Bridge,hotel,new-york,40.702274,-73.995518,openstreetmap,Q111395081
@@ -3265,7 +3265,7 @@ osm:node/11954802578,voco Fiorello LaGuardia East,hotel,new-york,40.781386,-73.8
 osm:node/14191381901,河 奶奶食堂,hotel,new-york,40.780399,-73.533513,openstreetmap,
 osm:way/284859611,Arthur Ashe Stadium,stadium,new-york,40.749889,-73.847043,openstreetmap,Q609551
 osm:relation/8610205,Barclays Center,stadium,new-york,40.682562,-73.975346,openstreetmap,Q807966
-osm:way/604023701,Citi Field,stadium,new-york,40.757037,-73.845859,openstreetmap,Q1072882
+osm:way/604023701,Citi Field,stadium,new-york,40.757038,-73.845858,openstreetmap,Q1072882
 osm:way/264408707,DeSilva Memorial Field and Track,stadium,new-york,40.722723,-73.796708,openstreetmap,Q49482955
 osm:way/1204497488,Grandstand,stadium,new-york,40.748049,-73.847826,openstreetmap,Q28451256
 osm:way/260669012,Hinchliffe Stadium,stadium,new-york,40.918381,-74.181377,openstreetmap,Q14705575
@@ -3274,9 +3274,9 @@ osm:way/663796104,James M. Shuart Stadium,stadium,new-york,40.715584,-73.596249,
 osm:way/138141251,Madison Square Garden,stadium,new-york,40.750518,-73.993506,openstreetmap,Q186125
 osm:way/266063817,Maimonides Park,stadium,new-york,40.57434,-73.984078,openstreetmap,Q6715011
 osm:way/959819314,Meadowlands Arena,stadium,new-york,40.811605,-74.06759,openstreetmap,Q538218
-osm:way/24221553,MetLife Stadium,stadium,new-york,40.813523,-74.074346,openstreetmap,Q10862290
 osm:way/1104133896,Mitchel Athletic Complex Stadium,stadium,new-york,40.724132,-73.597306,openstreetmap,Q6881055
-osm:way/1592821769,Nassau Veterans Memorial Coliseum,stadium,new-york,40.722876,-73.59058,openstreetmap,Q1048921
+osm:way/149077761,Nassau Veterans Memorial Coliseum,stadium,new-york,40.722874,-73.590711,openstreetmap,Q1048921
+osm:way/24221553,New York New Jersey Stadium,stadium,new-york,40.813523,-74.074346,openstreetmap,Q10862290
 osm:way/446152545,Newark Schools Stadium,stadium,new-york,40.76998,-74.184567,openstreetmap,Q7016750
 osm:way/1421198650,Prudential Center,stadium,new-york,40.73349,-74.171143,openstreetmap,Q849027
 osm:way/34412409,Richmond County Bank Ballpark at Saint George,stadium,new-york,40.645448,-74.076424,openstreetmap,Q7330798
