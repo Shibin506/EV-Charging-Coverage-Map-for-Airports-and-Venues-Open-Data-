@@ -283,7 +283,7 @@
 },
 {
 "id": "osm:node/11656096574",
-"name": "Hilton Garden Inn Downtown Dallas",
+"name": "Hilton Garden Inn",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.781988,
@@ -312,8 +312,18 @@
 "ref": ""
 },
 {
-"id": "osm:node/11656096586",
+"id": "osm:node/11656096583",
 "name": "Residence Inn",
+"type": "hotel",
+"city": "dallas",
+"lat": 32.696662,
+"lon": -97.028074,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:node/11656096586",
+"name": "Residence Inn Las Colinas",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.884568,
@@ -432,52 +442,22 @@
 "ref": ""
 },
 {
+"id": "osm:node/13255357897",
+"name": "InTown Suites",
+"type": "hotel",
+"city": "dallas",
+"lat": 33.014461,
+"lon": -96.994034,
+"source": "openstreetmap",
+"ref": ""
+},
+{
 "id": "osm:node/13620772473",
 "name": "Studio 6",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.916689,
 "lon": -96.767968,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:node/13998452927",
-"name": "OYO",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.838525,
-"lon": -96.981443,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:node/14007142010",
-"name": "Courtyard Dallas Las Colinas",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.885454,
-"lon": -96.966201,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:node/14253814174",
-"name": "Residence Inn by Marriott Irving Las Colinas",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.85871,
-"lon": -96.935143,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:node/14253814175",
-"name": "Courtyard by Marriott Irving Las Colinas",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.858461,
-"lon": -96.934785,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -566,14 +546,14 @@
 "name": "W Dallas - Victory",
 "type": "hotel",
 "city": "dallas",
-"lat": 32.78814,
-"lon": -96.809038,
+"lat": 32.788141,
+"lon": -96.809037,
 "source": "openstreetmap",
 "ref": "Q7927562"
 },
 {
 "id": "osm:way/30264060",
-"name": "Embassy Suites by Hilton",
+"name": "Embassy Suites by Hilton Grapevine DFW Airport North",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.956517,
@@ -686,8 +666,8 @@
 "name": "Home2 Suites by Hilton",
 "type": "hotel",
 "city": "dallas",
-"lat": 32.835471,
-"lon": -97.012649,
+"lat": 32.835513,
+"lon": -97.012653,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -1006,8 +986,8 @@
 "name": "Hampton Inn & Suites Dallas Downtown",
 "type": "hotel",
 "city": "dallas",
-"lat": 32.780166,
-"lon": -96.796594,
+"lat": 32.780159,
+"lon": -96.796591,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -1623,7 +1603,7 @@
 },
 {
 "id": "osm:way/400017532",
-"name": "The Clara Hotel Plano Tapestry",
+"name": "NYLO Plano at Legacy",
 "type": "hotel",
 "city": "dallas",
 "lat": 33.088822,
@@ -1643,7 +1623,7 @@
 },
 {
 "id": "osm:way/422031125",
-"name": "Comfort Suites The Colony - Plano West",
+"name": "Comfort Suites the Colony - Plano West",
 "type": "hotel",
 "city": "dallas",
 "lat": 33.069931,
@@ -1836,8 +1816,8 @@
 "name": "Quality Inn West Plano - Dallas",
 "type": "hotel",
 "city": "dallas",
-"lat": 33.017592,
-"lon": -96.797907,
+"lat": 33.017586,
+"lon": -96.797927,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -1893,7 +1873,7 @@
 },
 {
 "id": "osm:way/448875182",
-"name": "Sonesta Simply Suites Dallas Galleria",
+"name": "Candlewood Suites Dallas-By the Galleria",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.937484,
@@ -2162,16 +2142,6 @@
 "ref": ""
 },
 {
-"id": "osm:way/465055790",
-"name": "Suburban Studios",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.86454,
-"lon": -96.892937,
-"source": "openstreetmap",
-"ref": ""
-},
-{
 "id": "osm:way/465055851",
 "name": "Holiday Inn Express Hotel & Suites Dallas/Stemmons Fwy(I-35 E)",
 "type": "hotel",
@@ -2286,8 +2256,8 @@
 "name": "Embassy Suites",
 "type": "hotel",
 "city": "dallas",
-"lat": 32.860877,
-"lon": -96.849821,
+"lat": 32.860872,
+"lon": -96.849824,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -2368,16 +2338,6 @@
 "city": "dallas",
 "lat": 32.914894,
 "lon": -96.742613,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:way/468118316",
-"name": "MainStay Suites",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.914044,
-"lon": -96.7428,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -2506,8 +2466,8 @@
 "name": "Hyatt Place",
 "type": "hotel",
 "city": "dallas",
-"lat": 33.107528,
-"lon": -96.67677,
+"lat": 33.107535,
+"lon": -96.67683,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -2563,7 +2523,7 @@
 },
 {
 "id": "osm:way/491957136",
-"name": "Hilton Garden Inn The Colony Dallas",
+"name": "Holiday Inn Plano",
 "type": "hotel",
 "city": "dallas",
 "lat": 33.074462,
@@ -2576,8 +2536,8 @@
 "name": "Holiday Inn Express & Suites",
 "type": "hotel",
 "city": "dallas",
-"lat": 33.074299,
-"lon": -96.87884,
+"lat": 33.074286,
+"lon": -96.878852,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -2753,7 +2713,7 @@
 },
 {
 "id": "osm:way/518080768",
-"name": "Best Western Plus",
+"name": "Comfort Inn & Suites",
 "type": "hotel",
 "city": "dallas",
 "lat": 33.121637,
@@ -3173,7 +3133,7 @@
 },
 {
 "id": "osm:way/612774982",
-"name": "Homewood Suites by Hilton",
+"name": "Homewood Suites by Hilton Dallas-DFW Airport N-Grapevine",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.960731,
@@ -3223,7 +3183,7 @@
 },
 {
 "id": "osm:way/623116115",
-"name": "Canopy",
+"name": "Canopy by Hilton Dallas Uptown",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.80695,
@@ -3513,7 +3473,7 @@
 },
 {
 "id": "osm:way/642723915",
-"name": "The Arlin, Arlington, a Tribute Portfolio Hotel",
+"name": "The Arlin, a Tribute Portfolio Hotel by Marriott",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.76063,
@@ -3652,12 +3612,12 @@
 "ref": ""
 },
 {
-"id": "osm:way/643448932",
-"name": "Suburban Studios",
+"id": "osm:way/643448909",
+"name": "Courtyard Dallas Las Colinas",
 "type": "hotel",
 "city": "dallas",
-"lat": 32.881644,
-"lon": -96.961819,
+"lat": 32.886228,
+"lon": -96.964855,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -3803,7 +3763,7 @@
 },
 {
 "id": "osm:way/646480715",
-"name": "InTown Suites Extended Stay",
+"name": "InTown Suites Extended Stay Arlington TX - Six Flags",
 "type": "hotel",
 "city": "dallas",
 "lat": 32.770773,
@@ -4253,11 +4213,11 @@
 },
 {
 "id": "osm:way/663939513",
-"name": "Kozy Hotel Dallas DFW Airport Area West",
+"name": "Holiday Inn",
 "type": "hotel",
 "city": "dallas",
-"lat": 32.839074,
-"lon": -97.118491,
+"lat": 32.839059,
+"lon": -97.118515,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -4458,16 +4418,6 @@
 "city": "dallas",
 "lat": 33.093625,
 "lon": -96.803526,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:way/670322742",
-"name": "Budget Suites of America",
-"type": "hotel",
-"city": "dallas",
-"lat": 33.072408,
-"lon": -96.878435,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -4722,16 +4672,6 @@
 "ref": ""
 },
 {
-"id": "osm:way/711874697",
-"name": "Homewood Suites by Hilton Dallas-Irving-Las Colinas",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.86362,
-"lon": -96.937636,
-"source": "openstreetmap",
-"ref": ""
-},
-{
 "id": "osm:way/712351651",
 "name": "Hampton Inn & Suites",
 "type": "hotel",
@@ -4858,16 +4798,6 @@
 "city": "dallas",
 "lat": 32.52838,
 "lon": -96.820887,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:way/737698419",
-"name": "Value Suites Extended Stay Arlington",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.76413,
-"lon": -97.067267,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -5656,8 +5586,8 @@
 "name": "Tru",
 "type": "hotel",
 "city": "dallas",
-"lat": 33.072111,
-"lon": -96.880709,
+"lat": 33.072095,
+"lon": -96.880741,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -5668,16 +5598,6 @@
 "city": "dallas",
 "lat": 32.892481,
 "lon": -96.473876,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:way/1290361234",
-"name": "Hampton Inn & Suites Irving Hwy 183",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.838709,
-"lon": -96.954347,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -5728,16 +5648,6 @@
 "city": "dallas",
 "lat": 32.838728,
 "lon": -97.071459,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:way/1416985278",
-"name": "Hawthorn Extended Stay by Wyndham DeSoto",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.624719,
-"lon": -96.824297,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -5868,26 +5778,6 @@
 "city": "dallas",
 "lat": 32.76187,
 "lon": -97.16417,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:way/1553347534",
-"name": "Residence Inn",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.696674,
-"lon": -97.028035,
-"source": "openstreetmap",
-"ref": ""
-},
-{
-"id": "osm:way/1567011006",
-"name": "Home2 Suites",
-"type": "hotel",
-"city": "dallas",
-"lat": 32.770018,
-"lon": -96.895767,
 "source": "openstreetmap",
 "ref": ""
 },
@@ -6088,6 +5978,16 @@
 "city": "dallas",
 "lat": 32.835321,
 "lon": -97.008246,
+"source": "openstreetmap",
+"ref": ""
+},
+{
+"id": "osm:relation/8906916",
+"name": "Hawthorn Suites",
+"type": "hotel",
+"city": "dallas",
+"lat": 32.764027,
+"lon": -97.067241,
 "source": "openstreetmap",
 "ref": ""
 },
