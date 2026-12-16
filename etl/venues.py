@@ -2,6 +2,10 @@
 
 * Airports: OurAirports (public domain), large and medium airports with
   scheduled passenger service. https://ourairports.com/data/
+  OurAirports places an airport at its airfield reference point, which can
+  be a mile or more from where travelers park. Each airport is moved to the
+  centroid of its OpenStreetMap passenger terminals (`aeroway=terminal`)
+  when it has any, and keeps the reference point otherwise.
 * Stadiums and hotels: OpenStreetMap via the Overpass API (ODbL).
   Stadiums are `leisure=stadium` or `building=stadium` features that have a
   Wikidata link (a simple notability filter: it keeps pro and college venues
@@ -19,10 +23,16 @@ import urllib.request
 from typing import Iterable, Iterator
 
 from evmap.cities import CITIES, City
-from evmap.geo import nearest_city
+from evmap.geo import haversine_m, nearest_city
 
 OURAIRPORTS_URL = "https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv"
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+# The main public Overpass server, then two public mirrors. The servers are
+# busy and often answer 429/502/504, so requests rotate and back off.
+OVERPASS_URLS = (
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+)
 USER_AGENT = "ev-coverage-map/0.1 (open-data portfolio project)"
 
 COLUMNS = ["id", "name", "type", "city", "lat", "lon", "source", "ref"]
@@ -73,6 +83,7 @@ def overpass_query(city: City) -> str:
   nwr["leisure"="stadium"]["name"]["wikidata"]({around});
   nwr["building"="stadium"]["name"]["wikidata"]({around});
   nwr["tourism"="hotel"]["name"]({around});
+  nwr["aeroway"="terminal"]({around});
 );
 out center tags;"""
 
@@ -112,17 +123,77 @@ def osm_elements_to_venues(elements: Iterable[dict], city: City) -> Iterator[dic
         }
 
 
-def fetch_osm_venues(cities: list[City] = CITIES, pause_s: float = 5.0) -> list[dict]:
-    out: list[dict] = []
+def terminals_from_elements(elements: Iterable[dict]) -> list[tuple[float, float]]:
+    """(lat, lon) of every `aeroway=terminal` element."""
+    out = []
+    for el in elements:
+        if el.get("tags", {}).get("aeroway") != "terminal":
+            continue
+        point = (el["lat"], el["lon"]) if "lat" in el else (
+            (el["center"]["lat"], el["center"]["lon"]) if "center" in el else None)
+        if point:
+            out.append(point)
+    return out
+
+
+def snap_airports_to_terminals(
+    airports: list[dict], terminals: list[tuple[float, float]], max_m: float = 5000.0
+) -> list[dict]:
+    """Move each airport to the centroid of the terminals nearest to it.
+
+    A terminal belongs to the closest airport within `max_m` of the airport's
+    reference point. Airports with no terminal keep the reference point.
+    """
+    owned: dict[str, list[tuple[float, float]]] = {a["id"]: [] for a in airports}
+    for lat, lon in terminals:
+        best = min(
+            ((haversine_m(lat, lon, float(a["lat"]), float(a["lon"])), a["id"]) for a in airports),
+            default=None,
+        )
+        if best and best[0] <= max_m:
+            owned[best[1]].append((lat, lon))
+    out = []
+    for a in airports:
+        pts = owned[a["id"]]
+        if pts:
+            a = {**a,
+                 "lat": round(sum(p[0] for p in pts) / len(pts), 6),
+                 "lon": round(sum(p[1] for p in pts) / len(pts), 6),
+                 "source": f"ourairports+osm-terminals({len(pts)})"}
+        out.append(a)
+    return out
+
+
+def overpass(query: str, attempts: int = 6, backoff_s: float = 20.0) -> list[dict]:
+    """Run an Overpass query, rotating servers and backing off on failure."""
+    body = urllib.parse.urlencode({"data": query}).encode()
+    last: Exception | None = None
+    for i in range(attempts):
+        url = OVERPASS_URLS[i % len(OVERPASS_URLS)]
+        try:
+            return json.loads(_get(url, data=body))["elements"]
+        except (OSError, ValueError, KeyError) as e:  # URLError/HTTPError are OSErrors
+            last = e
+            wait = backoff_s * (i + 1)
+            print(f"    {url} failed ({e}); retrying in {wait:.0f}s", flush=True)
+            time.sleep(wait)
+    raise RuntimeError(f"Overpass failed after {attempts} attempts") from last
+
+
+def fetch_osm(cities: list[City] = CITIES, pause_s: float = 5.0) -> tuple[list[dict], list[tuple[float, float]]]:
+    """Stadiums and hotels, and airport terminal locations, for every city."""
+    venues: list[dict] = []
+    terminals: list[tuple[float, float]] = []
     for i, city in enumerate(cities):
         if i:
             time.sleep(pause_s)  # be polite to the public Overpass server
-        body = urllib.parse.urlencode({"data": overpass_query(city)}).encode()
-        elements = json.loads(_get(OVERPASS_URL, data=body))["elements"]
-        venues = list(osm_elements_to_venues(elements, city))
-        print(f"  {city.name}: {len(venues)} stadiums and hotels", flush=True)
-        out.extend(venues)
-    return out
+        elements = overpass(overpass_query(city))
+        found = list(osm_elements_to_venues(elements, city))
+        terms = terminals_from_elements(elements)
+        print(f"  {city.name}: {len(found)} stadiums and hotels, {len(terms)} terminals", flush=True)
+        venues.extend(found)
+        terminals.extend(terms)
+    return venues, terminals
 
 
 def dedupe(venues: Iterable[dict]) -> list[dict]:

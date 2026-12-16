@@ -38,7 +38,11 @@ def main() -> None:
     elif args.cmd == "venues-fetch":
         airports = venues.fetch_airports()
         print(f"  {len(airports)} airports")
-        n = venues.write_csv(airports + venues.fetch_osm_venues(), args.out)
+        osm, terminals = venues.fetch_osm()
+        airports = venues.snap_airports_to_terminals(airports, terminals)
+        snapped = sum(a["source"] != "ourairports" for a in airports)
+        print(f"  {snapped} of {len(airports)} airports moved to their terminals")
+        n = venues.write_csv(airports + osm, args.out)
         print(f"{n} venues -> {args.out}")
     elif args.cmd == "load":
         from etl import load
