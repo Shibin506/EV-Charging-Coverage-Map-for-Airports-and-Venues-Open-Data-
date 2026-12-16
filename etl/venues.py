@@ -19,6 +19,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -79,19 +80,24 @@ def fetch_airports(cities: list[City] = CITIES) -> list[dict]:
 # --- stadiums and hotels (OpenStreetMap) -------------------------------------
 
 def overpass_queries(city: City) -> dict[str, str]:
-    """Two queries per city, hotels on their own: smaller queries time out less."""
-    around = f"around:{int(city.radius_km * 1000)},{city.lat},{city.lon}"
-    head = "[out:json][timeout:240];"
+    """Two queries per city, hotels on their own: smaller queries time out less.
+
+    The queries use the bounding box of the city's circle, which Overpass
+    answers much faster than an `around:` filter; osm_elements_to_venues
+    then keeps what lies inside the circle.
+    """
+    south, west, north, east = city.bbox()
+    head = f"[out:json][timeout:240][bbox:{south:.5f},{west:.5f},{north:.5f},{east:.5f}];"
     return {
         "stadiums+terminals": f"""{head}
 (
-  nwr["leisure"="stadium"]["name"]["wikidata"]({around});
-  nwr["building"="stadium"]["name"]["wikidata"]({around});
-  nwr["aeroway"="terminal"]({around});
+  nwr["leisure"="stadium"]["name"]["wikidata"];
+  nwr["building"="stadium"]["name"]["wikidata"];
+  nwr["aeroway"="terminal"];
 );
 out center tags;""",
         "hotels": f"""{head}
-nwr["tourism"="hotel"]["name"]({around});
+nwr["tourism"="hotel"]["name"];
 out center tags;""",
     }
 
@@ -107,6 +113,8 @@ def osm_elements_to_venues(elements: Iterable[dict], city: City) -> Iterator[dic
             lat, lon = el["center"]["lat"], el["center"]["lon"]
         else:
             continue
+        if haversine_m(lat, lon, city.lat, city.lon) > city.radius_km * 1000:
+            continue  # in the bounding box's corners, outside the circle
         if tags.get("tourism") == "hotel":
             kind = "hotel"
         elif tags.get("leisure") == "stadium" or tags.get("building") == "stadium":
@@ -181,7 +189,10 @@ def parse_overpass(body: bytes) -> list[dict]:
     try:
         doc = json.loads(body)
     except ValueError:
-        raise ValueError(f"not JSON: {body[:120]!r}") from None
+        # Overpass explains errors in an HTML page; keep the explanation.
+        text = re.sub(r"<[^>]+>", " ", body.decode("utf-8", "replace"))
+        found = re.search(r"(Error\s*:.*?)(?:\n|$)", text)
+        raise ValueError(f"not JSON: {(found.group(1) if found else text)[:200].strip()}") from None
     remark = doc.get("remark", "")
     if "error" in remark.lower():
         raise ValueError(f"Overpass remark: {remark[:200]}")

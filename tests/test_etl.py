@@ -96,6 +96,8 @@ def test_osm_elements_to_venues():
         {"type": "node", "id": 3, "lat": 32.78, "lon": -96.80, "tags": {"tourism": "hotel", "name": "The Adolphus"}},
         {"type": "way", "id": 4, "tags": {"tourism": "hotel", "name": "No geometry"}},
         {"type": "way", "id": 5, "center": {"lat": 32.9, "lon": -97.04}, "tags": {"aeroway": "terminal"}},
+        {"type": "node", "id": 6, "lat": 33.10, "lon": -96.42,  # bbox corner, ~49 km out
+         "tags": {"tourism": "hotel", "name": "Outside the circle"}},
     ]
     got = list(venues.osm_elements_to_venues(els, city))
     assert [(v["id"], v["type"]) for v in got] == [("osm:way/1", "stadium"), ("osm:node/3", "hotel")]
@@ -109,16 +111,20 @@ def test_overpass_queries_mention_every_feature():
     joined = "\n".join(qs.values())
     for needle in ('"leisure"="stadium"', '"building"="stadium"', '"tourism"="hotel"', '"aeroway"="terminal"'):
         assert joined.count(needle) == 1
+    s, w, n, e = BY_SLUG["houston"].bbox()
     for q in qs.values():
-        assert "around:40000,29.7604,-95.3698" in q and "out center tags" in q
+        assert f"[bbox:{s:.5f},{w:.5f},{n:.5f},{e:.5f}]" in q and "out center tags" in q
 
 
 def test_parse_overpass_rejects_partial_results():
     assert venues.parse_overpass(b'{"elements": [{"id": 1}]}') == [{"id": 1}]
     with pytest.raises(ValueError, match="remark"):
         venues.parse_overpass(b'{"remark": "runtime error: Query timed out in \\"query\\"", "elements": []}')
-    with pytest.raises(ValueError, match="not JSON"):
+    with pytest.raises(ValueError, match="not JSON: 429 Too Many Requests"):
         venues.parse_overpass(b"<html>429 Too Many Requests</html>")
+    page = b'<html><body><p><strong style="color:#FF0000">Error</strong>: runtime error: Query timed out</p></body></html>'
+    with pytest.raises(ValueError, match="Error : runtime error: Query timed out"):
+        venues.parse_overpass(page)
 
 
 def test_city_osm_round_trip_and_build(tmp_path):
