@@ -19,6 +19,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import os
 import re
 import time
 import urllib.parse
@@ -182,7 +183,16 @@ def snap_airports_to_terminals(
 
 
 def parse_overpass(body: bytes) -> list[dict]:
-    """Elements of an Overpass JSON answer.
+    """Elements of an Overpass JSON answer."""
+    return parse_overpass_answer(body)[0]
+
+
+def parse_overpass_answer(body: bytes) -> tuple[list[dict], str]:
+    """Elements of an Overpass JSON answer and the age of its data.
+
+    The second value is `osm3s.timestamp_osm_base`, the time of the
+    OpenStreetMap data the server answered from (ISO 8601, UTC). Mirrors can
+    lag the main server by days.
 
     Overpass reports a query that ran out of time or memory with HTTP 200
     and a `remark` next to whatever partial result it had: that is an error.
@@ -197,17 +207,22 @@ def parse_overpass(body: bytes) -> list[dict]:
     remark = doc.get("remark", "")
     if "error" in remark.lower():
         raise ValueError(f"Overpass remark: {remark[:200]}")
-    return doc["elements"]
+    return doc["elements"], doc.get("osm3s", {}).get("timestamp_osm_base", "")
 
 
 def overpass(query: str, attempts: int = 8, backoff_s: float = 15.0) -> list[dict]:
     """Run an Overpass query, rotating servers and backing off on failure."""
+    return overpass_answer(query, attempts, backoff_s)[0]
+
+
+def overpass_answer(query: str, attempts: int = 8, backoff_s: float = 15.0) -> tuple[list[dict], str]:
+    """Like overpass(), also returning the answer's OSM data timestamp."""
     body = urllib.parse.urlencode({"data": query}).encode()
     last: Exception | None = None
     for i in range(attempts):
         url = OVERPASS_URLS[i % len(OVERPASS_URLS)]
         try:
-            return parse_overpass(_get(url, data=body))
+            return parse_overpass_answer(_get(url, data=body))
         except (OSError, ValueError, KeyError) as e:  # URLError/HTTPError are OSErrors
             last = e
             if i + 1 == attempts:
@@ -219,19 +234,60 @@ def overpass(query: str, attempts: int = 8, backoff_s: float = 15.0) -> list[dic
 
 
 def fetch_city_osm(city: City, pause_s: float = 5.0) -> dict:
-    """Stadiums, hotels and airport terminals around one city."""
+    """Stadiums, hotels and airport terminals around one city.
+
+    `osm_base` is the age of the oldest answer: the two queries may be
+    answered by different servers.
+    """
     elements: list[dict] = []
+    stamps: list[str] = []
     for i, (part, query) in enumerate(overpass_queries(city).items()):
         if i:
             time.sleep(pause_s)  # be polite to the public Overpass servers
-        got = overpass(query)
-        print(f"  {city.name} {part}: {len(got)} elements", flush=True)
+        got, stamp = overpass_answer(query)
+        print(f"  {city.name} {part}: {len(got)} elements (OSM data of {stamp or 'unknown date'})", flush=True)
         elements.extend(got)
+        stamps.append(stamp)
     return {
         "city": city.slug,
+        "osm_base": min(stamps) if all(stamps) else "",
         "venues": list(osm_elements_to_venues(elements, city)),
         "terminals": terminals_from_elements(elements),
     }
+
+
+def is_newer_or_same(fresh: dict, current: dict | None) -> bool:
+    """Whether a freshly fetched city may replace the current one.
+
+    A lagging mirror can answer with older OpenStreetMap data than the file
+    already committed; that answer must not undo newer edits. Files without
+    a timestamp (older format, or a server that sent none) always lose.
+    """
+    if current is None or not current.get("osm_base"):
+        return True
+    return bool(fresh.get("osm_base")) and fresh["osm_base"] >= current["osm_base"]
+
+
+def merge_city_files(fresh_dir: str, into_dir: str) -> list[tuple[str, str]]:
+    """Copy fresh city files over the committed ones unless they are older.
+
+    Returns (city, decision) pairs.
+    """
+    decisions = []
+    os.makedirs(into_dir, exist_ok=True)
+    for name in sorted(os.listdir(fresh_dir)):
+        if not name.endswith(".json"):
+            continue
+        fresh = read_city_osm(os.path.join(fresh_dir, name))
+        target = os.path.join(into_dir, name)
+        current = read_city_osm(target) if os.path.exists(target) else None
+        if is_newer_or_same(fresh, current):
+            write_city_osm(fresh, target)
+            decisions.append((fresh["city"], f"updated (OSM data of {fresh.get('osm_base') or 'unknown date'})"))
+        else:
+            decisions.append((fresh["city"], f"kept: fresh data of {fresh.get('osm_base') or 'unknown date'} "
+                                             f"is older than the committed {current['osm_base']}"))
+    return decisions
 
 
 def write_city_osm(result: dict, path: str) -> None:

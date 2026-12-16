@@ -6,7 +6,8 @@ name: Refresh venue data
 #   data/venues.csv        all venues, airports moved to their terminals
 #
 # The public Overpass servers are busy and fail often. A city that fails keeps
-# its last good file, the cities that succeeded are committed anyway, and the
+# its last good file (so does one answered from older OpenStreetMap data than
+# the committed file), the cities that succeeded are committed anyway, and the
 # run is marked failed so it can be re-run (tick "only missing cities" to
 # fetch just the cities that have no file yet).
 on:
@@ -74,8 +75,14 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           pattern: osm-*
-          path: data/osm
+          path: fresh
           merge-multiple: true
+      # A lagging Overpass mirror can answer with older OpenStreetMap data
+      # than the committed file; osm-merge keeps the newer of the two.
+      - name: Merge into data/osm
+        run: |
+          mkdir -p fresh
+          python -m etl osm-merge fresh --into data/osm
       - name: Build data/venues.csv
         id: build
         run: |

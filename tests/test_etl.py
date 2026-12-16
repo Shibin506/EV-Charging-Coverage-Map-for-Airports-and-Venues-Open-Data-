@@ -214,3 +214,37 @@ def test_build_drops_venues_in_mexico():
     sd = {**tj, "id": "osm:way/10", "name": "Petco Park", "lat": "32.7073", "lon": "-117.1566"}
     allv, _ = venues.build([], [{"city": "san-diego", "venues": [tj, sd], "terminals": []}])
     assert [v["name"] for v in allv] == ["Petco Park"]
+
+
+def test_parse_overpass_answer_timestamp():
+    body = b'{"osm3s": {"timestamp_osm_base": "2026-12-16T06:00:00Z"}, "elements": []}'
+    assert venues.parse_overpass_answer(body) == ([], "2026-12-16T06:00:00Z")
+    assert venues.parse_overpass_answer(b'{"elements": []}') == ([], "")
+
+
+@pytest.mark.parametrize("fresh,current,replace", [
+    ("2026-12-16T06:00:00Z", None, True),                    # no file yet
+    ("2026-12-16T06:00:00Z", "", True),                      # old file has no timestamp
+    ("2026-12-16T06:00:00Z", "2026-12-16T06:00:00Z", True),  # same data
+    ("2026-12-16T07:00:00Z", "2026-12-16T06:00:00Z", True),  # newer
+    ("2026-12-10T06:00:00Z", "2026-12-16T06:00:00Z", False), # lagging mirror
+    ("", "2026-12-16T06:00:00Z", False),                     # unknown age
+])
+def test_is_newer_or_same(fresh, current, replace):
+    cur = None if current is None else {"osm_base": current}
+    assert venues.is_newer_or_same({"osm_base": fresh}, cur) is replace
+
+
+def test_merge_city_files(tmp_path):
+    fresh, into = tmp_path / "fresh", tmp_path / "osm"
+    fresh.mkdir(); into.mkdir()
+    def city(slug, stamp, n):
+        return {"city": slug, "osm_base": stamp, "terminals": [],
+                "venues": [{"id": f"osm:node/{i}"} for i in range(n)]}
+    venues.write_city_osm(city("dallas", "2026-12-10T00:00:00Z", 1), str(fresh / "dallas.json"))
+    venues.write_city_osm(city("dallas", "2026-12-16T00:00:00Z", 2), str(into / "dallas.json"))
+    venues.write_city_osm(city("houston", "2026-12-16T00:00:00Z", 3), str(fresh / "houston.json"))
+    got = dict(venues.merge_city_files(str(fresh), str(into)))
+    assert got["dallas"].startswith("kept") and got["houston"].startswith("updated")
+    assert len(venues.read_city_osm(str(into / "dallas.json"))["venues"]) == 2
+    assert len(venues.read_city_osm(str(into / "houston.json"))["venues"]) == 3

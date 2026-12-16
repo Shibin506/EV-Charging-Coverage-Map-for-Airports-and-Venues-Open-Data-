@@ -10,7 +10,7 @@ These results come from the 2026-12-16 snapshot: 84,929 public stations, with 1,
 
 | | Venues | Gap (> 3 mi) | Thin (1–3 mi) | Covered (≤ 1 mi) | Median distance to nearest fast charger |
 |---|---:|---:|---:|---:|---:|
-| Airports | 17 | 1 | 8 | 8 (47%) | 1.22 mi |
+| Airports | 17 | 1 | 8 | 8 (47%) | 1.20 mi |
 | Stadiums | 155 | 7 | 73 | 75 (48%) | 1.06 mi |
 | Hotels | 4,789 | 125 | 1,345 | 3,319 (69%) | 0.64 mi |
 | **All** | **4,961** | **133** | **1,426** | **3,402 (69%)** | **0.65 mi** |
@@ -114,6 +114,7 @@ The public Overpass servers are busy and often answer 502/504. The [refresh work
 - It queries hotels separately from stadiums and terminals, using a bounding box rather than the slower `around:` filter.
 - It rotates over four public Overpass instances with backoff, and treats Overpass's "runtime error" remarks as failures rather than partial answers.
 - It commits each city's result to `data/osm/<city>.json`, so a city that fails keeps its last good file. A manual run can fetch only the missing cities.
+- It records the age of the OpenStreetMap data behind each answer (`osm3s.timestamp_osm_base`), and `osm-merge` never replaces a city's file with older data. Mirrors can lag by days: one refresh got a Dallas answer that was missing 14 recently added hotels.
 - A final job joins the cities with OurAirports and commits `data/venues.csv`.
 
 ## API
@@ -166,6 +167,7 @@ DATABASE_URL=postgresql:///evmap flask --app evmap.wsgi run
 ```bash
 python -m etl stations-fetch            # AFDC API -> data/stations.csv.gz (uses $AFDC_API_KEY or DEMO_KEY)
 python -m etl osm-fetch chicago         # OpenStreetMap for one city -> data/osm/chicago.json
+python -m etl osm-merge fresh/          # fresh/*.json -> data/osm, never replacing newer data
 python -m etl venues-build              # OurAirports + data/osm/*.json -> data/venues.csv
 python -m etl venues-fetch              # or: all venues in one go
 ```
@@ -179,9 +181,9 @@ createdb evmap_test
 TEST_DATABASE_URL=postgresql:///evmap_test python -m pytest -v
 ```
 
-There are 70 tests:
+There are 78 tests:
 
-- **ETL parsers.** These cover AFDC records with missing or invalid coordinates, OurAirports filtering, OSM stadium de-duplication, terminal snapping, the U.S.–Mexico border filter, Overpass retry and error handling, and snapshot round-trips.
+- **ETL parsers.** These cover AFDC records with missing or invalid coordinates, OurAirports filtering, OSM stadium de-duplication, terminal snapping, the U.S.–Mexico border filter, Overpass retry and error handling, the stale-mirror guard, and snapshot round-trips.
 - **API against a PostGIS fixture.** The fixture places venues at known distances from fast chargers (0.5, 2 and 5 miles), so tiers, counts, ranking, filters, paging, CSV output, the five-nearest list and bounding-box queries can be checked exactly. The nearest-charger search is also checked against a brute-force haversine scan.
 
 [CI](.github/workflows/ci.yml) runs the suite against a `postgis/postgis` service container. It also loads the full snapshot and checks that every venue has a nearest charger, smoke-tests the app under gunicorn, and builds and runs the `docker compose` stack.

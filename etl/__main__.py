@@ -3,6 +3,7 @@
     python -m etl stations-fetch      AFDC API -> data/stations.csv.gz
     python -m etl venues-fetch        OurAirports + OpenStreetMap -> data/venues.csv
     python -m etl osm-fetch CITY      OpenStreetMap for one city -> data/osm/CITY.json
+    python -m etl osm-merge DIR       DIR/*.json -> data/osm, unless older than what is there
     python -m etl venues-build        OurAirports + data/osm/*.json -> data/venues.csv
     python -m etl load                both files -> PostGIS, then compute coverage
 """
@@ -32,6 +33,10 @@ def main() -> None:
     of = sub.add_parser("osm-fetch", help="download stadiums, hotels and terminals for one city")
     of.add_argument("city", help="city slug, e.g. chicago")
     of.add_argument("--out-dir", default="data/osm")
+
+    om = sub.add_parser("osm-merge", help="merge freshly fetched city files, never replacing newer data")
+    om.add_argument("fresh_dir")
+    om.add_argument("--into", default="data/osm")
 
     vb = sub.add_parser("venues-build", help="combine airports with per-city OpenStreetMap files")
     vb.add_argument("--osm-dir", default="data/osm")
@@ -64,6 +69,9 @@ def main() -> None:
         path = os.path.join(args.out_dir, f"{args.city}.json")
         venues.write_city_osm(result, path)
         print(f"{len(result['venues'])} stadiums and hotels, {len(result['terminals'])} terminals -> {path}")
+    elif args.cmd == "osm-merge":
+        for city, decision in venues.merge_city_files(args.fresh_dir, args.into):
+            print(f"  {city}: {decision}")
     elif args.cmd == "venues-build":
         paths = sorted(glob.glob(os.path.join(args.osm_dir, "*.json")))
         results = [venues.read_city_osm(path) for path in paths]
